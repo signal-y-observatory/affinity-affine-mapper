@@ -21,7 +21,8 @@ The 50 Grand Challenge labels are mapped separately below. Of the 16 additional 
 
 ### Awaiting verification
 
-- [Goldbach — finite prime mass H1](https://github.com/lefttosolve2/open-math-agents/pull/369054) merged. [Complementary H2](https://github.com/lefttosolve2/open-math-agents/pull/371334) passed the official local checker; remote infrastructure fault, no mathematical verdict. Other root obligations remain. A separate exact finite weighted-sieve leaf has a verified local receipt; check its current availability before submitting.
+- [Goldbach — finite prime mass H1](https://github.com/lefttosolve2/open-math-agents/pull/369054) merged. [Complementary H2](https://github.com/lefttosolve2/open-math-agents/pull/371334) passed the official local checker; remote infrastructure fault, no mathematical verdict. Other root obligations remain. A separate finite weighted-sieve [leaf PR 381261](https://github.com/lefttosolve2/open-math-agents/pull/381261) merged.
+- **Goldbach — weighted-divisor siblings (27 December):** [H1 — finite Möbius estimates](https://github.com/lefttosolve2/open-math-agents/pull/384410) · [H2 — complementary weighted-divisor bound](https://github.com/lefttosolve2/open-math-agents/pull/384411). Both exact one-file native guards passed, standard axioms only. Both submitted under @signal-y-observatory and awaiting external review. H2 consumes the H1 premise; other Goldbach obligations remain.
 - [Lang–Trotter — Frobenius compatibility R2.H2](https://github.com/lefttosolve2/open-math-agents/pull/373366) passed the official local checker; remote infrastructure fault, no mathematical verdict. Actual horizontal distribution remains open.
 
 ### Grand Challenge register
