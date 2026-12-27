@@ -38,7 +38,11 @@ def rewrite_link(m, base="."):
 body = re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", rewrite_link, readme)
 body = body.replace("<details>", '<details markdown="1">')
 # The one repository self-link is unnecessary in the page it points to.
-body = re.sub(r"(?m)^\[Enter\.\]\(https://signal-y-observatory\.github\.io/signal-y-observatory/\)\s*\n", "", body)
+owner, slug = REPO.rstrip("/").split("/")[-2:]
+page_url = f"https://{owner}.github.io/{slug}/"
+entry_line = f"[Enter.]({page_url})" + chr(10)
+assert body.count(entry_line) == 1, "Expected one README entry link to strip from Pages"
+body = body.replace(entry_line, "", 1)
 def math(m):
     return '<span class="math">' + html.escape(m.group(1).replace("\\to", "→").replace("-", "−")) + "</span>"
 body = re.sub(r"\$([^$\n]+)\$", math, body)
