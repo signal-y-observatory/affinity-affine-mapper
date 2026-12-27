@@ -2,13 +2,15 @@
 
 A midpoint is the proved relationship shared by the original hypotheses and the intended result. Work on what is still different. A checked construction does not establish a stronger conclusion.
 
-**Scope:** all 50 questions from the 25 December Grand Challenges intake. On 26 December, 49 catalog pages could be rechecked: 48 displayed open, one displayed known (Chowla; not confirmation of the full conjecture). Sarnak's page was unavailable in the rescan. No new full root is proved. The 50 original questions remain distinct.
+**Scope:** all 50 Grand Challenges were retrieved on 27 December: 49 open, one catalog-labeled known (Chowla, no solution record). All 50 remain distinct. 48 cite shared kernels; two have no demonstrated affine bridge (Tarski and Vaught). A root-specific transfer requires its own hypotheses and proof.
 
 [Whole-repository midpoint audit](../../../proofs/MIDPOINTS.md) · [Proof-file register](../../../proofs/MIDPOINT-SOURCES.tsv) · [Original problem map](../PROBLEMS.md)
 
+[Re-audit: 50 root mappings](MIDPOINT-AUDIT.tsv) · [Live status](GRAND-LIVE-STATUS.json) · [Named source checks](MIDPOINT-NAMES.json) · [Proof audit](../../../proofs/PROOF-AUDIT.md)
+
 **Current construction:** [Hadamard balanced blocks](https://lefttosolve.com/p/Hadamard.HadamardConjecture.R1.H3.R1.H3.R2.H2). Move from the required intersection mass backward to an actual family of balanced blocks. The incidence and Gram checks already exist; the construction does not.
 
-**Receipts:** Goldbach H1 [merged](https://github.com/lefttosolve2/open-math-agents/pull/369054); Goldbach H2 [awaiting review](https://github.com/lefttosolve2/open-math-agents/pull/371334) and Lang–Trotter R2.H2 [awaiting review](https://github.com/lefttosolve2/open-math-agents/pull/373366) passed the official local checker. Remote infrastructure faults did not give a mathematical verdict. The separate finite weighted-sieve [leaf PR 381261](https://github.com/lefttosolve2/open-math-agents/pull/381261) merged. Weighted-divisor siblings [H1 — finite Möbius estimates](https://github.com/lefttosolve2/open-math-agents/pull/384410) · [H2 — complementary weighted-divisor bound](https://github.com/lefttosolve2/open-math-agents/pull/384411) submitted on 27 December: both exact native guards passed, external review pending. Neither root is solved. No full-root leaderboard credit is asserted.
+**Receipts:** Goldbach H1 [merged](https://github.com/lefttosolve2/open-math-agents/pull/369054); Goldbach H2 [awaiting review](https://github.com/lefttosolve2/open-math-agents/pull/371334) and Lang–Trotter R2.H2 [awaiting review](https://github.com/lefttosolve2/open-math-agents/pull/373366) passed the official local checker. Remote infrastructure faults did not give a mathematical verdict. The separate finite weighted-sieve [leaf PR 381261](https://github.com/lefttosolve2/open-math-agents/pull/381261) also merged. [H1 — finite Möbius estimates](https://github.com/lefttosolve2/open-math-agents/pull/384410) · [H2 — complementary weighted-divisor bound](https://github.com/lefttosolve2/open-math-agents/pull/384411) submitted after both exact native guards passed; awaiting external verification. Neither root is solved. No full-root leaderboard credit is asserted.
 
 <details markdown="1">
 <summary>Coordinate change and displacement · 7 questions</summary>

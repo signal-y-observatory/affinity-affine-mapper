@@ -1,0 +1,81 @@
+{
+  "references": {
+    "SignalY/AffineGlueRecovery.lean": [
+      "affine_glue",
+      "coordinate_recovery"
+    ],
+    "SignalY/ExactGroupCommutator.lean": [
+      "diff_common_add",
+      "group_displacement_level"
+    ],
+    "reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean": [
+      "separated_pairs_obstruction",
+      "uniformity_necessary"
+    ],
+    "SignalY/AffineLinearReconstruction.lean": [
+      "composed_inverse",
+      "left_inverse_exact",
+      "nullspace_obstruction"
+    ],
+    "SignalY/AffineRankCertificate.lean": [
+      "scaled_exact",
+      "scaled_trivial_kernel"
+    ],
+    "SignalY/SetspacePrime.lean": [
+      "extend_closed",
+      "least_irreducible"
+    ],
+    "SignalY/ExactResidueLift.lean": [
+      "canonical_parameter_unique",
+      "lift_exists_iff_gcd"
+    ],
+    "reports/left-to-solve/problems/entries/a/f/a-khintchine-type-theorem-for-affine-subspaces--fce2358122ae/AffineApproximationChart.lean": [
+      "exact_row_residual",
+      "integer_translate_hit_iff"
+    ],
+    "reports/left-to-solve/problems/entries/h/7/how-is-the-structure-of-spectrum-in-cap-sets-wit--78f44589a70c/TernarySpectrumQuotient.lean": [
+      "factors_iff",
+      "quotientCharacter_injective",
+      "quotient_rank"
+    ],
+    "SignalY/AffinePathComposition.lean": [
+      "locked_append",
+      "move_append"
+    ],
+    "reports/affine/iterated-transport/collatz/CollatzAffineReceipt.lean": [
+      "branch_recovery",
+      "every_finite_orbit"
+    ],
+    "verification/mathlib/SignalYGraphBall.lean": [
+      "budget_monotone",
+      "translate_ball_iff"
+    ],
+    "SignalY/SetspaceSpectral.lean": [
+      "norm_transfer",
+      "root_power",
+      "telescope"
+    ],
+    "reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean": [
+      "flat_iff_card_and_displacements",
+      "four_point_flat_gate"
+    ],
+    "verification/mathlib/SetspaceGramMatrix.lean": [
+      "matrix_quadratic",
+      "matrix_symm"
+    ],
+    "verification/mathlib/SetspaceGramSpectral.lean": [
+      "diagonal_recover",
+      "hermitian"
+    ],
+    "SignalY/AtomicConservation.lean": [
+      "charge_conserved",
+      "nuclei_preserved"
+    ],
+    "RamanujanIntake.lean": [
+      "partition5_exact",
+      "partition5_residue",
+      "pentagonal_affine"
+    ]
+  },
+  "missing": []
+}

@@ -10,7 +10,7 @@ This is the organizing principle for the entire repository. It keeps the origina
 
 ## Audit register
 
-- [All 793 public Lean source paths](MIDPOINT-SOURCES.tsv): one row per distinct file from [FILES.md](FILES.md), with its original track and a preliminary affine-family placement. Eighteen relevant source bodies were read in the 26 December rescan; all other rows are explicitly pending theorem-level audit, not counted as proved. Mixed tracks are left mixed.
+- [All 796 public Lean source paths](MIDPOINT-SOURCES.tsv): one row per distinct file from [FILES.md](FILES.md), with its original track and a preliminary affine-family placement. All 796 source blobs were matched on 27 December. The 18 prior body reviews are unchanged; 40 cited declaration signatures across 18 files were checked against the Grand Challenge map. See the [proof audit](PROOF-AUDIT.md). The remaining theorem-level work is explicit; mixed tracks stay mixed.
 - [All 50 Grand Challenges](../reports/left-to-solve/grand-challenges/MIDPOINTS.md): original target, shared research, remaining gate, catalog and source references grouped by affine family.
 - [Reviewed Left to Solve proof tracks](LEFT-TO-SOLVE.md) and [full 49,602-entry intake](../reports/left-to-solve/problems/README.md): original statements remain in their own places; full semantic classification remains ongoing.
 - [Verification record](../VERIFICATION.md): retain exact evidence, not a file count as a proof count.
@@ -25,8 +25,10 @@ This is the organizing principle for the entire repository. It keeps the origina
 | Coordinate change and displacement | 11 |
 | Projection, fibers and residues | 7 |
 | Incidence, intersection and coverage | 44 |
-| Mixed / theorem-level audit pending | 501 |
-| **Total** | **793** |
+| Mixed / theorem-level audit pending | 504 |
+| **Total** | **796** |
+
+**Grand Challenge rescan:** 50 live catalog statements retrieved, 49 open and one labeled known without a solution record (Chowla). 48 roots cite existing kernels, not necessarily a proved transfer to that root; Tarski and Vaught have no demonstrated bridge. [Detailed midpoint audit](../reports/left-to-solve/grand-challenges/MIDPOINT-AUDIT.tsv) · [Live status](../reports/left-to-solve/grand-challenges/GRAND-LIVE-STATUS.json).
 
 The assignments above are source-track routing, not individual theorem certification. The 250-file library and other mixed sections are not assigned a shape based solely on filenames. They must be read and rebound theorem by theorem. Staged/unpublished research is retained separately and will be reconciled without overwriting the public proof receipts.
 

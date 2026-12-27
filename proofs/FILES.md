@@ -404,6 +404,10 @@ Generated from the tracked proof sources. Files listed here can contain definiti
 
 ## External correspondences
 
+- [`DistinctionsIntake.lean`](../DistinctionsIntake.lean)
+- [`CottDistinctionsReplay.lean`](../CottDistinctionsReplay.lean)
+- [`CottDistinctionsAxiomAudit.lean`](../CottDistinctionsAxiomAudit.lean)
+
 - [`NestedLockedBinding.lean`](../SignalYExternal/NestedLockedBinding.lean)
 - [`Proof001.lean`](../SignalYExternal/Proof001.lean)
 - [`Proof001_scalar.lean`](../SignalYExternal/Proof001_scalar.lean)

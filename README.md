@@ -20,7 +20,7 @@ A correct proof for a difference of $3$ does not answer this question.
 
 Fewer different problems need to be solved.
 
-An affine map $f(x)=Mx+t$ sends displacement $B-A$ to $M(B-A)$ and preserves affine combinations. The offset cancels. Recognize the same mathematical work under different origins, labels and representations.
+An affine map has the form $f(x)=Mx+t$. It sends displacement $B-A$ to $M(B-A)$ and preserves affine combinations. The offset cancels. Recognize the same mathematical work under different origins, labels and representations.
 
 ### 1. Remove the origin from the search
 
@@ -198,7 +198,9 @@ Where no affine arc has been established, keep the question visible with its con
 
 ## Proofs and examples by affine shape
 
-[Repository-wide midpoint audit](proofs/MIDPOINTS.md) · [All 50 Grand Challenges by midpoint](reports/left-to-solve/grand-challenges/MIDPOINTS.md).
+**Proof audit.** [796 source files](proofs/PROOF-AUDIT.md) matched to their Git blobs; 7,547 theorem/lemma declaration lines. Source inventory is not a fresh kernel verdict.
+
+**Midpoint audit.** [All 50 Grand Challenges](reports/left-to-solve/grand-challenges/MIDPOINTS.md): 49 open, one catalog-labeled known without a solution record. 40 named source references checked; two questions lack a demonstrated bridge. [Repository-wide map](proofs/MIDPOINTS.md).
 
 | Shape | Shared midpoint | Remaining gate |
 | --- | --- | --- |
@@ -247,7 +249,7 @@ cargo run --manifest-path rust/Cargo.toml --locked --bin proof_view -- --referen
 
 [Left to Solve proofs by shape](proofs/LEFT-TO-SOLVE.md) shows what Lean checked and what remains open. The [full proof area](proofs/README.md) also includes work outside the catalog.
 
-**Latest submissions:** [H1 — finite Möbius estimates](https://github.com/lefttosolve2/open-math-agents/pull/384410) · [H2 — complementary weighted-divisor bound](https://github.com/lefttosolve2/open-math-agents/pull/384411) (native guards passed; external review pending).
+**Latest submissions:** [H1 — finite Möbius estimates](https://github.com/lefttosolve2/open-math-agents/pull/384410) · [H2 — complementary weighted-divisor bound](https://github.com/lefttosolve2/open-math-agents/pull/384411) (native guards passed; external verification pending).
 
 **Eventuality: nothing left to solve.** The immediate commitment is to resolve the entire [Pending proofs register](reports/left-to-solve/PENDING.md), submit every eligible source-faithful Lean proof, and retain its review outcome. A checkpoint published here is not a submission to Left to Solve.
 

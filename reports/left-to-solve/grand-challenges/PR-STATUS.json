@@ -1,0 +1,62 @@
+[
+  {
+    "pr": 369054,
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-12-25T22:04:09Z",
+    "head": "ecb1612afbc1bad598c959ccdd7bdf3c2c2ac30e",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/369054"
+  },
+  {
+    "pr": 371334,
+    "state": "open",
+    "merged": false,
+    "merged_at": null,
+    "head": "8280f4fbbac4e7f1c04e6d226ade42db4d4239f5",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/371334"
+  },
+  {
+    "pr": 373366,
+    "state": "open",
+    "merged": false,
+    "merged_at": null,
+    "head": "9857e569c7ab1a7318164cd3c216f7f79405ed9a",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/373366"
+  },
+  {
+    "pr": 381261,
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-12-27T02:26:25Z",
+    "head": "ae5762ac90cf14129037ff8451642777620a9b48",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/381261"
+  },
+  {
+    "id": "GoldbachConjecture.goldbach.R2.H2.R1.H1.R3.H3.R1.H1",
+    "pr": 384410,
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/384410",
+    "branch": "signal-y-goldbach-weighted-h1-346a6f41",
+    "head": "947c109f7a8d490c6fd397ecff687e20a3a1a31f",
+    "blob": "5603537ba5ad57926b121aab2a10c80cc310ab2e",
+    "source_sha256": "346a6f41bbe633585e47e333baab1eb62da5af16290c5b2e3de857141854509d",
+    "base": "c4c35dcf16075c0502c1bf33db76b2f4a36f94ba",
+    "path": "proofs/GoldbachConjecture.goldbach.R2.H2.R1.H1.R3.H3.R1.H1.lean",
+    "state": "open",
+    "merged": false,
+    "merged_at": null
+  },
+  {
+    "id": "GoldbachConjecture.goldbach.R2.H2.R1.H1.R3.H3.R1.H2",
+    "pr": 384411,
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/384411",
+    "branch": "signal-y-goldbach-weighted-h2-6c8f18bf",
+    "head": "233285b406a346b41417897064b53dcc33364022",
+    "blob": "b2d2b7069cb00dac8abc14a6dfdabb64d6ac0514",
+    "source_sha256": "6c8f18bf4fe18d77b90165395cb5401246560e61380f69f897d203826e227d8a",
+    "base": "c4c35dcf16075c0502c1bf33db76b2f4a36f94ba",
+    "path": "proofs/GoldbachConjecture.goldbach.R2.H2.R1.H1.R3.H3.R1.H2.lean",
+    "state": "open",
+    "merged": false,
+    "merged_at": null
+  }
+]

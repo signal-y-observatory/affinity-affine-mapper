@@ -21,7 +21,7 @@ title = title_match.group(1)
 description = next((p.replace("$", "") for p in readme.split("\n\n")
                     if p.startswith("An affine map has the form ")), title)
 readme_blob = subprocess.check_output(["git", "hash-object", str(source)], cwd=root, text=True).strip()
-paths = set(subprocess.check_output(["git", "ls-tree", "-r", "--name-only", "HEAD"], cwd=root, text=True, encoding="utf-8").splitlines())
+paths = set(subprocess.check_output(["git", "ls-files", "--cached"], cwd=root, text=True, encoding="utf-8").splitlines())
 
 def rewrite_link(m, base="."):
     label, target = m.group(1), m.group(2)

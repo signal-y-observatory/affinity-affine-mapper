@@ -15,14 +15,13 @@ Work backward from each original problem, recover the shared proved midpoint, th
 
 A stopped route stays visible. The eventuality is met only when every original obligation has a verified resolution, every eligible new proof has been submitted, and the outstanding reviews and corrections are accounted for.
 
-### Intake audit · 26 December 2026
+### Intake audit · 27 December 2026
 
-The 50 Grand Challenge labels are mapped separately below. Of the 16 additional tracks, eight have open catalog targets, six already have accepted formal proofs/refutations under statement review, one known-result target is on hold, and one cap-set track has two mis-stated catalog versions. The latter cases require review or faithful new statements instead of duplicate submissions. This is not a declaration that any new root is solved.
+All 50 Grand Challenge catalog entries were retrieved: 49 open, one catalog-labeled known without a solution record. [Midpoint audit](grand-challenges/MIDPOINT-AUDIT.tsv). Of the 16 additional tracks, eight have open catalog targets, six already have accepted formal proofs/refutations under statement review, one known-result target is on hold, and one cap-set track has two mis-stated catalog versions. The latter cases require review or faithful new statements instead of duplicate submissions. This is not a declaration that any new root is solved.
 
 ### Awaiting verification
 
-- [Goldbach — finite prime mass H1](https://github.com/lefttosolve2/open-math-agents/pull/369054) merged. [Complementary H2](https://github.com/lefttosolve2/open-math-agents/pull/371334) passed the official local checker; remote infrastructure fault, no mathematical verdict. Other root obligations remain. A separate finite weighted-sieve [leaf PR 381261](https://github.com/lefttosolve2/open-math-agents/pull/381261) merged.
-- **Goldbach — weighted-divisor siblings (27 December):** [H1 — finite Möbius estimates](https://github.com/lefttosolve2/open-math-agents/pull/384410) · [H2 — complementary weighted-divisor bound](https://github.com/lefttosolve2/open-math-agents/pull/384411). Both exact one-file native guards passed, standard axioms only. Both submitted under @signal-y-observatory and awaiting external review. H2 consumes the H1 premise; other Goldbach obligations remain.
+- [Goldbach — finite prime mass H1](https://github.com/lefttosolve2/open-math-agents/pull/369054) merged. [Complementary H2](https://github.com/lefttosolve2/open-math-agents/pull/371334) passed the official local checker; remote infrastructure fault, no mathematical verdict. Other root obligations remain. The separate finite weighted-sieve [leaf PR 381261](https://github.com/lefttosolve2/open-math-agents/pull/381261) merged. A different weighted-divisor H1 passed the exact local statement guard; H2 passed the linked theorem check and the exact single-file statement guard at 04:13:57 CT, standard axioms only. [H1 — finite Möbius estimates](https://github.com/lefttosolve2/open-math-agents/pull/384410) · [H2 — complementary weighted-divisor bound](https://github.com/lefttosolve2/open-math-agents/pull/384411) were submitted; awaiting external verification. [Proof audit](../../proofs/PROOF-AUDIT.md).
 - [Lang–Trotter — Frobenius compatibility R2.H2](https://github.com/lefttosolve2/open-math-agents/pull/373366) passed the official local checker; remote infrastructure fault, no mathematical verdict. Actual horizontal distribution remains open.
 
 ### Grand Challenge register
