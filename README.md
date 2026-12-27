@@ -4,108 +4,62 @@
 
 **Map the entire space first.**
 
-Start with what moves and what stays fixed. If ten problems differ only in the presentation of the same affine relationship, they do not require ten independent derivations. Map the shared relationship, prove it once, then recover each original problem through its own conditions and witnesses. Work on what differs.
+Start with what moves and what stays fixed. Begin at the intended result and recover the strongest checked midpoint. Prove a shared relationship once; carry each problem's own conditions and witnesses with it. Work on what differs.
 
-The same mathematics can move between fields. A change of coordinates in geometry, a change of reference frame in mechanics, and a change of representation in computation can use the same affine operation. A shared construction is not a shared conclusion; carry the conditions of each problem with it.
-
-Use language to state a problem, propose a move, or ask what evidence is missing. The harness does not choose the move. It determines what can enter the verified record.
-
-Name the result under construction. Lean checks each proposed move against the rules written for that problem. A move enters the verified record only when it preserves or explicitly transports the original affine relation, the exact step has a witness, and the residue is compatible with the original construction. Retain the alternatives that still fit after projection. When the evidence stops, the checked record stops.
+Language proposes the movement. Lean checks the relation, exact membership and residue compatibility. When evidence stops, the checked record stops.
 
 ## Example
 
-Let $B - A = 2$ with $A = -1$ and $B = 1$. Translate both points by $-4$. The new pair is $(-5, -3)$. The signed difference remains $2$. Both points moved. The relation did not.
+Let $B-A=2$ with $A=-1$, $B=1$. Translate both by $-4$: $(-5,-3)$. Both points moved. The relation did not.
 
-For any common translation $t$, the same proof applies: $(B+t)-(A+t)=B-A$. There is no need to prove an identical relationship for every pair of coordinates. [Verify the shared operation once](SignalY/AffineTranslationMovement.lean) and check that each new instance satisfies its hypotheses.
+For any common translation $t$, $(B+t)-(A+t)=B-A$. [Prove the operation once](SignalY/AffineTranslationMovement.lean).
 
-A correct proof about a pair whose difference is $3$ is still correct mathematics. It does not answer this question. When two paths produce the same reading, the reading alone does not identify which path was taken.
+A correct proof for a difference of $3$ does not answer this question.
 
 ## Why affine work is faster
 
-The advantage is not that the computer can subtract faster. It is that fewer different problems need to be solved.
+Fewer different problems need to be solved.
 
-An affine map has the form $f(x)=Mx+t$. Its linear part carries the displacement $r=B-A$ to $Mr$; the common offset disappears. It also carries every affine combination of points, with coefficients summing to one, to the same combination of their images. These two facts let us recognize repeated work under different coordinates, labels, origins and representations.
-
-Three examples make the difference explicit.
+An affine map $f(x)=Mx+t$ sends displacement $B-A$ to $M(B-A)$ and preserves affine combinations. The offset cancels. Recognize the same mathematical work under different origins, labels and representations.
 
 ### 1. Remove the origin from the search
 
-Take all ordered pairs of points in the nine-point ternary plane. There are 81 pairs. If the question is unchanged by translating both points together, translate the first point to zero. The second is now exactly $B-A$. There are only nine distinct displacements to consider, each representing nine original pairs.
+In a translation-invariant ternary plane, 81 ordered pairs reduce to nine relative displacements. In dimension $n$, $3^{2n}$ pairs reduce to $3^n$ displacements. Recover any original pair from its anchor and difference. An absolute boundary must travel too.
 
-| Ternary dimension | Ordered pairs | Relative displacements |
-| ---: | ---: | ---: |
-| 2 | 81 | 9 |
-| 3 | 729 | 27 |
-| 4 | 6,561 | 81 |
-| n | 3^(2n) | 3^n |
-
-For a translation-invariant question, solve the nine relative cases instead of 81 absolute cases in dimension two; then recover the original pair from its anchor and displacement. The saving grows with dimension. This is an exact reduction in the number of cases, not a measured runtime comparison. If the question also fixes an absolute boundary, that boundary must travel with the translation.
-
-[Locked affine transport](SignalY/AffineTranslationMovement.lean) · [Ternary carriers and discrete balls](BALL-GRAPH.md)
+[Locked affine transport](SignalY/AffineTranslationMovement.lean) · [Discrete balls](BALL-GRAPH.md)
 
 ### 2. Solve in one frame, recover every other frame
 
-A triangle with three noncollinear points can be moved by an invertible affine map to the reference triangle with corners (0,0), (1,0), (0,1). If the problem is about a midpoint, convex membership, collinearity or an area *ratio*, work on this single reference triangle. Carry the resulting witnesses back through the inverse map.
+An invertible affine map sends any noncollinear triangle to $(0,0),(1,0),(0,1)$. Prove midpoint, collinearity, convex membership or area ratios there; carry the witnesses back. Lengths and angles are not generally preserved.
 
-This is why the same calculation is useful in geometry, computer graphics, mesh construction, CAD, surveying and engineering. A midpoint is formed with two coefficients of one-half regardless of where the endpoints sit. A change of basis multiplies both areas in a ratio by the same absolute determinant. You do not need new midpoint or area-ratio mathematics each time the triangle changes. Angles and lengths may change, so a metric problem still needs its metric conditions.
+[Affine combinations](proofs/README.md#affine-combinations-and-new-sites) · [Lattice volume and barycentric recovery](reports/left-to-solve/problems/entries/c/3/counting-lattice-polytopes-by-volume--30bb25bf90cd/README.md)
 
-[Affine combinations and lattice area ratios](proofs/README.md#affine-combinations-and-new-sites) · [Lattice volume and barycentric recovery](reports/left-to-solve/problems/entries/c/3/counting-lattice-polytopes-by-volume--30bb25bf90cd/README.md)
+### 3. Recover the source, not just the reading
 
-### 3. Separate what can be observed from what cannot
+The total $s=x+y=3$ cannot distinguish $(2,1)$ from $(1,2)$. Add $w=x-2y$: $x=(2s+w)/3$, $y=(s-w)/3$. For integers, require $s\equiv w\pmod 3$.
 
-Suppose an observation gives the total $s=x+y$. The pairs (2,1) and (1,2) both give 3. Listing more matching pairs does not identify the original pair. All the ambiguity is in one direction: one component can increase as the other decreases.
+The same inverse serves geometry, calibrated sensors, composition measurements, imaging and data recovery when the readings obey that model. In language and AI, retaining the original evidence plays a comparable role, not a numerical coordinate model of words.
 
-Add a second reading $w=x-2y$. The original coordinates are recovered by $x=(2s+w)/3$ and $y=(s-w)/3$. For integer coordinates, the exact residue condition is $s$ congruent to $w$ modulo 3. The two readings distinguish (2,1) from (1,2).
+[Projection boundary](SignalY/ProjectionBoundary.lean) · [Linear reconstruction](SignalY/AffineLinearReconstruction.lean) · [Exact residue lift](SignalY/ExactResidueLift.lean) · [Broadcast projection](BROADCAST-PROJECTION.md) · [Cage families](CAGE-FAMILIES.md) · [AI through language](guides/AI-WITH-LANGUAGE.md) · [Agent instruction](SIGNAL-Y.md#agent-instruction)
 
-The same construction applies to sensor fusion, imaging, signal processing, composition measurements and data recovery wherever the readings have that linear model. Instead of searching each possible source again, determine the fiber of the reading once, keep the missing witness, and invert the same map whenever its conditions hold.
-
-<details>
-<summary>One relationship carried through multiple fields</summary>
-
-The original sites A=(2,1) and B=(1,2) have displacement r=(−1,1). Their total reading s=3 is identical, but their contrast readings w=0 and w=−3 distinguish them. The same inverse and residue condition recover the original sites in each of these applications when the data obey that model.
-
-| Application | What the two readings recover |
-| --- | --- |
-| Geometry and linear algebra | Two coordinates and their directed displacement. |
-| Physics and engineering | Two calibrated linear sensor readings distinguish sources with equal totals. |
-| Chemistry and materials | A total and calibrated contrast distinguish two component amounts. |
-| Information theory and imaging | A second observation resolves ambiguity left by the first projection. |
-| Statistics and databases | A total and a contrast distinguish records with the same aggregate. |
-| Software and verification | The residue gate and inverse recover the original input, not merely its sum. |
-| Language and AI | Different explanations may fit one answer; retain the original source, assumptions and evidence. This is an analogy, not a numerical coordinate model of words. |
-
-[Projection boundary](SignalY/ProjectionBoundary.lean) · [Broadcast projection](BROADCAST-PROJECTION.md) · [Cage families](CAGE-FAMILIES.md) · [Working with AI through language](guides/AI-WITH-LANGUAGE.md) · [Agent instruction](SIGNAL-Y.md#agent-instruction)
-
-</details>
-
-[Linear reconstruction](SignalY/AffineLinearReconstruction.lean) · [Exact residue lift](SignalY/ExactResidueLift.lean)
+These are reductions in repeated work, not universal runtime claims. Mapping and recovery have costs; the original hypotheses must match.
 
 ## One operation, many problems
 
-The operation is placed first because it identifies the work that can be shared. Each example below names the repeated work, the affine connection and what remains to be checked.
-
-| Fields and examples | What a case-by-case approach repeats | What can be reused |
-| --- | --- | --- |
-| Geometry, mechanics, robotics, graphics, surveying | Recalculate relative positions for each choice of origin or coordinate frame. | [Displacement transport](SignalY/AffineTranslationMovement.lean): a common translation cancels; a change of basis carries the difference through its linear part. |
-| CAD, molecular geometry, mesh subdivision: [C60](BUCKYBALL.md), [Gaudiene C72](GAUDIENE-PROJECTION.md) | Build new edge sites from scratch for every different polyhedral model. | The same interpolation of parent edges at thirds. Recover the parent edge and fraction; verify each resulting graph's distinctness and incidence separately. |
-| Chemistry, crystallography and root systems: [C20](C20-FOLD.md), [Cubene](CUBENE-FOLD.md), [1,7-quadricyclene](QUADRICYCLENE-FOLD.md), [E8](E8-FOLD.md) | Rediscover which points became indistinguishable after every projection. | Retain the projection fiber and side/address witness. C20 has 20 sites and 12 planar readings; Cubene 8 and 4; E8 has 240 roots and 183 folded representatives. The recovery operation transfers; the counts are specific to each original carrier. |
-| Communications and sensing: [deterministic broadcast channel](BROADCAST-PROJECTION.md) | Consider all 16 four-bit input symbols even though both receivers together distinguish only eight states. | Factor through the three observed bits. Project and lift arbitrary-length codes with identical receiver readings and errors. The particular channel's sum capacity is three bits per use; this does not solve all broadcast channels. |
-| Navigation, planning, graph traversal: [discrete balls](BALL-GRAPH.md), [lattice paths in polytopes](reports/left-to-solve/problems/entries/l/e/lattice-paths-in-polytopes--eaf13208f384/README.md) | Rebuild the reachability problem at every translated starting position or equivalent lattice chart. | Carry the same allowed displacements, original membership and budget. For m feasible sites in a finite graph, a radius m−1 ball recovers its connected component. Lattice changes must carry the step alphabet too. |
-| Combinatorics: [finite incidence](reports/left-to-solve/finite-incidence/README.md) | Formalize row/column injectivity, orthogonal Latin squares and affine-plane direction intersections independently. | Regard each as readings of the same cell; two independent readings recover it. The recovery condition transfers, while existence at particular orders and uniform growth remain different problems. |
-| Binary geometry: [exact covers](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/README.md), [half-partitions](reports/left-to-solve/problems/entries/d/7/disjoint-union-of-affine-subspaces-contains-a-la--73b4b9d4d24a/README.md) | Develop separate tests for every finite subset that looks like a flat. | In the binary field, exact cardinality and closure under $a-b+c$ recover an actual flat. Reuse that same gate in covering and merging; two disjoint d-flats merge to a (d+1)-flat exactly when their directions agree. |
-| Number theory and lattice geometry: [polytope counting](reports/left-to-solve/problems/entries/c/3/counting-lattice-polytopes-by-volume--30bb25bf90cd/README.md), [minimum-area lattice parallelograms](reports/left-to-solve/problems/entries/l/7/lattice-parallelogram-of-minimal-area-containing--77300c49aaf0/README.md) | Search or count different coordinate presentations of the same integer shape. | Under an integral unimodular affine change, exact lattice membership and normalized volume survive. Count equivalence classes rather than presentations; bounds specific to each question still need their own proof. |
-| Root systems and integer polytopes: [24-cell](24-CELL-RECOVERY.md), [centrally symmetric lattice polytope](reports/left-to-solve/problems/entries/p/4/points-of-a-centrally-symmetric-lattice-polytope--4685db3401a3/README.md) | Treat an unfamiliar 32-generator counterexample as an entirely new geometry. | An exact chart identifies 24 existing root sites plus eight midpoint witnesses. Recover the common-parity lattice and reuse the known shell, without pretending the chart is unimodular on the full ambient lattice. |
-| Number sequences, algorithms and language-directed agents: [Ramanujan](RAMANUJAN.md), [Collatz finite receipts](reports/affine/iterated-transport/collatz/README.md), [AI conversations](guides/AI-WITH-LANGUAGE.md) | Restart a calculation or conversation when its representation changes or an intermediate step fails. | Compose the actual movements, retain the prior checkpoint, and recover the original referent. This transfers the workflow, not a proof of Collatz convergence or of the AI's understanding. |
-
-Change of variables, symmetry reduction and quotienting are familiar mathematical techniques. The difference here is where the work begins: with the shared structure across the entire intake, rather than discovering a similar argument separately for each problem.
-
-Proving a shared result once and applying it to many instances avoids repeated derivation whenever the hypotheses match. Mapping and recovery also have a cost. Nothing here establishes that affine methods outperform every other algorithm or that all problems are affine. The speed comes from identifying the work that is actually the same.
+| Shared operation | Where it transfers |
+| --- | --- |
+| Displacement | Geometry, mechanics, robotics, graphics, surveying: [common translation](SignalY/AffineTranslationMovement.lean). |
+| Affine combinations | Interpolate parent edges in [C60](BUCKYBALL.md) and [Gaudiene C72](GAUDIENE-PROJECTION.md); verify each graph's actual incidence. |
+| Projection and recovery | [C20](C20-FOLD.md): 20 sites → 12 readings; [Cubene](CUBENE-FOLD.md): 8 → 4; [E8](E8-FOLD.md): 240 → 183; [1,7-quadricyclene](QUADRICYCLENE-FOLD.md). Preserve the fiber and side witness. |
+| Observation | [Broadcast channel](BROADCAST-PROJECTION.md): 16 inputs → eight observed states, three bits per use for this channel. |
+| Reachability | [Discrete balls](BALL-GRAPH.md) and [lattice paths](reports/left-to-solve/problems/entries/l/e/lattice-paths-in-polytopes--eaf13208f384/README.md): carry the step alphabet; radius $m-1$ recovers a connected component of $m$ sites. |
+| Incidence and closure | [Finite incidence](reports/left-to-solve/finite-incidence/README.md), [exact covers](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/README.md), [half-partitions](reports/left-to-solve/problems/entries/d/7/disjoint-union-of-affine-subspaces-contains-a-la--73b4b9d4d24a/README.md). Two disjoint binary $d$-flats merge exactly when their directions agree. |
+| Lattice change | [Polytope counting](reports/left-to-solve/problems/entries/c/3/counting-lattice-polytopes-by-volume--30bb25bf90cd/README.md), [minimum-area parallelograms](reports/left-to-solve/problems/entries/l/7/lattice-parallelogram-of-minimal-area-containing--77300c49aaf0/README.md), [24-cell](24-CELL-RECOVERY.md), [symmetric polytope](reports/left-to-solve/problems/entries/p/4/points-of-a-centrally-symmetric-lattice-polytope--4685db3401a3/README.md). Unimodular maps retain lattice membership and normalized volume; the 24-cell chart instead retains its common-parity lattice. |
+| Iterated movement | [Ramanujan](RAMANUJAN.md), [Collatz finite receipts](reports/affine/iterated-transport/collatz/README.md), [AI conversations](guides/AI-WITH-LANGUAGE.md): carry the original witness through successive movements. This is not a proof of Collatz convergence or AI understanding. |
 
 <a name="apply"></a>
 
 ## Fields of application
-
-Start with the whole space. Separate the problems by the relationships they contain rather than the names of their disciplines.
 
 | Field | Areas |
 | --- | --- |
@@ -117,7 +71,7 @@ Start with the whole space. Separate the problems by the relationships they cont
 | Human and social systems | Linguistics, education, philosophy, history, psychology, social networks, economics, econometrics, finance, logistics, decision science |
 | Creative work | Visual art, design, photography, music analysis, movement analysis, animation, game design |
 
-These are potential applications. Identify the carrier, operation and preserved relationship in each problem. Additional assumptions stay with the original field.
+These are potential applications; not every object or problem in them is affine.
 
 <a name="transfer"></a>
 
@@ -130,19 +84,17 @@ These are potential applications. Identify the carrier, operation and preserved 
 - **Incidence and intersection:** combinatorics → graph theory → cage models → network analysis → spatial planning.
 - **Additive relations and spectral counts:** number theory → combinatorics → Fourier analysis → coding theory → statistics.
 
-The common operation is the part that transfers; the original hypotheses, incidence, intermediate addresses and recovery witnesses must transfer with it. Not every object in these fields is itself affine.
+
 
 <a name="model"></a>
 
 ## How the work moves
 
-1. **Map.** Open the whole problem space. Identify the original referent, shared carrier, starting state and the relationship under construction. Organize common affine structures and the differences between their conditions.
-2. **Bound.** Set an eventuality for each problem, with its constraints, preconditions and success conditions (CPS).
-3. **Reuse.** Compare against the work already checked. Transfer a proof only when its hypotheses and conclusion match the new problem through an explicit connection.
-4. **Orbit.** Work from the last checked position toward the eventuality. A blocked step becomes a smaller bounded problem; return its evidence to the original gate.
-5. **Recover.** Keep the verified movement and its source together. Independent problems can proceed in separate lanes without changing one another.
-
-The next problem begins with what the previous one established, not with an empty record. Speed comes from reducing duplicated work, not from relaxing the proof.
+1. **Map** the whole problem space.
+2. **Bound** the eventuality: constraints, preconditions and success conditions (CPS).
+3. **Recover** the strongest checked midpoint.
+4. **Orbit** toward the intended result; open any missing relation at a smaller depth.
+5. **Return** the exact evidence to its parent gate.
 
 <a name="three-readings"></a>
 
@@ -156,9 +108,7 @@ The next problem begins with what the previous one established, not with an empt
 
 All three refer to the same construction. See the [formal architecture](ARCHITECTURE.md#3-three-lattices).
 
-**Orbit toward the eventuality. If a step will not go through, audit why.** Begin at the last checked result and locate the first unaccounted step. If the missing evidence requires its own work, give that smaller problem its own question, scope, and gate. Apply the same process there. Return its evidence to the same gate in the original problem. The goal is unchanged. The smaller proof counts only when it establishes precisely what that gate required.
-
-A blocked step becomes a smaller problem without replacing the original. Other routes may remain open. An audit may also show that a route is impossible under the current rules.
+A blocked step becomes a smaller problem, not a different goal. Audit the first unsupported movement; carry its witness back to the original gate. Other routes may remain open.
 
 <details>
 <summary>Follow a nested replay</summary>
@@ -167,34 +117,88 @@ The [finite ternary replay](tools/proof-view/LAYER-EVIDENCE.md) keeps two histor
 
 In the workflow the smaller problem is to establish the exact step $40 \to 13$. If its evidence satisfies the original gate, the first route continues from $40$. A statement that merely reaches $1$ does not perform that work.
 
-The [nested-gate Lean proof](SignalY/ProofViewNestedGate.lean) checks the handoff in this model: the next step consumes the exact point and carrier produced by the preceding step, and the chain retains its origin. The [architecture](ARCHITECTURE.md) states what the record must retain: the affine relation, the witness for the exact step, and the alternatives that remain after projection. These are checks of the stated model, not a claim that the viewer executes the full workflow.
+The [nested-gate Lean proof](SignalY/ProofViewNestedGate.lean) checks that each step consumes the actual prior output and retains its origin. This checks the stated model, not an implementation of the entire workflow.
 
 </details>
 
-## Working language
+## Math working language
 
-- **Eventuality:** Name the result under construction. It is the goal, not a promise.
-- **Bound the problem:** Fix the constraints, preconditions, and success conditions (CPS): what may change, what must hold to begin, and what counts as done.
-- **Gate the step:** Examine the evidence for this move. If it is absent or does not fit, the checkpoint does not advance.
-- **Orbit:** From the current position, follow the next supported moves toward the eventuality.
-- **Audit:** When progress stops, locate the first unaccounted step and determine why.
-- **Recover:** Follow retained evidence back to its source. A source that merely fits the result remains a candidate.
-- **C:** Instruct the person or agent to continue from the last checked checkpoint without changing the original problem. It does not mean publish.
+<a name="working-language"></a>
 
-One word suffices when the record already holds the remainder. The original request, the attempts, and the verified steps remain in separate lanes. That is the **sterile environment**: a proposal remains a proposal until the evidence fits, and a proof does not migrate from one problem to another without an exhibited connection.
+A word moves the mathematics along its current affine arc. **C** continues from the last checked position without restating the question.
+
+### Read the state
+
+- **Map**. Open the whole carrier. Find the relationships already checked and the differences still unresolved.
+- **Lock**. Fix R. Under a common translation the displacement $B-A$ stays fixed; under an affine map with linear part $M$, carry the displacement to $M(B-A)$.
+- **Midpoint**. Find the checked relation between the original conditions and the eventuality. Retain it and expose the remaining condition.
+- **Depth**. Open the current unresolved relation as a smaller problem. Keep its parent, entry conditions and required return value.
+- **Leaf**. Return the exact outstanding statement at this depth. Close it only with the required witness.
+
+### Move through the relation
+
+- **Project**. Move through a specified map. Record its image and the information it suppresses.
+- **Fiber**. Fix a reading $y$ and return the exact preimage of $y$ in the permitted carrier. For an affine observation with linear part $M$, the nonempty ambient fiber is $x_0+\ker M$.
+- **Bundle**. Carry a family of fibers indexed by their readings. Keep the source addresses and distinctions between them.
+- **Lift**. Recover a source in the fiber, with its exact membership and residue witness.
+- **Align**. Compare the conditions and result of a retained proof against the next gate. State the exact unmatched condition.
+- **Join**. Compose movements through the same intermediate witness.
+- **Carry**. Transfer a checked relationship through the exhibited correspondence to its next carrier or parent gate.
+
+**Fiber and bundle.** For the reading $x+y=10$, the fiber contains all permitted pairs with sum 10. A bundle carries the fibers for sums 10, 12 and 14 together, without losing which sum each pair belongs to.
+
+### Retain continuity
+
+- **Audit**. Trace the movement to the first unsupported connection. Identify the missing evidence, obstruction or execution failure.
+- **Recover**. Regather the original statement, witnessed movement and last verified position. Reform the route or representation if necessary while retaining R. Resume only where continuity is recovered.
+- **C**. Perform the next justified movement from the current checkpoint.
+
+Depth here belongs to the affine arc. It is not the indentation of a proof tree. In a ternary truncation from width $m$ to $n$ to $l$, each movement changes the observed carrier while retaining the original address. The difference in widths specifies the projected coordinates. The fiber specifies the original members that survive the reading.
+
+For consecutive maps $p$ and $q$, the original fiber over $z$ is the bundle of the fibers of $p$ over the intermediate readings $y$ with $q(y)=z$. Each member retains its own intermediate witness. This is the [bundle composition checked in Lean](SignalY/AffinePathComposition.lean). The [nested gate](SignalY/ProofViewNestedGate.lean) requires the second movement to consume the exact first output.
 
 <details>
-<summary>Controlling an AI conversation through language</summary>
+<summary>Worked examples</summary>
 
-Use affine movement to test whether the AI preserves the original problem as its assumptions, wording and perspective change. [Read the complete working guide](guides/AI-WITH-LANGUAGE.md) for conversational tests, checkpoints, gates, audits and recovery.
+**Fiber — Goldbach.** Fix the even total $n=2m$. Write $p=m-s$ and $q=m+s$. The midpoint stays at $m$, the signed displacement is $2s$, and $p+q=2m$ throughout the fiber. Restrict the carrier to actual prime endpoints to obtain the original question.
+
+**Bundle — Lang–Trotter.** Index matrices by trace $\tau$. Each trace fiber has $a+d=\tau$, so $d=\tau-a$. Carry the fixed-sum relation from the Goldbach fiber into the family of trace fibers. The actual Frobenius membership and prime frequency belong to Lang–Trotter; prime endpoint membership belongs to Goldbach.
+
+**Depth — Goldbach.** At the finite Möbius-bound gate, retain the partial sum $A(k)$ and the smoothed residual $R(k)$. The next movement obeys $R(k+1)-R(k)=A(k)\log((k+1)/k)$. Carry that displacement through the successive cells rather than reconstructing both prefixes. The checked finite bounds return to the weighted-divisor gate.
+
+**Leaf — weighted-divisor gate.** The next target is the strict lower bound on the original coprime weighted sum. It receives the finite Möbius estimates as hypotheses and retains its own logarithmic bound and cutoff. C begins there; it does not repeat the finite table.
+
+**Fiber — Hadamard.** Fix a sign row $u$. For the next row $v$, hold $\langle u,v\rangle=0$ fixed. Intersect that linear fiber with the actual sign carrier. Bundle the compatible rows; the leaf is the missing construction at the required order.
+
+**Join — a path.** The checked replay $202\to40\to13$ retains $40$ as its intermediate witness. Another address, $67$, projects to $13$ as well. The next arc must consume $40$; the shared reading does not authorize substituting $67$.
+
+**Recover — execution.** If the verifier loses its connection, keep the checked source and its receipt. Restore the same source, same target and same conditions. Continue in a new execution carrier if required. A connection failure changes the route; it supplies neither a mathematical contradiction nor a proof.
 
 </details>
+
+<details>
+<summary>Bundle the 50</summary>
+
+The command **bundle the 50** applies to the entire [Grand Challenges midpoint map](reports/left-to-solve/grand-challenges/MIDPOINTS.md), not a difficulty list. The result is six connected working areas. Each root keeps its original address and its own remaining gate.
+
+| Bundle | Depth to open next |
+| --- | --- |
+| Coordinate change and displacement (7) | Recover the invariant under the actual change of representation. At Jacobian, separate the linear inverse from the global polynomial inverse. At Cramér, hold the prime anchor and examine the gap. |
+| Affine combinations and generation (3) | Move inward from a span to an actual generator. In Hodge, Tate and Fujita, recover the required algebraic cycle or section. |
+| Projection, fibers and residues (9) | Hold a reading and expose its exact candidate sources. For Littlewood, retain both residues; for Lang–Trotter, retain the fixed trace; for Elliott–Halberstam, retain the congruence and prime discrepancy. |
+| Iterated and conditional transport (11) | Compose the admitted paths with their intermediate witnesses. For Černý, open the synchronizing word; for Babai–Seress, the diameter bound; for splay trees, compare the accumulated costs. |
+| Incidence, intersection and coverage (8) | Carry the original incidences through the move. For list edge-colouring, do not drop the original lists; for Lovász, retain each visited vertex; for Vizing, retain the actual dominating sets. |
+| Additive relations and spectral counts (12) | Hold the sum or spectral reading and open its remaining count, limit or bound. Goldbach, Hadamard, entropy–influence, log-rank, Lehmer and the other roots retain distinct gates. |
+
+Where no affine arc has been established, keep the question visible with its connection unresolved.
+
+</details>
+
+[Working with AI through language](guides/AI-WITH-LANGUAGE.md) · [Architecture](ARCHITECTURE.md) · [Proofs by affine shape](proofs/README.md)
 
 ## Proofs and examples by affine shape
 
-The mathematics determines the placement, not the subject. A cage, a number sequence and an affine configuration can share a construction without sharing the same conclusion.
-
-**Midpoint audit:** recover the relationship already proved between the original problem and its intended result. Carry the original hypotheses and witnesses with it; work only on the remaining gate. [Repository-wide midpoint audit](proofs/MIDPOINTS.md) · [All 50 Grand Challenges by midpoint](reports/left-to-solve/grand-challenges/MIDPOINTS.md).
+[Repository-wide midpoint audit](proofs/MIDPOINTS.md) · [All 50 Grand Challenges by midpoint](reports/left-to-solve/grand-challenges/MIDPOINTS.md).
 
 | Shape | Shared midpoint | Remaining gate |
 | --- | --- | --- |
@@ -207,7 +211,7 @@ The mathematics determines the placement, not the subject. A cage, a number sequ
 
 A discrete ball records which anchors are reachable under a specified movement budget. The witness records how an anchor was reached. [Discrete balls](BALL-GRAPH.md) · [Cage families by affine operation](CAGE-FAMILIES.md) · [Examples](EXAMPLES.md)
 
-Where an argument depends on [metric, probabilistic, algebraic or analytic structure](proofs/README.md#additional-structure-metric-algebraic-and-analytic-conditions), the additional conditions remain explicit. The shared affine shape does not establish a stronger result.
+[Additional metric, probabilistic, algebraic and analytic conditions](proofs/README.md#additional-structure-metric-algebraic-and-analytic-conditions)
 
 [Full proof area](proofs/README.md) · [Lean source index](proofs/FILES.md) · [Verification record](VERIFICATION.md)
 
@@ -239,7 +243,7 @@ cargo run --manifest-path rust/Cargo.toml --locked --bin proof_view -- --referen
 
 [Left to Solve](https://lefttosolve.com/) lists math problems: some need a proof, some need a faithful Lean statement, and some are known results that still need a checked proof.
 
-[Browse all 49,602 tracking pages](reports/left-to-solve/problems/README.md) or [open the map by affine structure](reports/left-to-solve/PROBLEMS.md). Each problem keeps its original question, checked work, and next step. The aim is to reuse the mathematics across the entire intake without confusing two different questions or counting a tracking page as a proof. The [working record](reports/left-to-solve/README.md) explains how that evidence is tracked.
+[Browse all 49,602 tracking pages](reports/left-to-solve/problems/README.md) or [open the map by affine structure](reports/left-to-solve/PROBLEMS.md). Each page retains the statement, checked work and next gate. The [working record](reports/left-to-solve/README.md) explains how that evidence is tracked.
 
 [Left to Solve proofs by shape](proofs/LEFT-TO-SOLVE.md) shows what Lean checked and what remains open. The [full proof area](proofs/README.md) also includes work outside the catalog.
 
