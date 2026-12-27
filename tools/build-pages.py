@@ -6,7 +6,7 @@ import markdown
 
 # All prose and mathematical examples come from README.md.
 # The generator supplies compact presentation and links; pending obligations have their own Markdown source.
-REPO = "https://github.com/signal-y-observatory/signal-y-observatory"
+REPO = "https://github.com/signal-y-observatory/affinity-affine-mapper"
 parser = argparse.ArgumentParser()
 parser.add_argument("--preview", type=Path)
 parser.add_argument("--check", action="store_true", help="Fail if the generated page differs from the committed HTML")
@@ -108,7 +108,7 @@ def midpoint_record(path):
 midpoint_overview = midpoint_record("proofs/MIDPOINTS.md")
 midpoint_grand = midpoint_record("reports/left-to-solve/grand-challenges/MIDPOINTS.md")
 assert midpoint_grand.count("<details>") + midpoint_grand.count('<details markdown="1">') == 6, "Expected six Grand Challenge groups"
-assert len(re.findall(r'<strong><a href="https://github.com/signal-y-observatory/signal-y-observatory/blob/main/reports/left-to-solve/problems/', midpoint_grand)) == 50, "Expected all 50 original problems"
+assert len(re.findall(r'<strong><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/', midpoint_grand)) == 50, "Expected all 50 original problems"
 
 class Check(HTMLParser):
     def __init__(self):
@@ -204,11 +204,11 @@ page = """<!doctype html>
 <title>""" + html.escape(title) + """</title>
 <meta name="description" content=""" + '"' + html.escape(description, quote=True) + '"' + """>
 <style>""" + style + """</style></head><body>
-<header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks">""" + nav_links + """<a href="https://github.com/signal-y-observatory/signal-y-observatory">Repository ↗</a></div></nav></header>
+<header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks">""" + nav_links + """<a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
 <main>""" + core + """<section id="pending-ledger">""" + pending + midpoint_grand + """</section>
 <section id="midpoint-audit">""" + nest("Repository-wide midpoint audit · 793 source paths", midpoint_overview) + """</section>
 <section aria-labelledby="research"><h2 id="research">Research and reference</h2>""" + reference_html + """</section></main>
-<footer><a href="https://github.com/signal-y-observatory/signal-y-observatory/blob/main/README.md">Repository README</a> · <a href="https://github.com/signal-y-observatory/signal-y-observatory/blob/main/reports/left-to-solve/PENDING.md">Pending ledger</a><!-- README content: """ + readme_blob[:12] + """ --></footer>
+<footer><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/README.md">Repository README</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/PENDING.md">Pending ledger</a><!-- README content: """ + readme_blob[:12] + """ --></footer>
 </body></html>"""
 check = Check()
 check.feed(page)

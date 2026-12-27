@@ -1,6 +1,6 @@
-# Affine Mapper.
+# Affinity - Affine Mapper.
 
-[Enter.](https://signal-y-observatory.github.io/signal-y-observatory/)
+[Enter.](https://signal-y-observatory.github.io/affinity-affine-mapper/)
 
 **Map the entire space first.**
 
@@ -265,6 +265,6 @@ cargo run --manifest-path rust/Cargo.toml --locked --bin proof_view -- --referen
 <a name="what-stays-stable-and-what-transforms"></a>
 <a name="14-how-the-design-lets-work-loop-across-flats"></a>
 
-[Manuscript (PDF)](publications/SignalY.pdf) | [Direct download](https://raw.githubusercontent.com/signal-y-observatory/signal-y-observatory/main/publications/SignalY.pdf)  
+[Manuscript (PDF)](publications/SignalY.pdf) | [Direct download](https://raw.githubusercontent.com/signal-y-observatory/affinity-affine-mapper/main/publications/SignalY.pdf)  
 [Ramanujan - The Shape of Mathematical Thought](RAMANUJAN.md)  
 [Technical notes](README-TECHNICAL.md) · [Architecture](ARCHITECTURE.md) · [SIGNAL-Y](SIGNAL-Y.md) · [License](LICENSE)
