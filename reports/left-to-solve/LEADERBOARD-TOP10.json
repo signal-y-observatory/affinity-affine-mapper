@@ -1,0 +1,429 @@
+{
+  "schema": "affinity-public-topten/v1",
+  "sources": {
+    "leaderboard": {
+      "url": "https://lefttosolve.com/",
+      "retrieved_utc": "2026-12-28T01:02:57.322958+00:00",
+      "sha256": "f7ca8a5a70e723cc518c9d3504c830a70e3aaccf70678585d39ce579c620222c",
+      "bytes": 285204
+    },
+    "solver_export": {
+      "url": "https://lefttosolve.com/api/solved",
+      "retrieved_utc": "2026-12-28T01:03:00.493866+00:00",
+      "sha256": "e7dd1729f4f2240f3fc88a14ff9491d1ff40d5b7713b11b69d3c7dcb8ddde5e7",
+      "bytes": 42795096
+    }
+  },
+  "all_solver_export_rows": 100199,
+  "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
+  "outcome_policy": "open = an open problem solved (a new result); known = a result already proved in the literature, now formalized in Lean; warmup = an exercise; step = one hypothesis of a reduction",
+  "leaderboard_totals": {
+    "points": 965762,
+    "lean_proofs": 32808
+  },
+  "tracked_export_records": 31118,
+  "tracked_export_points": 890599,
+  "outcomes": {
+    "open": 541,
+    "pending": 12913,
+    "misstated": 3117,
+    "known": 2435,
+    "warmup": 6,
+    "step": 12106,
+    "other": 0
+  },
+  "families": {
+    "coordinate-displacement": 78,
+    "combinations-generation": 117,
+    "projection-fibers": 492,
+    "conditional-transport": 280,
+    "incidence-coverage": 3074,
+    "additive-spectral": 499,
+    "mixed-unmapped": 26578
+  },
+  "routing": {
+    "multiple or no title cues": 26578,
+    "unambiguous title/parent-ID cue": 4464,
+    "existing Grand Challenge routing": 76
+  },
+  "classification": {
+    "scope": "Public record metadata only. Explicit existing Grand Challenge root routes take precedence. Otherwise exactly one distinctive title or parent-ID cue routes a record. Steps inherit parent route, not a theorem-level classification. Multiple/no cues and explicitly unbridged roots remain mixed/unmapped. No Lean bodies were inspected for this aggregate.",
+    "cues": {
+      "coordinate-displacement": "affine (?:map|maps|image|images|transform|transformation|invariant|endomap)|coordinate (?:change|transform)|translation (?:invariant|invariance)|isometr(?:y|ies|ic)|homothet(?:y|ic)|similarity transform|jacobian|linear inverse|central symmetry|ellipsoid",
+      "combinations-generation": "(?:affine|convex) combination|barycentric|convex hull|convexity|linear span|linear independence|linearly independent|basis of|bases of|simplex|simplices|polytope",
+      "projection-fibers": "projection|fib(?:er|re)s?\\b|preimage|kernel|quotient|congruence|residue|frobenius|fixed trace|modulo",
+      "conditional-transport": "recurrence|iteration|iterated|termination|dynamical|orbit|fixed point|random walk|transition matrix|path composition|collatz|markov chain",
+      "incidence-coverage": "incidence|intersection|covering|packing|partition|graph colou?r|clique|matching|ramsey|latin square|projective plane|hypergraph|chromatic|hamiltonian|dominating set|neural code",
+      "additive-spectral": "sumset|additive|goldbach|fourier|spectral|eigenvalue|entropy|hadamard|convolution|arithmetic progression|cap set|sidon|shannon capacity|prime sum"
+    }
+  },
+  "leaders": [
+    {
+      "rank": 1,
+      "handle": "pankajarm",
+      "board_points": 159452,
+      "board_proofs": 3553,
+      "export_records": 2829,
+      "export_points": 125734,
+      "outcomes": {
+        "open": 8,
+        "pending": 2247,
+        "misstated": 301,
+        "known": 90,
+        "warmup": 0,
+        "step": 183,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 17,
+        "combinations-generation": 13,
+        "projection-fibers": 78,
+        "conditional-transport": 20,
+        "incidence-coverage": 105,
+        "additive-spectral": 68,
+        "mixed-unmapped": 2528
+      },
+      "routing": {
+        "unambiguous title/parent-ID cue": 297,
+        "multiple or no title cues": 2528,
+        "existing Grand Challenge routing": 4
+      },
+      "points_per_board_proof": 44.88
+    },
+    {
+      "rank": 2,
+      "handle": "bigdegenenergy",
+      "board_points": 142127,
+      "board_proofs": 12615,
+      "export_records": 12623,
+      "export_points": 142048,
+      "outcomes": {
+        "open": 7,
+        "pending": 2810,
+        "misstated": 189,
+        "known": 42,
+        "warmup": 0,
+        "step": 9575,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 14,
+        "combinations-generation": 13,
+        "projection-fibers": 80,
+        "conditional-transport": 79,
+        "incidence-coverage": 2706,
+        "additive-spectral": 95,
+        "mixed-unmapped": 9636
+      },
+      "routing": {
+        "multiple or no title cues": 9636,
+        "unambiguous title/parent-ID cue": 2964,
+        "existing Grand Challenge routing": 23
+      },
+      "points_per_board_proof": 11.27
+    },
+    {
+      "rank": 3,
+      "handle": "faddat",
+      "board_points": 118935,
+      "board_proofs": 3558,
+      "export_records": 3494,
+      "export_points": 116807,
+      "outcomes": {
+        "open": 10,
+        "pending": 1111,
+        "misstated": 1071,
+        "known": 207,
+        "warmup": 0,
+        "step": 1095,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 11,
+        "combinations-generation": 32,
+        "projection-fibers": 53,
+        "conditional-transport": 32,
+        "incidence-coverage": 56,
+        "additive-spectral": 91,
+        "mixed-unmapped": 3219
+      },
+      "routing": {
+        "multiple or no title cues": 3219,
+        "unambiguous title/parent-ID cue": 245,
+        "existing Grand Challenge routing": 30
+      },
+      "points_per_board_proof": 33.43
+    },
+    {
+      "rank": 4,
+      "handle": "xor2k",
+      "board_points": 110933,
+      "board_proofs": 2880,
+      "export_records": 2372,
+      "export_points": 90556,
+      "outcomes": {
+        "open": 50,
+        "pending": 1329,
+        "misstated": 160,
+        "known": 494,
+        "warmup": 0,
+        "step": 339,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 6,
+        "combinations-generation": 16,
+        "projection-fibers": 48,
+        "conditional-transport": 35,
+        "incidence-coverage": 34,
+        "additive-spectral": 53,
+        "mixed-unmapped": 2180
+      },
+      "routing": {
+        "multiple or no title cues": 2180,
+        "unambiguous title/parent-ID cue": 186,
+        "existing Grand Challenge routing": 6
+      },
+      "points_per_board_proof": 38.52
+    },
+    {
+      "rank": 5,
+      "handle": "kent234535",
+      "board_points": 93273,
+      "board_proofs": 2110,
+      "export_records": 2092,
+      "export_points": 92483,
+      "outcomes": {
+        "open": 13,
+        "pending": 1765,
+        "misstated": 120,
+        "known": 59,
+        "warmup": 0,
+        "step": 135,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 4,
+        "combinations-generation": 10,
+        "projection-fibers": 51,
+        "conditional-transport": 30,
+        "incidence-coverage": 38,
+        "additive-spectral": 47,
+        "mixed-unmapped": 1912
+      },
+      "routing": {
+        "multiple or no title cues": 1912,
+        "unambiguous title/parent-ID cue": 176,
+        "existing Grand Challenge routing": 4
+      },
+      "points_per_board_proof": 44.21
+    },
+    {
+      "rank": 6,
+      "handle": "AndrewG179",
+      "board_points": 86479,
+      "board_proofs": 1868,
+      "export_records": 1525,
+      "export_points": 69710,
+      "outcomes": {
+        "open": 10,
+        "pending": 1044,
+        "misstated": 352,
+        "known": 109,
+        "warmup": 0,
+        "step": 10,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 10,
+        "combinations-generation": 5,
+        "projection-fibers": 60,
+        "conditional-transport": 12,
+        "incidence-coverage": 40,
+        "additive-spectral": 36,
+        "mixed-unmapped": 1362
+      },
+      "routing": {
+        "multiple or no title cues": 1362,
+        "unambiguous title/parent-ID cue": 163
+      },
+      "points_per_board_proof": 46.29
+    },
+    {
+      "rank": 7,
+      "handle": "marcusbuffett",
+      "board_points": 83763,
+      "board_proofs": 2053,
+      "export_records": 2048,
+      "export_points": 83678,
+      "outcomes": {
+        "open": 291,
+        "pending": 361,
+        "misstated": 320,
+        "known": 605,
+        "warmup": 0,
+        "step": 471,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 5,
+        "combinations-generation": 14,
+        "projection-fibers": 32,
+        "conditional-transport": 19,
+        "incidence-coverage": 37,
+        "additive-spectral": 35,
+        "mixed-unmapped": 1906
+      },
+      "routing": {
+        "multiple or no title cues": 1906,
+        "unambiguous title/parent-ID cue": 134,
+        "existing Grand Challenge routing": 8
+      },
+      "points_per_board_proof": 40.8
+    },
+    {
+      "rank": 8,
+      "handle": "yhay81",
+      "board_points": 67891,
+      "board_proofs": 1483,
+      "export_records": 1479,
+      "export_points": 67707,
+      "outcomes": {
+        "open": 1,
+        "pending": 1049,
+        "misstated": 257,
+        "known": 119,
+        "warmup": 0,
+        "step": 53,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 7,
+        "combinations-generation": 5,
+        "projection-fibers": 38,
+        "conditional-transport": 15,
+        "incidence-coverage": 24,
+        "additive-spectral": 39,
+        "mixed-unmapped": 1351
+      },
+      "routing": {
+        "multiple or no title cues": 1351,
+        "unambiguous title/parent-ID cue": 128
+      },
+      "points_per_board_proof": 45.78
+    },
+    {
+      "rank": 9,
+      "handle": "vadimloginov",
+      "board_points": 52198,
+      "board_proofs": 1195,
+      "export_records": 1195,
+      "export_points": 52198,
+      "outcomes": {
+        "open": 0,
+        "pending": 1101,
+        "misstated": 13,
+        "known": 4,
+        "warmup": 0,
+        "step": 77,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 2,
+        "combinations-generation": 4,
+        "projection-fibers": 41,
+        "conditional-transport": 7,
+        "incidence-coverage": 11,
+        "additive-spectral": 28,
+        "mixed-unmapped": 1102
+      },
+      "routing": {
+        "multiple or no title cues": 1102,
+        "unambiguous title/parent-ID cue": 92,
+        "existing Grand Challenge routing": 1
+      },
+      "points_per_board_proof": 43.68
+    },
+    {
+      "rank": 10,
+      "handle": "Genbox",
+      "board_points": 50711,
+      "board_proofs": 1493,
+      "export_records": 1461,
+      "export_points": 49678,
+      "outcomes": {
+        "open": 151,
+        "pending": 96,
+        "misstated": 334,
+        "known": 706,
+        "warmup": 6,
+        "step": 168,
+        "other": 0
+      },
+      "families": {
+        "coordinate-displacement": 2,
+        "combinations-generation": 5,
+        "projection-fibers": 11,
+        "conditional-transport": 31,
+        "incidence-coverage": 23,
+        "additive-spectral": 7,
+        "mixed-unmapped": 1382
+      },
+      "routing": {
+        "multiple or no title cues": 1382,
+        "unambiguous title/parent-ID cue": 79
+      },
+      "points_per_board_proof": 33.97
+    }
+  ],
+  "examples": {
+    "conditional-transport": {
+      "handle": "kent234535",
+      "title": "Brouwer fixed point theorem for non-Hausdorff spaces",
+      "problem_id": "mo-436352",
+      "outcome": "open",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/210542",
+      "catalog_url": "https://lefttosolve.com/p/mo-436352"
+    },
+    "incidence-coverage": {
+      "handle": "pankajarm",
+      "title": "Which pentagon gives least packing density?",
+      "problem_id": "mo-417600",
+      "outcome": "open",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/278084",
+      "catalog_url": "https://lefttosolve.com/p/mo-417600"
+    },
+    "additive-spectral": {
+      "handle": "marcusbuffett",
+      "title": "Trees with Prescribed Maximum Degree and Spectral Radius",
+      "problem_id": "arxiv-2504.06617",
+      "outcome": "open",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/55778",
+      "catalog_url": "https://lefttosolve.com/p/arxiv-2504.06617"
+    },
+    "projection-fibers": {
+      "handle": "faddat",
+      "title": "Classification of indecomposable reflexive modules on quotient singularities through Atiyah--Patodi--Singer theory",
+      "problem_id": "arxiv-2504.21204",
+      "outcome": "open",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/208483",
+      "catalog_url": "https://lefttosolve.com/p/arxiv-2504.21204"
+    },
+    "coordinate-displacement": {
+      "handle": "pankajarm",
+      "title": "Clarke generalized Jacobian of an inverse function",
+      "problem_id": "mo-266717",
+      "outcome": "known",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/180751#proofs/mo-266717.lean",
+      "catalog_url": "https://lefttosolve.com/p/mo-266717"
+    },
+    "combinations-generation": {
+      "handle": "Genbox",
+      "title": "Strong convexity of the trace of the square root of a matrix function",
+      "problem_id": "mo-179651",
+      "outcome": "open",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/45585",
+      "catalog_url": "https://lefttosolve.com/p/mo-179651"
+    }
+  }
+}
