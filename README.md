@@ -133,7 +133,7 @@ A word moves the mathematics along its current affine arc. **C** continues from 
 - **Lock**. Fix R. Under a common translation the displacement $B-A$ stays fixed; under an affine map with linear part $M$, carry the displacement to $M(B-A)$.
 - **Midpoint**. Find the checked relation between the original conditions and the eventuality. Retain it and expose the remaining condition.
 - **Depth**. Open the current unresolved relation as a smaller problem. Keep its parent, entry conditions and required return value.
-- **Leaf**. Return the exact outstanding statement at this depth. Close it only with the required witness.
+- **Leaf**. Move to the first unresolved statement on this arc. Keep its root, parent, hypotheses, checked siblings and the exact return value. Close it only with the required witness; then carry the result back through the parent. If evidence is missing, keep the leaf open. C resumes here, not at the root.
 
 ### Move through the relation
 
@@ -167,6 +167,8 @@ For consecutive maps $p$ and $q$, the original fiber over $z$ is the bundle of t
 **Depth — Goldbach.** At the finite Möbius-bound gate, retain the partial sum $A(k)$ and the smoothed residual $R(k)$. The next movement obeys $R(k+1)-R(k)=A(k)\log((k+1)/k)$. Carry that displacement through the successive cells rather than reconstructing both prefixes. The checked finite bounds return to the weighted-divisor gate.
 
 **Leaf — weighted-divisor gate.** The next target is the strict lower bound on the original coprime weighted sum. It receives the finite Möbius estimates as hypotheses and retains its own logarithmic bound and cutoff. C begins there; it does not repeat the finite table.
+
+**Leaf — Union-closed.** The R3.H2 leaf asks for a coordinate whose unmatched upper fibers are at least as numerous as its unmatched lower fibers. Erase that coordinate to identify the carrier; doubleton fibers cancel exactly. Find a distinct upper target for each lower source, or prove the same count inequality directly. Verify the universal claim, join it with the checked sibling and carry it back through the parent. A single balanced example or partial matching does not close the leaf.
 
 **Fiber — Hadamard.** Fix a sign row $u$. For the next row $v$, hold $\langle u,v\rangle=0$ fixed. Intersect that linear fiber with the actual sign carrier. Bundle the compatible rows; the leaf is the missing construction at the required order.
 
