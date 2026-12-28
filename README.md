@@ -93,7 +93,7 @@ These are potential applications; not every object or problem in them is affine.
 1. **Map** the whole problem space.
 2. **Bound** the eventuality: constraints, preconditions and success conditions (CPS).
 3. **Recover** the strongest checked midpoint.
-4. **Orbit** toward the intended result; open any missing relation at a smaller depth.
+4. **Orbit** toward the intended result; open the missing relation as an exact leaf and retain its required return.
 5. **Return** the exact evidence to its parent gate.
 
 <a name="three-readings"></a>
@@ -132,7 +132,7 @@ A word moves the mathematics along its current affine arc. **C** continues from 
 - **Map**. Open the whole carrier. Find the relationships already checked and the differences still unresolved.
 - **Lock**. Fix R. Under a common translation the displacement $B-A$ stays fixed; under an affine map with linear part $M$, carry the displacement to $M(B-A)$.
 - **Midpoint**. Find the checked relation between the original conditions and the eventuality. Retain it and expose the remaining condition.
-- **Depth**. Open the current unresolved relation as a smaller problem. Keep its parent, entry conditions and required return value.
+- **Depth**. Move along the same relation through a new observation or an admitted direction. Name the carrier before and after the movement, what stayed fixed, and the distinction gained or lost. If the carrier did not change, the step adds no new carrier distinction.
 - **Leaf**. Move to the first unresolved statement on this arc. Keep its root, parent, hypotheses, checked siblings and the exact return value. Close it only with the required witness; then carry the result back through the parent. If evidence is missing, keep the leaf open. C resumes here, not at the root.
 
 ### Move through the relation
@@ -152,6 +152,8 @@ A word moves the mathematics along its current affine arc. **C** continues from 
 - **Audit**. Trace the movement to the first unsupported connection. Identify the missing evidence, obstruction or execution failure.
 - **Recover**. Regather the original statement, witnessed movement and last verified position. Reform the route or representation if necessary while retaining R. Resume only where continuity is recovered.
 - **C**. Perform the next justified movement from the current checkpoint.
+
+**More depth.** Continue inward or outward from the present carrier. For a linear carrier, inward, add a reading $F$ and narrow the compatible directions from $K$ to $K\cap\ker F$. Outward, admit a generator $G$ and expand the reachable directions from $D$ to $D+\operatorname{im}G$. Retain the same origin and relationship; return the exact new distinction or direction. If the carrier is unchanged, the move is redundant at this depth. For example, after $x+y=10$, the reading $2x+2y=20$ adds nothing; $x-y=-4$ recovers $(3,7)$. Outward, admitting $(1,-1)$ from that point recovers the fixed-sum line. Deeper is not another explanation; it is a witnessed change in the carrier.
 
 Depth here belongs to the affine arc. It is not the indentation of a proof tree. In a ternary truncation from width $m$ to $n$ to $l$, each movement changes the observed carrier while retaining the original address. The difference in widths specifies the projected coordinates. The fiber specifies the original members that survive the reading.
 
