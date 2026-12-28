@@ -357,7 +357,6 @@ header{padding-top:28px}
 main{padding-top:60px;padding-bottom:48px}
 .hero{margin-bottom:24px}
 .hero h1{text-align:center}
-.hero-audio{max-width:480px;margin:0 auto 20px;text-align:center}.hero-audio audio{display:block;width:100%;max-width:100%}
 h1,h2,h3,strong{color:var(--bright)}
 h1{font-size:clamp(2.1rem,5vw,3.25rem);font-weight:650;letter-spacing:-.055em;line-height:1.1;margin:0 0 22px;text-wrap:balance}
 .lead{font-size:1.2rem;margin:0}
@@ -418,7 +417,6 @@ method_archive = (core[method_at:ex_at] + nest("Worked example · B−A=2", core
                   + nest("Why affine work is faster", core[why_at:why_at + affine_formula.start()]))
 core = core[:method_at] + affine_formula.group(0)
 reference_html = method_archive + reference_html
-core = core.replace("</h1>\n", "</h1>\n" + '<div class="hero-audio"><audio controls preload="metadata" src="assets/how-affine-geometry-unifies-unsolved-mathematics.mp3" aria-label="How Affine Geometry Unifies Unsolved Mathematics"></audio></div>' + "\n", 1)
 page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>""" + html.escape(title) + """</title>
@@ -460,8 +458,7 @@ check.feed(page)
 assert all(f in check.ids for f in check.fragments), set(check.fragments) - check.ids
 assert check.h1 == 1
 assert "midpoint-audit" in check.ids and "grand-challenges-by-midpoint" in check.ids
-assert check.audio == 1 and check.audio_sources == ["assets/how-affine-geometry-unifies-unsolved-mathematics.mp3"], "Expected the new recording"
-assert (root / "docs" / check.audio_sources[0]).is_file(), "Missing audio asset"
+assert check.audio == 0 and not check.audio_sources, "Unexpected audio player"
 out = args.preview or root / "docs"
 if args.check:
     assert (out / "index.html").read_bytes() == page.encode("utf-8"), "Pages is stale: regenerate from README.md"
@@ -471,4 +468,4 @@ else:
     (out / "index.html").write_text(page, encoding="utf-8", newline="\n")
     (out / ".nojekyll").touch()
 print("PAGE VERIFIED:", out / "index.html")
-print("README content parity verified; research nested; pending ledger and midpoint records rendered; audio player verified; all local anchors resolve")
+print("README content parity verified; research nested; pending ledger and midpoint records rendered; no audio player; all local anchors resolve")
