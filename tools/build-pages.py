@@ -156,10 +156,125 @@ rendered_check = Check()
 rendered_check.feed(parity_markup)
 assert " ".join("".join(source_check.text).split()) == " ".join("".join(rendered_check.text).split()), "README/Page content divergence"
 assert source_check.structure == rendered_check.structure, "README/Page ordered headings, tables, or links differ"
-nav_links = ('<a href="#' + heading_id + '">Core</a>'
-             '<a href="#pending-proofs">Pending proofs</a>'
-             '<a href="#midpoint-audit">Midpoint audit</a>'
-             '<a href="#research">Research</a>')
+# The six affine families are the page's single primary research index.
+# Every Grand Challenge and every supplemental pending row is routed once;
+# the originating Markdown remains untouched and linked from the page.
+families = [
+    ("coordinate-displacement", "Coordinate change and displacement", "Change the origin or coordinates; keep the directed relationship.", 7),
+    ("combinations-generation", "Affine combinations and generation", "Construct from existing points; keep the parent relation.", 3),
+    ("projection-fibers", "Projection, fibers and residues", "Change the reading; keep the witness that recovers its source.", 9),
+    ("conditional-transport", "Iterated and conditional transport", "Compose admitted steps; keep the intermediate witness.", 11),
+    ("incidence-coverage", "Incidence, intersection and coverage", "Change the configuration; keep its actual connections.", 8),
+    ("additive-spectral", "Additive relations and spectral counts", "Group sums or spectra; keep the multiplicity and constraints.", 12),
+]
+
+def display_text(value):
+    return html.unescape(re.sub(r"<[^>]+>", "", value)).strip()
+
+# Extract the existing, source-rendered shared relations. No proof claim is
+# introduced by the layout. Each family retains the source's gate and links.
+shared_match = re.search(r'(<h2 id="shared-relationships">.*?</h2>\s*)(<table>.*?</table>)',
+                         midpoint_overview, re.S)
+assert shared_match, "Missing shared-relationship audit"
+shared_rows = re.findall(r'<tr>\s*<td>(.*?)</td>\s*<td>(.*?)</td>\s*<td>(.*?)</td>\s*</tr>',
+                         shared_match.group(2), re.S)
+assert len(shared_rows) == len(families)
+for (slug, name, hint, count), row in zip(families, shared_rows):
+    assert display_text(row[0]) == name, "Shared audit family order changed"
+midpoint_archive = midpoint_overview[:shared_match.start(2)] + (
+    '<p><a href="#affine-families">Shared relationships and remaining gates appear in the six affine families above.</a></p>'
+    + midpoint_overview[shared_match.end(2):])
+
+def extract_groups(markup):
+    return list(re.finditer(r'<details>\s*<summary>(.*?)</summary>\s*<ul>\s*(.*?)\s*</ul>\s*</details>',
+                            markup, re.S))
+def extract_rows(markup):
+    return re.findall(r'<li>(.*?)</li>', markup, re.S)
+
+grand_groups = extract_groups(midpoint_grand)
+assert len(grand_groups) == 6
+pending_groups = extract_groups(pending)
+assert len(pending_groups) == 4
+# These 16 existing tracks are routed by their primary mathematical
+# relationship, rather than by discipline. Boundaries remain verbatim.
+pending_routes = {
+    "Odd-cycle Shannon capacity": 5,
+    "Erdős 723": 4, "Erdős 724": 4, "Three MOLS at order ten": 4,
+    "Erdős 1159": 4, "Cap-set configurations": 5, "Green 50": 5,
+    "Covering all but k points": 4,
+    "Minimum-area lattice parallelogram": 0,
+    "Counting lattice polytopes by volume": 1,
+    "Voronoi conjecture": 4, "Affine images of plane sets": 0,
+    "Affine invariant of convex bodies": 0,
+    "Affine characterization of ellipsoids": 0, "Khintchine divergence": 2,
+    "Collatz": 3,
+}
+routed = [[] for _ in families]
+seen = set()
+for group in pending_groups:
+    for row in extract_rows(group.group(2)):
+        title_match = re.search(r'<a\b[^>]*>(.*?)</a>', row, re.S)
+        assert title_match
+        label = display_text(title_match.group(1))
+        assert label in pending_routes and label not in seen, label
+        seen.add(label)
+        routed[pending_routes[label]].append(row)
+assert seen == set(pending_routes), "Missing supplemental track"
+
+def leaf(row, prefix):
+    first_link = re.search(r'<a\b[^>]*>(.*?)</a>', row, re.S)
+    assert first_link, "Missing original problem link"
+    label = display_text(first_link.group(1))
+    return ('<details class="leaf"><summary>' + html.escape(label) +
+            '</summary><div class="leaf-body">' + row +
+            '</div></details>')
+
+family_cards = []
+total_grand = 0
+for i, ((slug, name, hint, count), row, group) in enumerate(zip(families, shared_rows, grand_groups)):
+    assert display_text(group.group(1)).startswith(name), "Grand Challenge family order changed"
+    rows = extract_rows(group.group(2))
+    assert len(rows) == count, name
+    total_grand += len(rows)
+    grand_leaves = "".join(leaf(r, "grand") for r in rows)
+    supplemental_leaves = "".join(leaf(r, "additional") for r in routed[i])
+    family_cards.append(
+        '<details class="family" id="' + slug + '">'
+        '<summary><span class="family-title">' + html.escape(name) + '</span>'
+        '<span class="family-hint">' + html.escape(hint) + '</span>'
+        '<span class="family-count">' + str(count) + ' grand · ' + str(len(routed[i])) + ' additional</span></summary>'
+        '<div class="family-body"><dl class="relation">'
+        '<dt>Shared midpoint</dt><dd>' + row[1] + '</dd>'
+        '<dt>Remaining gate</dt><dd>' + row[2] + '</dd></dl>'
+        '<details class="family-group"><summary>Grand Challenges · ' + str(count) + '</summary>'
+        + grand_leaves + '</details>'
+        + ('<details class="family-group"><summary>Additional tracks · ' + str(len(routed[i])) +
+           '</summary>' + supplemental_leaves + '</details>' if routed[i] else '')
+        + '</div></details>')
+assert total_grand == 50 and sum(map(len, routed)) == 16
+
+def without_groups(markup, groups):
+    for group in reversed(groups):
+        markup = markup[:group.start()] + markup[group.end():]
+    return markup
+
+# Retain every row verbatim in a family leaf. Keep the methodology, original
+# scope and dated receipt material in the corresponding audit archives.
+pending_archive = without_groups(pending, pending_groups)
+grand_archive = without_groups(midpoint_grand, grand_groups)
+affine_index = ('<section id="affine-families" aria-labelledby="affine-index-title">'
+    '<h2 id="affine-index-title">The affine families.</h2>'
+    '<p class="index-note">One shared relationship, many original questions. '
+    'Open a family to recover the midpoint, the remaining gate and the exact proof targets.</p>'
+    + "".join(family_cards) +
+    '<p class="index-foot">50 Grand Challenges · 16 additional tracks. These are research tracks, not solved roots or guaranteed submissions.</p></section>')
+
+nav_links = ('<a href="#affine-families">Affine families</a>'
+             '<a href="#math-working-language">Working language</a>'
+             '<a href="#pending-ledger">Proof status</a>')
+
+# Preserve the canonical README markup and audit every source link through the
+# new disclosure layout. The visible hero stays short; references stay nested.
 
 style="""
 :root{color-scheme:dark;--bg:#151515;--fg:#d5d5d2;--bright:#f4f3ef;--muted:#b0b0ad;--line:#3b3b3b;--mono:ui-monospace,"Cascadia Code",Consolas,monospace}
@@ -200,8 +315,39 @@ th{color:var(--muted);font-weight:600}pre{overflow:auto;padding:14px;background:
 footer{border-top:1px solid var(--line);padding-top:18px;padding-bottom:30px;color:var(--muted);font:12px/1.6 var(--mono)}
 footer a{color:var(--muted)}
 @media(max-width:620px){header,main,footer{padding-inline:20px}header{padding-top:18px}main{padding-top:38px}body{font-size:15px}.nav{gap:8px}.navlinks{width:100%;gap:10px 15px}h1{font-size:clamp(2rem,9vw,2.8rem)}h2{margin-top:32px}td,th{font-size:.78rem;padding:8px 5px}details[open] details{margin-left:.4rem}}
+.index-note,.index-foot{color:var(--muted);font-size:.92rem}
+#affine-families{margin-top:30px}
+#affine-index-title{margin-top:0}
+.family{padding:16px 0}
+.family>summary{display:grid;grid-template-columns:1fr auto;gap:3px 14px;list-style:none;position:relative;padding-right:22px}
+.family>summary::-webkit-details-marker{display:none}
+.family>summary::after{content:"+";position:absolute;right:0;top:0;color:var(--muted);font:18px/1.4 var(--mono)}
+.family[open]>summary::after{content:"−"}
+.family-title{font-size:1.05rem;font-weight:700}
+.family-hint{grid-column:1/-1;font-weight:400;font-size:.83rem;color:var(--muted);line-height:1.5}
+.family-count{grid-column:2;grid-row:1;font:11px/1.8 var(--mono);color:var(--muted);white-space:nowrap}
+.family-body{border-left:1px solid var(--line);padding:0 0 0 16px}
+.relation{margin:0 0 10px}.relation dt{color:var(--bright);font-weight:650;font-size:.8rem}
+.relation dd{margin:3px 0 14px;font-size:.94rem}
+.family-group{padding:10px 0}.leaf{padding:9px 0}
+.leaf>summary{font-size:.9rem;font-weight:500}
+.leaf-body{font-size:.91rem;overflow-wrap:anywhere}.leaf-body p{margin:0 0 9px}
+.secondary{margin-top:32px;border-top:1px solid var(--line)}
+.hero{margin-bottom:12px}.hero .lead{text-align:center}
+main{padding-top:36px}
+h2{margin-top:25px}
+@media(max-width:620px){.family>summary{grid-template-columns:1fr;gap:3px}.family-count{grid-row:auto;grid-column:1}.family-hint{grid-row:auto}.family-body{padding-left:10px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 """
+ex_at = core.index('<h2 id="example">')
+why_at = core.index('<h2 id="why-affine-work-is-faster">')
+method_at = core.index('<details class="reference"')
+affine_formula = re.search(r'<p>An affine map has the form .*?</p>', core[why_at:], re.S)
+assert affine_formula, "Missing visible affine identity"
+method_archive = (core[method_at:ex_at] + nest("Worked example · B−A=2", core[ex_at:why_at])
+                  + nest("Why affine work is faster", core[why_at:why_at + affine_formula.start()]))
+core = core[:method_at] + affine_formula.group(0)
+reference_html = method_archive + reference_html
 core = core.replace("</h1>\n", "</h1>\n" + '<div class="hero-audio"><audio controls preload="metadata" src="assets/how-affine-geometry-unifies-unsolved-mathematics.mp3" aria-label="How Affine Geometry Unifies Unsolved Mathematics"></audio></div>' + "\n", 1)
 page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -209,11 +355,35 @@ page = """<!doctype html>
 <meta name="description" content=""" + '"' + html.escape(description, quote=True) + '"' + """>
 <style>""" + style + """</style></head><body>
 <header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks">""" + nav_links + """<a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
-<main>""" + core + """<section id="pending-ledger">""" + pending + midpoint_grand + """</section>
-<section id="midpoint-audit">""" + nest("Repository-wide midpoint audit · 793 source paths", midpoint_overview) + """</section>
-<section aria-labelledby="research"><h2 id="research">Research and reference</h2>""" + reference_html + """</section></main>
+<main>""" + core + affine_index + """
+<section id="pending-ledger" class="secondary">""" + nest("Proof status and submission receipts", '<p class="index-note">Published audit snapshot. Current external status: <a href="https://lefttosolve.com/a/signal-y-observatory">Left to Solve profile</a>.</p>' + pending_archive + grand_archive) + """</section>
+<section id="midpoint-audit">""" + nest("Repository-wide midpoint and proof audit", midpoint_archive) + """</section>
+<section aria-labelledby="research"><h2 id="research">Research and method</h2>""" + nest("Working language, transfer examples and reference", reference_html) + """</section></main>
 <footer><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/README.md">Repository README</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/PENDING.md">Pending ledger</a><!-- README content: """ + readme_blob[:12] + """ --></footer>
-</body></html>"""
+<script>
+(function(){
+  function reveal(){
+    var id=location.hash.slice(1);
+    if(!id)return;
+    try{id=decodeURIComponent(id)}catch(e){return}
+    var target=document.getElementById(id)||document.getElementsByName(id)[0];
+    if(!target)return;
+    for(var el=target;el;el=el.parentElement){if(el.tagName==="DETAILS")el.open=true}
+    target.scrollIntoView({block:"start"});
+  }
+  window.addEventListener("hashchange",reveal);
+  window.addEventListener("DOMContentLoaded",reveal);
+  document.addEventListener("click",function(e){var link=e.target.closest('a[href^="#"]');if(link&&link.hash===location.hash)reveal()});
+})();
+</script></body></html>"""
+# The regrouping may reorder the original content, but it must not lose any
+# source link occurrence (including all Grand Challenge leaves).
+from collections import Counter
+before_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', rendered + pending + midpoint_grand + midpoint_overview))
+after_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', page))
+assert not (before_links - after_links), "Missing links: " + str(before_links - after_links)
+assert page.count('class="leaf"') == 66
+assert page.count('class="family"') == 6
 check = Check()
 check.feed(page)
 assert all(f in check.ids for f in check.fragments), set(check.fragments) - check.ids
