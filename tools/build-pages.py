@@ -18,7 +18,7 @@ title_match = re.match(r"^# ([^\n]+)", readme)
 assert title_match, "README must begin with a title"
 title = title_match.group(1)
 # Use the affine explanation from the README for the search/link description.
-description = next((p.replace("$", "") for p in readme.split("\n\n")
+description = next((p.replace("$", "").replace("`", "") for p in readme.split("\n\n")
                     if p.startswith("An affine map has the form ")), title)
 readme_blob = subprocess.check_output(["git", "hash-object", str(source)], cwd=root, text=True).strip()
 paths = set(subprocess.check_output(["git", "ls-files", "--cached"], cwd=root, text=True, encoding="utf-8").splitlines())
@@ -64,7 +64,7 @@ parts = re.split(r'(?=<h2 id="[^"]+">)', rest)
 introduction = parts[0]
 assert introduction.strip(), "Missing core introduction"
 core = ('<section class="hero" aria-labelledby="' + heading_id + '">' + heading + "\n"
-        + lead.replace("<p>", '<p class="lead">', 1) + "</section>" + introduction)
+        + lead.replace("<p>", '<p class="lead">', 1) + introduction + "</section>")
 research_ids = ("math-working-language", "proofs-and-examples-by-affine-shape", "left-to-solve")
 research_labels = ("Math working language", "Proofs and examples by affine shape", "Left to Solve")
 research_parts = []
@@ -255,8 +255,8 @@ affine_index = ('<section id="affine-families" aria-labelledby="affine-index-tit
     + "".join(family_cards) +
     '<p class="index-foot">50 Grand Challenges · 16 additional tracks. These are research tracks, not solved roots or guaranteed submissions.</p></section>')
 
-nav_links = ('<a href="#affine-families">Affine families</a>'
-             '<a href="#math-working-language">Working language</a>'
+nav_links = ('<a href="#affine-families">Families</a>'
+             '<a href="#math-working-language">Language</a>'
              '<a href="#pending-ledger">Proof status</a>')
 
 # Preserve the canonical README markup and audit every source link through the
@@ -318,10 +318,10 @@ footer a{color:var(--muted)}
 .leaf>summary{font-size:.9rem;font-weight:500}
 .leaf-body{font-size:.91rem;overflow-wrap:anywhere}.leaf-body p{margin:0 0 9px}
 .secondary{margin-top:32px;border-top:1px solid var(--line)}
-.hero{margin-bottom:12px}.hero .lead{text-align:center}
+.hero{margin-bottom:24px;text-align:center}.hero .lead{font-size:1.16rem;line-height:1.55;margin:0 auto 18px;max-width:38rem}.hero p:not(.lead){max-width:38rem;margin:0 auto 12px;line-height:1.58}.hero code{font-weight:600;white-space:nowrap}.hero strong>code{font-size:1.08em}.hero p:last-child{margin-bottom:0}
 main{padding-top:36px}
 h2{margin-top:25px}
-@media(max-width:620px){.family>summary{grid-template-columns:1fr;gap:3px}.family-count{grid-row:auto;grid-column:1}.family-hint{grid-row:auto}.family-body{padding-left:10px}}
+@media(max-width:620px){main{padding-top:24px}.hero{margin-bottom:22px}.hero .lead{font-size:1.04rem;margin-bottom:12px}.hero p:not(.lead){font-size:.94rem;line-height:1.52}.navlinks{gap:6px 12px}.family>summary{grid-template-columns:1fr;gap:3px}.family-count{grid-row:auto;grid-column:1}.family-hint{grid-row:auto}.family-body{padding-left:10px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 """
 page = """<!doctype html>

@@ -2,14 +2,13 @@
 
 [Enter.](https://signal-y-observatory.github.io/affinity-affine-mapper/)
 
-**Map the entire space first.** Start with what moves and what stays fixed. Find the strongest checked midpoint; prove a shared relationship once and retain each problem's original conditions and witnesses.
+**Map the entire space first.** Start with what moves and what stays fixed.
 
-An affine map has the form $f(x)=Mx+t$. If $B-A=r$, then $f(B)-f(A)=Mr$. The common offset cancels. Affine combinations are also preserved.
+An affine map has the form `f(x) = Mx + t`.
 
-<a name="example"></a>
-<a name="why-affine-work-is-faster"></a>
+**`B − A = r ⇒ f(B) − f(A) = Mr`**
 
-For example, $A=-1$, $B=1$ gives $r=2$. Translating both by $-4$ gives $(-5,-3)$ with the same displacement. [Lean proof](SignalY/AffineTranslationMovement.lean).
+The offset cancels; affine combinations are preserved. Prove a shared relationship once, keeping its conditions and witnesses.
 
 ## Math working language
 
@@ -17,7 +16,12 @@ For example, $A=-1$, $B=1$ gives $r=2$. Translating both by $-4$ gives $(-5,-3)$
 <a name="model"></a>
 <a name="how-the-work-moves"></a>
 
-A word directs mathematical movement from a present referent while retaining its relationship to the past. $A$ is the held referent, $B$ the present, and $r=B-A$ their directed difference in a common affine carrier.
+A word directs mathematical movement from a present referent while retaining its relationship to the past. `A` is the held referent, `B` the present, and `r = B − A` their directed difference in a common affine carrier.
+
+<a name="example"></a>
+<a name="why-affine-work-is-faster"></a>
+
+Example: `A = −1`, `B = 1`, `r = 2`. Translate both by −4: `(−5, −3)`. The displacement is unchanged. [Lean proof](SignalY/AffineTranslationMovement.lean).
 
 | Word | Mathematical operation |
 | --- | --- |
@@ -44,13 +48,13 @@ A word directs mathematical movement from a present referent while retaining its
 
 **Three readings:** affine relation, exact membership and residue compatibility. [Architecture](ARCHITECTURE.md#3-three-lattices).
 
-**Depth:** inward, $K\cap\ker F$ distinguishes sources; outward, $D+\operatorname{im}G$ adds directions. The origin and required relation are retained. [Discrete balls](BALL-GRAPH.md).
+**Depth:** inward, `K ∩ ker F` distinguishes sources; outward, `D + im G` adds directions. The origin and required relation are retained. [Discrete balls](BALL-GRAPH.md).
 
 **Bundle:** successive readings compose through the exact intermediate witness; joint readings share a common source; proof obligations retain their individual hypotheses and parent reductions. [Path composition](SignalY/AffinePathComposition.lean) · [Joint fibers](SignalY/GlobalAffineFiber.lean).
 
 ### Universal leaf closure
 
-If a family of leaf predicates is represented exactly by affine equations in a carrier of dimension $d$, at most $d+1$ independent original equations recover all of them, including their offsets. The original source witness and the parent reduction must be retained.
+If a family of leaf predicates is represented exactly by affine equations in a carrier of dimension `d`, at most `d + 1` independent original equations recover all of them, including their offsets. The original source witness and the parent reduction must be retained.
 
 [Universal Leaf Closure](reports/affine/leaf-closure/README.md) · [Geometric closure (Lean)](reports/affine/leaf-closure/UniversalLeafClosure.lean) · [Transfer and minimum address count (Lean)](reports/affine/leaf-closure/UniversalLeafTransfer.lean).
 
