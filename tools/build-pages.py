@@ -357,7 +357,6 @@ header{padding-top:28px}
 main{padding-top:60px;padding-bottom:48px}
 .hero{margin-bottom:24px}
 .hero h1{text-align:center}
-.hero-audio{max-width:480px;margin:0 auto 20px;text-align:center}.hero-audio audio{display:block;width:100%;max-width:100%}
 h1,h2,h3,strong{color:var(--bright)}
 h1{font-size:clamp(2.1rem,5vw,3.25rem);font-weight:650;letter-spacing:-.055em;line-height:1.1;margin:0 0 22px;text-wrap:balance}
 .lead{font-size:1.2rem;margin:0}
@@ -414,11 +413,18 @@ why_at = core.index('<h2 id="why-affine-work-is-faster">')
 method_at = core.index('<details class="reference"')
 affine_formula = re.search(r'<p>An affine map has the form .*?</p>', core[why_at:], re.S)
 assert affine_formula, "Missing visible affine identity"
-method_archive = (core[method_at:ex_at] + nest("Worked example · B−A=2", core[ex_at:why_at])
-                  + nest("Why affine work is faster", core[why_at:why_at + affine_formula.start()]))
+# Keep the opening formula and only the three requested research disclosures.
+# The omitted explanatory sections remain in the repository README.
 core = core[:method_at] + affine_formula.group(0)
-reference_html = method_archive + reference_html
-core = core.replace("</h1>\n", "</h1>\n" + '<div class="hero-audio"><audio controls preload="metadata" src="assets/how-ai-cracks-impossible-math-with-geometry.mp3" aria-label="How AI Cracks Impossible Math With Geometry"></audio></div>' + "\n", 1)
+research_ids = ("math-working-language", "proofs-and-examples-by-affine-shape", "left-to-solve")
+research_labels = ("Math working language", "Proofs and examples by affine shape", "Left to Solve")
+research_parts = []
+for part in parts[1:]:
+    m = re.match(r'<h2 id="([^"]+)">', part)
+    if m and m.group(1) in research_ids:
+        research_parts.append((m.group(1), part))
+assert tuple(a for a, _ in research_parts) == research_ids
+reference_html = "".join(nest(label, part) for label, (_, part) in zip(research_labels, research_parts))
 page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>""" + html.escape(title) + """</title>
@@ -447,10 +453,10 @@ page = """<!doctype html>
   document.addEventListener("click",function(e){var link=e.target.closest('a[href^="#"]');if(link&&link.hash===location.hash)reveal()});
 })();
 </script></body></html>"""
-# The regrouping may reorder the original content, but it must not lose any
-# source link occurrence (including all Grand Challenge leaves).
+# The selected research sections, visible core and complete proof ledgers retain every source link.
+# Other README sections intentionally remain available through the repository link.
 from collections import Counter
-before_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', rendered + pending + midpoint_grand + midpoint_overview))
+before_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', core + reference_html + pending + midpoint_grand + midpoint_overview))
 after_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', page))
 assert not (before_links - after_links), "Missing links: " + str(before_links - after_links)
 assert page.count('class="leaf"') == 66
@@ -460,8 +466,7 @@ check.feed(page)
 assert all(f in check.ids for f in check.fragments), set(check.fragments) - check.ids
 assert check.h1 == 1
 assert "midpoint-audit" in check.ids and "grand-challenges-by-midpoint" in check.ids
-assert check.audio == 1 and check.audio_sources == ["assets/how-ai-cracks-impossible-math-with-geometry.mp3"], "Expected the new recording"
-assert (root / "docs" / check.audio_sources[0]).is_file(), "Missing audio asset"
+assert check.audio == 0 and not check.audio_sources, "Unexpected audio player"
 out = args.preview or root / "docs"
 if args.check:
     assert (out / "index.html").read_bytes() == page.encode("utf-8"), "Pages is stale: regenerate from README.md"
@@ -471,4 +476,4 @@ else:
     (out / "index.html").write_text(page, encoding="utf-8", newline="\n")
     (out / ".nojekyll").touch()
 print("PAGE VERIFIED:", out / "index.html")
-print("README content parity verified; research nested; pending ledger and midpoint records rendered; audio player verified; all local anchors resolve")
+print("README source parity verified; exactly three research sections retained; pending ledger and midpoint records rendered; audio absent; all local anchors resolve")

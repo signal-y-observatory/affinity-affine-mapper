@@ -16,7 +16,6 @@ header{padding-top:28px}
 main{padding-top:60px;padding-bottom:48px}
 .hero{margin-bottom:24px}
 .hero h1{text-align:center}
-.hero-audio{max-width:480px;margin:0 auto 20px;text-align:center}.hero-audio audio{display:block;width:100%;max-width:100%}
 h1,h2,h3,strong{color:var(--bright)}
 h1{font-size:clamp(2.1rem,5vw,3.25rem);font-weight:650;letter-spacing:-.055em;line-height:1.1;margin:0 0 22px;text-wrap:balance}
 .lead{font-size:1.2rem;margin:0}
@@ -70,7 +69,6 @@ h2{margin-top:25px}
 </style></head><body>
 <header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks"><a href="#affine-families">Affine families</a><a href="#leaderboard-intake">Top 10</a><a href="#math-working-language">Working language</a><a href="#pending-ledger">Proof status</a><a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
 <main><section class="hero" aria-labelledby="affinity-affine-mapper"><h1 id="affinity-affine-mapper">Affinity - Affine Mapper.</h1>
-<div class="hero-audio"><audio controls preload="metadata" src="assets/how-ai-cracks-impossible-math-with-geometry.mp3" aria-label="How AI Cracks Impossible Math With Geometry"></audio></div>
 <p class="lead"><strong>Map the entire space first.</strong></p></section>
 <p>Start with what moves and what stays fixed. Begin at the intended result and recover the strongest checked midpoint. Prove a shared relationship once; carry each problem's own conditions and witnesses with it. Work on what differs.</p><p>An affine map has the form <span class="math">f(x)=Mx+t</span>. It sends displacement <span class="math">B−A</span> to <span class="math">M(B−A)</span> and preserves affine combinations. The offset cancels. Recognize the same mathematical work under different origins, labels and representations.</p><section id="affine-families" aria-labelledby="affine-index-title"><h2 id="affine-index-title">The affine families.</h2><p class="index-note">One shared relationship, many original questions. Open a family to recover the midpoint, the remaining gate and the exact proof targets.</p><details class="family" id="coordinate-displacement"><summary><span class="family-title">Coordinate change and displacement</span><span class="family-hint">Change the origin or coordinates; keep the directed relationship.</span><span class="family-count">7 grand · 4 additional</span></summary><div class="family-body"><dl class="relation"><dt>Shared midpoint</dt><dd><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineTranslationMovement.lean">Locked translation</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineLinearReconstruction.lean">inverse recovery</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/SetspaceCentered.lean">centered reflection</a>: common translation cancels; exact inverse recovers the original input; reflected coordinates negate about the center.</dd><dt>Remaining gate</dt><dd>Original metric, primality, polynomial inverse or global geometric conditions must still hold.</dd></dl><details class="family-group"><summary>Grand Challenges · 7</summary><details class="leaf"><summary>Resolution of singularities in positive characteristic.</summary><div class="leaf-body">
 <p><strong><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/r/9/resolution-of-singularities-in-positive-characte--94de7ce4d0b7/README.md">Resolution of singularities in positive characteristic.</a>]</strong> · Open root · mixed structure</p>
@@ -658,177 +656,6 @@ h2{margin-top:25px}
 <p><strong>Next box:</strong> Hadamard, backward from the required block intersections; do not repeat the checked incidence/Gram relationship.</p></details><!-- /page-wrapper -->
 </section>
 <section aria-labelledby="research"><h2 id="research">Research and method</h2><details class="reference" data-page-wrapper><summary data-page-label>Working language, transfer examples and reference</summary>
-<details class="reference" data-page-wrapper><summary data-page-label>How the method transfers and verifies</summary>
-
-<p>Language proposes the movement. Lean checks the relation, exact membership and residue compatibility. When evidence stops, the checked record stops.</p>
-</details><!-- /page-wrapper -->
-<details class="reference" data-page-wrapper><summary data-page-label>Worked example · B−A=2</summary>
-<h2 id="example">Example</h2>
-<p>Let <span class="math">B−A=2</span> with <span class="math">A=−1</span>, <span class="math">B=1</span>. Translate both by <span class="math">−4</span>: <span class="math">(−5,−3)</span>. Both points moved. The relation did not.</p>
-<p>For any common translation <span class="math">t</span>, <span class="math">(B+t)−(A+t)=B−A</span>. <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineTranslationMovement.lean">Prove the operation once</a>.</p><details class="reference" data-page-wrapper><summary data-page-label>Why original scope matters</summary>
-
-<p>A correct proof for a difference of <span class="math">3</span> does not answer this question.</p>
-</details><!-- /page-wrapper -->
-</details><!-- /page-wrapper -->
-<details class="reference" data-page-wrapper><summary data-page-label>Why affine work is faster</summary>
-<h2 id="why-affine-work-is-faster">Why affine work is faster</h2>
-<p>Fewer different problems need to be solved.</p>
-</details><!-- /page-wrapper -->
-<details class="reference" data-page-wrapper><summary data-page-label>Worked speed comparisons</summary>
-
-<h3 id="1-remove-the-origin-from-the-search">1. Remove the origin from the search</h3>
-<p>In a translation-invariant ternary plane, 81 ordered pairs reduce to nine relative displacements. In dimension <span class="math">n</span>, <span class="math">3^{2n}</span> pairs reduce to <span class="math">3^n</span> displacements. Recover any original pair from its anchor and difference. An absolute boundary must travel too.</p>
-<p><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineTranslationMovement.lean">Locked affine transport</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/BALL-GRAPH.md">Discrete balls</a></p>
-<h3 id="2-solve-in-one-frame-recover-every-other-frame">2. Solve in one frame, recover every other frame</h3>
-<p>An invertible affine map sends any noncollinear triangle to <span class="math">(0,0),(1,0),(0,1)</span>. Prove midpoint, collinearity, convex membership or area ratios there; carry the witnesses back. Lengths and angles are not generally preserved.</p>
-<p><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/proofs/README.md#affine-combinations-and-new-sites">Affine combinations</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/c/3/counting-lattice-polytopes-by-volume--30bb25bf90cd/README.md">Lattice volume and barycentric recovery</a></p>
-<h3 id="3-recover-the-source-not-just-the-reading">3. Recover the source, not just the reading</h3>
-<p>The total <span class="math">s=x+y=3</span> cannot distinguish <span class="math">(2,1)</span> from <span class="math">(1,2)</span>. Add <span class="math">w=x−2y</span>: <span class="math">x=(2s+w)/3</span>, <span class="math">y=(s−w)/3</span>. For integers, require <span class="math">s\equiv w\pmod 3</span>.</p>
-<p>The same inverse serves geometry, calibrated sensors, composition measurements, imaging and data recovery when the readings obey that model. In language and AI, retaining the original evidence plays a comparable role, not a numerical coordinate model of words.</p>
-<p><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/ProjectionBoundary.lean">Projection boundary</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineLinearReconstruction.lean">Linear reconstruction</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/ExactResidueLift.lean">Exact residue lift</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/BROADCAST-PROJECTION.md">Broadcast projection</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/CAGE-FAMILIES.md">Cage families</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/guides/AI-WITH-LANGUAGE.md">AI through language</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SIGNAL-Y.md#agent-instruction">Agent instruction</a></p>
-<p>These are reductions in repeated work, not universal runtime claims. Mapping and recovery have costs; the original hypotheses must match.</p>
-</details><!-- /page-wrapper -->
-<details class="reference" data-page-wrapper><summary data-page-label>One operation, many problems</summary>
-<h2 id="one-operation-many-problems">One operation, many problems</h2>
-<table>
-<thead>
-<tr>
-<th>Shared operation</th>
-<th>Where it transfers</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Displacement</td>
-<td>Geometry, mechanics, robotics, graphics, surveying: <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineTranslationMovement.lean">common translation</a>.</td>
-</tr>
-<tr>
-<td>Affine combinations</td>
-<td>Interpolate parent edges in <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/BUCKYBALL.md">C60</a> and <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/GAUDIENE-PROJECTION.md">Gaudiene C72</a>; verify each graph's actual incidence.</td>
-</tr>
-<tr>
-<td>Projection and recovery</td>
-<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/C20-FOLD.md">C20</a>: 20 sites → 12 readings; <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/CUBENE-FOLD.md">Cubene</a>: 8 → 4; <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/E8-FOLD.md">E8</a>: 240 → 183; <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/QUADRICYCLENE-FOLD.md">1,7-quadricyclene</a>. Preserve the fiber and side witness.</td>
-</tr>
-<tr>
-<td>Observation</td>
-<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/BROADCAST-PROJECTION.md">Broadcast channel</a>: 16 inputs → eight observed states, three bits per use for this channel.</td>
-</tr>
-<tr>
-<td>Reachability</td>
-<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/BALL-GRAPH.md">Discrete balls</a> and <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/l/e/lattice-paths-in-polytopes--eaf13208f384/README.md">lattice paths</a>: carry the step alphabet; radius <span class="math">m−1</span> recovers a connected component of <span class="math">m</span> sites.</td>
-</tr>
-<tr>
-<td>Incidence and closure</td>
-<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/finite-incidence/README.md">Finite incidence</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/README.md">exact covers</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/d/7/disjoint-union-of-affine-subspaces-contains-a-la--73b4b9d4d24a/README.md">half-partitions</a>. Two disjoint binary <span class="math">d</span>-flats merge exactly when their directions agree.</td>
-</tr>
-<tr>
-<td>Lattice change</td>
-<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/c/3/counting-lattice-polytopes-by-volume--30bb25bf90cd/README.md">Polytope counting</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/l/7/lattice-parallelogram-of-minimal-area-containing--77300c49aaf0/README.md">minimum-area parallelograms</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/24-CELL-RECOVERY.md">24-cell</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/p/4/points-of-a-centrally-symmetric-lattice-polytope--4685db3401a3/README.md">symmetric polytope</a>. Unimodular maps retain lattice membership and normalized volume; the 24-cell chart instead retains its common-parity lattice.</td>
-</tr>
-<tr>
-<td>Iterated movement</td>
-<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/RAMANUJAN.md">Ramanujan</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/affine/iterated-transport/collatz/README.md">Collatz finite receipts</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/guides/AI-WITH-LANGUAGE.md">AI conversations</a>: carry the original witness through successive movements. This is not a proof of Collatz convergence or AI understanding.</td>
-</tr>
-</tbody>
-</table>
-<p><a name="apply"></a></p>
-</details><!-- /page-wrapper -->
-<details class="reference" data-page-wrapper><summary data-page-label>Fields of application</summary>
-<h2 id="fields-of-application">Fields of application</h2>
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Areas</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Mathematics</td>
-<td>Affine and Euclidean geometry, linear algebra, convex geometry, number theory, combinatorics, graph theory, topology, analysis, probability, statistics, optimization</td>
-</tr>
-<tr>
-<td>Physical sciences</td>
-<td>Classical mechanics, electromagnetism, optics, acoustics, thermodynamics, quantum information, astronomy, geophysics</td>
-</tr>
-<tr>
-<td>Matter and life</td>
-<td>Chemistry, crystallography, molecular geometry, materials science, biophysics, bioinformatics, ecology, systems biology</td>
-</tr>
-<tr>
-<td>Engineering and space</td>
-<td>Robotics, control systems, signal processing, communications, imaging, computer vision, computer graphics, CAD, architecture, surveying, geographic information systems</td>
-</tr>
-<tr>
-<td>Computation and information</td>
-<td>Algorithms, data structures, databases, coding theory, information theory, formal verification, software engineering, machine learning, AI agents, natural language processing</td>
-</tr>
-<tr>
-<td>Human and social systems</td>
-<td>Linguistics, education, philosophy, history, psychology, social networks, economics, econometrics, finance, logistics, decision science</td>
-</tr>
-<tr>
-<td>Creative work</td>
-<td>Visual art, design, photography, music analysis, movement analysis, animation, game design</td>
-</tr>
-</tbody>
-</table>
-<p>These are potential applications; not every object or problem in them is affine.</p>
-<p><a name="transfer"></a></p>
-<h3 id="how-the-fields-connect">How the fields connect</h3>
-<ul>
-<li><strong>Translation and coordinate change:</strong> geometry → physics → robotics → graphics → surveying.</li>
-<li><strong>Affine combinations and new sites:</strong> convex geometry → optimization → statistical mixtures → molecular geometry → materials and CAD.</li>
-<li><strong>Projection, fibers and residues:</strong> geometry → optics and sensing → communications → imaging → data and AI.</li>
-<li><strong>Iterated and conditional transport:</strong> dynamical systems → control → algorithms → software tests → agent workflows.</li>
-<li><strong>Incidence and intersection:</strong> combinatorics → graph theory → cage models → network analysis → spatial planning.</li>
-<li><strong>Additive relations and spectral counts:</strong> number theory → combinatorics → Fourier analysis → coding theory → statistics.</li>
-</ul>
-<p><a name="model"></a></p>
-</details><!-- /page-wrapper -->
-<details class="reference" data-page-wrapper><summary data-page-label>How the work moves</summary>
-<h2 id="how-the-work-moves">How the work moves</h2>
-<ol>
-<li><strong>Map</strong> the whole problem space.</li>
-<li><strong>Bound</strong> the eventuality: constraints, preconditions and success conditions (CPS).</li>
-<li><strong>Recover</strong> the strongest checked midpoint.</li>
-<li><strong>Orbit</strong> toward the intended result; open the missing relation as an exact leaf and retain its required return.</li>
-<li><strong>Return</strong> the exact evidence to its parent gate.</li>
-</ol>
-<p><a name="three-readings"></a></p>
-<h3 id="three-readings-of-the-same-movement">Three readings of the same movement</h3>
-<table>
-<thead>
-<tr>
-<th>Lattice</th>
-<th>Gate</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Affine</td>
-<td>What stays fixed? Preserve or explicitly transport the original relationship through changes in representation.</td>
-</tr>
-<tr>
-<td>Exact subset</td>
-<td>What connects the step? Establish actual membership with the witness for that specific movement, not merely a matching endpoint.</td>
-</tr>
-<tr>
-<td>Residue cylinder</td>
-<td>What remains unresolved? Check residue compatibility and retain alternatives after projection until the original source is distinguished.</td>
-</tr>
-</tbody>
-</table>
-<p>All three refer to the same construction. See the <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/ARCHITECTURE.md#3-three-lattices">formal architecture</a>.</p>
-<p>A blocked step becomes a smaller problem, not a different goal. Audit the first unsupported movement; carry its witness back to the original gate. Other routes may remain open.</p>
-<details>
-<summary>Follow a nested replay</summary>
-<p>The <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/tools/proof-view/LAYER-EVIDENCE.md">finite ternary replay</a> keeps two histories distinct: <span class="math">202 → 40 → 13 → 1</span> and <span class="math">202 → 40 → 1</span>. Both terminate at <span class="math">1</span>. When the witness for <span class="math">40 → 13</span> is withheld on the first route, that replay retains <span class="math">202 → 40</span> and stops. Reaching <span class="math">1</span> by the second route does not supply the missing witness.</p>
-<p>In the workflow the smaller problem is to establish the exact step <span class="math">40 → 13</span>. If its evidence satisfies the original gate, the first route continues from <span class="math">40</span>. A statement that merely reaches <span class="math">1</span> does not perform that work.</p>
-<p>The <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/ProofViewNestedGate.lean">nested-gate Lean proof</a> checks that each step consumes the actual prior output and retains its origin. This checks the stated model, not an implementation of the entire workflow.</p>
-</details>
-</details><!-- /page-wrapper -->
 <details class="reference" data-page-wrapper><summary data-page-label>Math working language</summary>
 <h2 id="math-working-language">Math working language</h2>
 <p><a name="working-language"></a></p>
