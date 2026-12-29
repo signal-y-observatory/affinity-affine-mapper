@@ -1,6 +1,6 @@
 # Proof audit · 27 December 2026
 
-**Scope:** published source revision [0e3605b3](https://github.com/signal-y-observatory/affinity-affine-mapper/tree/0e3605b3dbf3e1d3d09a4ace1275dc79376daabc). Every tracked Lean source was read and matched to its Git blob. This is a source audit, not a new full kernel build.
+**Scope:** published source revision [0e3605b3](https://github.com/signal-y-observatory/affinity-affine-mapper/tree/0e3605b3dbf3e1d3d09a4ace1275dc79376daabc). Every tracked Lean source was read and matched to its Git blob. This is a historical source audit, not a new full kernel build. For the current source inventory and canonical replacements, see [FILES.md](FILES.md).
 
 | Source inventory | Result |
 | --- | ---: |

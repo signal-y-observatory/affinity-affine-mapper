@@ -10,7 +10,7 @@ This is the organizing principle for the entire repository. It keeps the origina
 
 ## Audit register
 
-- [All 796 public Lean source paths](MIDPOINT-SOURCES.tsv): one row per distinct file from [FILES.md](FILES.md), with its original track and a preliminary affine-family placement. All 796 source blobs were matched on 27 December. The 18 prior body reviews are unchanged; 40 cited declaration signatures across 18 files were checked against the Grand Challenge map. See the [proof audit](PROOF-AUDIT.md). The remaining theorem-level work is explicit; mixed tracks stay mixed.
+- [Current 793 Lean source paths](MIDPOINT-SOURCES.tsv): one row per distinct file from [FILES.md](FILES.md), with its original track and a preliminary affine-family placement. The historical 796-source audit matched the 27 December revision; the current index records the consolidation and six later sources. The 18 prior body reviews are unchanged; 40 cited declaration signatures across 18 files were checked against the Grand Challenge map. See the [proof audit](PROOF-AUDIT.md). The remaining theorem-level work is explicit; mixed tracks stay mixed.
 - [All 50 Grand Challenges](../reports/left-to-solve/grand-challenges/MIDPOINTS.md): original target, shared research, remaining gate, catalog and source references grouped by affine family.
 - [Reviewed Left to Solve proof tracks](LEFT-TO-SOLVE.md) and [full 49,602-entry intake](../reports/left-to-solve/problems/README.md): original statements remain in their own places; full semantic classification remains ongoing.
 - [Verification record](../VERIFICATION.md): retain exact evidence, not a file count as a proof count.

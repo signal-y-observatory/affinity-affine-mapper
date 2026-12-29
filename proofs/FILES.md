@@ -2,6 +2,32 @@
 
 Generated from the tracked proof sources. Files listed here can contain definitions, statements, checks, or historical evidence. A file listing is not a verification receipt. See the [proof area](README.md) for the mathematical routes and their scope.
 
+## Canonical proof reuse
+
+[AuditCanonicalReuse.lean](../AuditCanonicalReuse.lean) checks 30 theorems and 13 definitions in their original library modules, replacing ten repeated standalone proof files. The original sources remain in Git history at [6cbde482](https://github.com/signal-y-observatory/affinity-affine-mapper/tree/6cbde482d91458d41048bf9eaa407a79b6807b5b).
+
+| Former audit | Canonical source |
+| --- | --- |
+| `AuditAffineBackwardAlignment.lean` | [AffineBackwardAlignment.lean](../SignalY/AffineBackwardAlignment.lean) |
+| `AuditAffineRepeatedHorizon.lean` | [AffineRepeatedHorizon.lean](../SignalY/AffineRepeatedHorizon.lean) |
+| `AuditBoundedEndpointHistory.lean` | [NiemeierBoundedHistory.lean](../SignalY/NiemeierBoundedHistory.lean) |
+| `AuditEndpointBinding.lean` | [NiemeierEndpointBinding.lean](../SignalY/NiemeierEndpointBinding.lean) |
+| `AuditEndpointSigned.lean` | [NiemeierSignedEndpoint.lean](../SignalY/NiemeierSignedEndpoint.lean) |
+| `AuditPackedWitnessHistory.lean` | [NiemeierWitnessHistory.lean](../SignalY/NiemeierWitnessHistory.lean) |
+| `AuditThreeLatticeCycle.lean` | [ThreeLatticeSequence.lean](../SignalY/ThreeLatticeSequence.lean) |
+| `AuditWolfram.lean` | [WolframComparison.lean](../SignalY/WolframComparison.lean) |
+| `AuditNestedBinding.lean` | [NestedLockedBinding.lean](../SignalYExternal/NestedLockedBinding.lean) |
+| `AuditAggregateBinding.lean` | [Proof011.lean](../SignalYExternal/Proof011.lean) and [Proof012.lean](../SignalYExternal/Proof012.lean) |
+
+## Universal leaf closure and Černý
+
+- [UniversalLeafClosure.lean](../reports/affine/leaf-closure/UniversalLeafClosure.lean)
+- [UniversalLeafTransfer.lean](../reports/affine/leaf-closure/UniversalLeafTransfer.lean)
+- [CernyMidpoint.lean](../reports/affine/leaf-closure/applications/cerny/CernyMidpoint.lean)
+- [CernyOperator.lean](../reports/affine/leaf-closure/applications/cerny/CernyOperator.lean)
+- [CernyOperatorRoute.lean](../reports/affine/leaf-closure/applications/cerny/CernyOperatorRoute.lean)
+- [CernyWitnessBundle48.lean](../reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean)
+
 ## Residue-gated affine transport
 
 - [`CollatzAffineReceipt.lean`](../reports/affine/iterated-transport/collatz/CollatzAffineReceipt.lean)
@@ -435,24 +461,17 @@ Generated from the tracked proof sources. Files listed here can contain definiti
 ## Movement, admission, and replay audits
 
 - [`Audit.lean`](../Audit.lean)
-- [`AuditAffineBackwardAlignment.lean`](../AuditAffineBackwardAlignment.lean)
 - [`AuditAffineBalancedGrowth.lean`](../AuditAffineBalancedGrowth.lean)
 - [`AuditAffineGrowthBasis.lean`](../AuditAffineGrowthBasis.lean)
-- [`AuditAffineRepeatedHorizon.lean`](../AuditAffineRepeatedHorizon.lean)
-- [`AuditAggregateBinding.lean`](../AuditAggregateBinding.lean)
 - [`AuditBehaviorGate.lean`](../AuditBehaviorGate.lean)
 - [`AuditBehaviorLattices.lean`](../AuditBehaviorLattices.lean)
-- [`AuditBoundedEndpointHistory.lean`](../AuditBoundedEndpointHistory.lean)
 - [`AuditBoundedTreeWitness.lean`](../AuditBoundedTreeWitness.lean)
 - [`AuditCheckedEndpointSpec.lean`](../AuditCheckedEndpointSpec.lean)
 - [`AuditDecoderSoundness.lean`](../AuditDecoderSoundness.lean)
-- [`AuditEndpointBinding.lean`](../AuditEndpointBinding.lean)
-- [`AuditEndpointSigned.lean`](../AuditEndpointSigned.lean)
 - [`AuditHistoricalAxioms.lean`](../AuditHistoricalAxioms.lean)
 - [`AuditMachineBoundary.lean`](../AuditMachineBoundary.lean)
 - [`AuditMachineReplay.lean`](../AuditMachineReplay.lean)
 - [`AuditMachineReverse.lean`](../AuditMachineReverse.lean)
-- [`AuditNestedBinding.lean`](../AuditNestedBinding.lean)
 - [`AuditOccurrenceAdmission.lean`](../AuditOccurrenceAdmission.lean)
 - [`AuditOccurrenceArity.lean`](../AuditOccurrenceArity.lean)
 - [`AuditOccurrenceBinary.lean`](../AuditOccurrenceBinary.lean)
@@ -474,7 +493,6 @@ Generated from the tracked proof sources. Files listed here can contain definiti
 - [`AuditOccurrenceResidue.lean`](../AuditOccurrenceResidue.lean)
 - [`AuditOccurrenceSupport.lean`](../AuditOccurrenceSupport.lean)
 - [`AuditOccurrenceTriple.lean`](../AuditOccurrenceTriple.lean)
-- [`AuditPackedWitnessHistory.lean`](../AuditPackedWitnessHistory.lean)
 - [`AuditRepoSection880.lean`](../AuditRepoSection880.lean)
 - [`AuditRepoSection880Binary.lean`](../AuditRepoSection880Binary.lean)
 - [`AuditRepoSection881.lean`](../AuditRepoSection881.lean)
@@ -488,7 +506,6 @@ Generated from the tracked proof sources. Files listed here can contain definiti
 - [`AuditRetainedContract.lean`](../AuditRetainedContract.lean)
 - [`AuditUniqueAdmission.lean`](../AuditUniqueAdmission.lean)
 - [`AuditWitnessAdmission.lean`](../AuditWitnessAdmission.lean)
-- [`AuditWolfram.lean`](../AuditWolfram.lean)
 
 
 ## Publication-related sources
@@ -801,7 +818,6 @@ Generated from the tracked proof sources. Files listed here can contain definiti
 - [`AuditTernaryStableImage.lean`](../AuditTernaryStableImage.lean)
 - [`AuditTernaryTransient.lean`](../AuditTernaryTransient.lean)
 - [`AuditTernaryTranslationSum.lean`](../AuditTernaryTranslationSum.lean)
-- [`AuditThreeLatticeCycle.lean`](../AuditThreeLatticeCycle.lean)
 
 
 ## Tool and viewer checks
