@@ -192,8 +192,19 @@ rest = canonical[hero.end():]
 parts = re.split(r'(?=<h2 id="[^"]+">)', rest)
 introduction = parts[0]
 assert introduction.strip(), "Missing core introduction"
+audio_config = root / "docs" / "audio.json"
+audio_src = None
+audio_markup = ""
+if audio_config.is_file():
+    track = json.loads(audio_config.read_text(encoding="utf-8"))
+    audio_src = track["src"]
+    assert re.fullmatch(r"assets/[a-z0-9-]+[.]mp3", audio_src), "Invalid audio asset"
+    assert (root / "docs" / audio_src).is_file(), "Missing audio asset"
+    audio_markup = ('<div class="hero-audio"><audio controls preload="metadata" src="'
+                    + html.escape(audio_src, quote=True) + '" aria-label="'
+                    + html.escape(track["title"], quote=True) + '"></audio></div>')
 core = ('<section class="hero" aria-labelledby="' + heading_id + '">' + heading + "\n"
-        + lead.replace("<p>", '<p class="lead">', 1) + "</section>\n" + introduction)
+        + lead.replace("<p>", '<p class="lead">', 1) + audio_markup + "</section>\n" + introduction)
 research_ids = ("math-working-language", "proofs-and-examples-by-affine-shape", "left-to-solve")
 research_labels = ("Math working language", "Proofs and examples by affine shape", "Left to Solve")
 research_parts = []
@@ -472,6 +483,7 @@ footer a{color:var(--muted)}
 .leaf>summary{font-size:.9rem;font-weight:500}
 .leaf-body{font-size:.91rem;overflow-wrap:anywhere}.leaf-body p{margin:0 0 9px}
 .secondary{margin-top:32px;border-top:1px solid var(--line)}
+.hero-audio{max-width:480px;margin:16px auto 0;text-align:center}.hero-audio audio{display:block;width:100%;max-width:100%}
 .hero{margin-bottom:24px;text-align:center}.hero .lead{font-size:1.16rem;line-height:1.55;margin:0 auto 18px;max-width:38rem}.hero p:not(.lead){max-width:38rem;margin:0 auto 12px;line-height:1.58}.hero code{font-weight:600;white-space:nowrap}.hero strong>code{font-size:1.08em}.hero p:last-child{margin-bottom:0}
 main{padding-top:36px}
 h2{margin-top:25px}
@@ -517,7 +529,7 @@ check.feed(page)
 assert all(f in check.ids for f in check.fragments), set(check.fragments) - check.ids
 assert check.h1 == 1
 assert "midpoint-audit" in check.ids and "grand-challenges-by-midpoint" in check.ids
-assert check.audio == 0 and not check.audio_sources, "Unexpected audio player"
+assert check.audio == (1 if audio_src else 0) and check.audio_sources == ([audio_src] if audio_src else []), "Audio configuration differs from page"
 assert "leaderboard-intake" not in page and "Top 10" not in page and "top 10" not in page, "Leaderboard display must be absent"
 out = args.preview or root / "docs"
 if args.check:
@@ -528,4 +540,4 @@ else:
     (out / "index.html").write_text(page, encoding="utf-8", newline="\n")
     (out / ".nojekyll").touch()
 print("PAGE VERIFIED:", out / "index.html")
-print("README/Pages parity verified: 66 exact track bodies and links, six affine families, three research sections; audio absent; all local anchors resolve")
+print("README/Pages parity verified: 66 exact track bodies and links, six affine families, three research sections; audio configuration verified; all local anchors resolve")
