@@ -48,7 +48,7 @@ Start from the result to explain: an output, a state change, an artifact, or a c
 
 ### Recover the movement
 
-**B − A = r.** Keep the endpoint `B` fixed while working backward to its originating state `A` and displacement `r`. Recover the ordered movement separately from its witnesses. In an affine carrier this means `A + r = B`. If an edge changes carriers, name the map and retain its input and output; do not subtract unlike objects.
+**B − A = r.** Hold the present referent `B` fixed while working backward to the past referent `A` and displacement `r`. Recover the ordered movement separately from its witnesses. On admission, the present may become the past of the next movement; retain the link to the original referent. For a proof obligation, distinguish its persistent address from its statement version and available evidence in the present. In an affine carrier this means `A + r = B`. If an edge changes carriers, name the map and retain its input and output; do not subtract unlike objects.
 
 From the endpoint, recover the immediate producer, then what selected and supplied it. Follow the actual dependency: caller, configuration, input, generator, definition, or prior result. For each edge, retain direct evidence at the pinned revision. A name, comment, or possible call path is not evidence that the edge was taken.
 

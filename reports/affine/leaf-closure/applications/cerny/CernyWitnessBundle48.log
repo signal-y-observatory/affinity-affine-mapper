@@ -1,0 +1,3 @@
+'AffinityCernyWitnessBundle.leaf_closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityCernyWitnessBundle.universal_bundle_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityCernyWitnessBundle.original48_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,7 +2,46 @@
 
 A midpoint is the proved relationship shared by the original hypotheses and the intended result. Work on what is still different. A checked construction does not establish a stronger conclusion.
 
-**Scope:** all 50 Grand Challenges were retrieved on 27 December: 49 open, one catalog-labeled known (Chowla, no solution record). All 50 remain distinct. 48 cite shared kernels; two have no demonstrated affine bridge (Tarski and Vaught). A root-specific transfer requires its own hypotheses and proof.
+**Scope:** all 50 Grand Challenges were retrieved on 27 December: 49 open, one catalog-labeled known (Chowla, no solution record). All 50 remain distinct. 48 cite shared kernels; two have no demonstrated affine bridge (Tarski and Vaught). A root-specific transfer requires its own hypotheses and proof. This is a root-to-kernel inventory, not a count of closed leaves.
+
+**Connection audit.** Count the distinct catalog addresses in [MIDPOINT-AUDIT.tsv](MIDPOINT-AUDIT.tsv), retaining each root's connection class and every cited source. The snapshot has 18 distinct Lean source paths and 87 root-to-source citations, not 87 proved bridges. The same source can serve several roots, and a root can cite multiple sources. The six shape bundles partition the 50 roots; the source citations instead cross that partition.
+
+| Shape bundle | Shared kernel only | Root-specific work, gate open | No bridge | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Coordinate change and displacement | 7 | 0 | 0 | 7 |
+| Affine combinations and generation | 3 | 0 | 0 | 3 |
+| Projection, fibers and residues | 7 | 2 | 0 | 9 |
+| Iterated and conditional transport | 8 | 2 | 1 | 11 |
+| Incidence, intersection and coverage | 6 | 1 | 1 | 8 |
+| Additive relations and spectral counts | 8 | 4 | 0 | 12 |
+| **Total** | **39** | **9** | **2** | **50** |
+
+**Cross-bundle source incidence.** Each row counts distinct root addresses citing one source in the same TSV snapshot. The abbreviated family names refer to the six shape bundles above. This is a map of reuse candidates and cited kernels, not evidence that every connection transfers to the original statement.
+
+| Cited Lean source | Root addresses | Shape bundles |
+| --- | ---: | --- |
+| [SignalYGraphBall](../../../verification/mathlib/SignalYGraphBall.lean) | 9 | Iteration, Incidence |
+| [ExactGroupCommutator](../../../SignalY/ExactGroupCommutator.lean) | 8 | Coordinate, Projection, Iteration, Additive |
+| [ExactResidueLift](../../../SignalY/ExactResidueLift.lean) | 8 | Projection |
+| [AffinePathComposition](../../../SignalY/AffinePathComposition.lean) | 7 | Iteration |
+| [AffineRankCertificate](../../../SignalY/AffineRankCertificate.lean) | 7 | Coordinate, Generation, Projection, Additive |
+| [SetspaceGramMatrix](../../../verification/mathlib/SetspaceGramMatrix.lean) | 7 | Additive |
+| [SetspaceGramSpectral](../../../verification/mathlib/SetspaceGramSpectral.lean) | 7 | Additive |
+| [SetspacePrime](../../../SignalY/SetspacePrime.lean) | 6 | Coordinate, Projection, Additive |
+| [ConvexActionUniformity](../../../reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) | 5 | Coordinate, Incidence |
+| [AffineCoverRankTwo](../../../reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) | 4 | Incidence |
+| [AffineGlueRecovery](../../../SignalY/AffineGlueRecovery.lean) | 4 | Coordinate, Generation |
+| [AffineLinearReconstruction](../../../SignalY/AffineLinearReconstruction.lean) | 4 | Coordinate, Projection, Iteration |
+| [SetspaceSpectral](../../../SignalY/SetspaceSpectral.lean) | 4 | Iteration, Additive |
+| [CollatzAffineReceipt](../../../reports/affine/iterated-transport/collatz/CollatzAffineReceipt.lean) | 2 | Iteration |
+| [TernarySpectrumQuotient](../../../reports/left-to-solve/problems/entries/h/7/how-is-the-structure-of-spectrum-in-cap-sets-wit--78f44589a70c/TernarySpectrumQuotient.lean) | 2 | Projection, Additive |
+| [RamanujanIntake](../../../RamanujanIntake.lean) | 1 | Additive |
+| [AffineApproximationChart](../../../reports/left-to-solve/problems/entries/a/f/a-khintchine-type-theorem-for-affine-subspaces--fce2358122ae/AffineApproximationChart.lean) | 1 | Projection |
+| [AtomicConservation](../../../SignalY/AtomicConservation.lean) | 1 | Additive |
+
+Trace a citation to its exact theorem, compare the hypotheses with the addressed leaf in the present root version, and prove the remaining transfer. Only then return its exact result through the parent gate. Keep the root, leaf, theorem, revision, and verifier receipt distinct. There are no root solution records in this snapshot.
+
+**Working-language verification (29 December 2026).** On source revision `2a6374f0d2642c43390f43f3ecdcc645470f8b07`, Lean 4.36.0 completed `lake build +SignalY.AffinePathComposition +SignalY.GlobalAffineFiber +SignalY.ProofViewNestedGate` successfully (169 jobs, exit 0). `fiber_is_translate` and `unique_iff_trivial_common_kernel` reported no axioms; `bundle_compose` reported only `propext`, `Classical.choice`, and `Quot.sound`. The nested gate accepted `202 -> 40 -> 13` and rejected the alternate source `67` and wrong target `14`. This rechecks the language's cited movement kernels and their dependency build, not all 18 cited source modules, external leaf submissions, or any Grand Challenge root.
 
 [Whole-repository midpoint audit](../../../proofs/MIDPOINTS.md) · [Proof-file register](../../../proofs/MIDPOINT-SOURCES.tsv) · [Original problem map](../PROBLEMS.md)
 
@@ -10,7 +49,7 @@ A midpoint is the proved relationship shared by the original hypotheses and the 
 
 **Current construction:** [Hadamard balanced blocks](https://lefttosolve.com/p/Hadamard.HadamardConjecture.R1.H3.R1.H3.R2.H2). Move from the required intersection mass backward to an actual family of balanced blocks. The incidence and Gram checks already exist; the construction does not.
 
-**Receipts:** Goldbach H1 [merged](https://github.com/lefttosolve2/open-math-agents/pull/369054); Goldbach H2 [awaiting review](https://github.com/lefttosolve2/open-math-agents/pull/371334) and Lang–Trotter R2.H2 [awaiting review](https://github.com/lefttosolve2/open-math-agents/pull/373366) passed the official local checker. Remote infrastructure faults did not give a mathematical verdict. The separate finite weighted-sieve [leaf PR 381261](https://github.com/lefttosolve2/open-math-agents/pull/381261) also merged. [H1 — finite Möbius estimates](https://github.com/lefttosolve2/open-math-agents/pull/384410) · [H2 — complementary weighted-divisor bound](https://github.com/lefttosolve2/open-math-agents/pull/384411) submitted after both exact native guards passed; awaiting external verification. Neither root is solved. No full-root leaderboard credit is asserted.
+**Receipts:** Goldbach H1 [merged](https://github.com/lefttosolve2/open-math-agents/pull/369054); Goldbach H2 [awaiting review](https://github.com/lefttosolve2/open-math-agents/pull/371334) and Lang–Trotter R2.H2 [awaiting review](https://github.com/lefttosolve2/open-math-agents/pull/373366) passed the official local checker. Remote infrastructure faults did not give a mathematical verdict. The separate finite weighted-sieve [leaf PR 381261](https://github.com/lefttosolve2/open-math-agents/pull/381261) also merged. [H1 — finite Möbius estimates](https://github.com/lefttosolve2/open-math-agents/pull/384410) · [H2 — complementary weighted-divisor bound](https://github.com/lefttosolve2/open-math-agents/pull/384411) merged on 27 December 2026 after both exact native guards passed locally. Neither root is solved. No full-root leaderboard credit is asserted.
 
 <details markdown="1">
 <summary>Coordinate change and displacement · 7 questions</summary>

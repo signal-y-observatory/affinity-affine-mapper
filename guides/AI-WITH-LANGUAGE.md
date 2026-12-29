@@ -16,7 +16,7 @@ These are observable tests of reasoning. They do not establish consciousness, re
 
 Before discussing a solution, state the problem.
 
-A referent is the particular thing being examined: a sentence, a theorem, a document, an observation, an error, a design or a decision. Give it an address if it already exists. A name is not always a sufficient address; two versions of the same document may have different contents.
+A referent is the particular thing being examined: a sentence, a theorem, a document, an observation, an error, a design or a decision. Give it an address if it already exists. Distinguish the past referent (the held version) from the present referent (the current version or observed result). The relationship between them is what the conversation must account for. A name or address alone is not sufficient: two versions at the same address may have different statements or conditions. Once the present is checked, it can become the past of the next movement without replacing the original question.
 
 The first instruction is simple:
 
@@ -265,7 +265,15 @@ When a conversation is properly bounded, short instructions carry the structure 
 | --- | --- |
 | **Eventuality.** | State the actual result under construction and how completion will be recognized. |
 | **Bound it.** | Establish the constraints, preconditions and success conditions. |
-| **Map it.** | Open the whole structure; identify the shapes, shared parts and missing connections. |
+| **Map it.** | Open the whole structure; identify the shapes, shared parts and missing connections while preserving the original addresses. |
+| **Midpoint.** | Recover a checked relationship between the original conditions and the eventuality; expose the remaining connection. |
+| **Depth.** | Move inward to distinguish candidates, or outward to admit new movement; state the change in the carrier or evidence. |
+| **Leaf.** | Open the exact obligation in the present route; retain its version, parent, conditions and required return. |
+| **Fiber.** | Fix a reading and recover the compatible sources under the specified map. |
+| **Bundle.** | Reuse shared mathematical work without losing individual addresses, hypotheses or witnesses. |
+| **Align.** | Match the exact statement and premises of a retained result to the next gate. |
+| **Join / Carry.** | Compose through the actual intermediate witness, or transfer a result through an established correspondence with its conditions intact. |
+| **Return.** | Supply the exact result to the parent's gate; close the parent only when its reduction is satisfied. |
 | **Affine.** | Compare what moves with what stays fixed; name the actual map or relationship if one exists. |
 | **Orbit.** | Move from the current position through a supported route toward the eventuality. |
 | **Gate it.** | Check the proposed movement against the original obligation and its evidence. |
@@ -310,8 +318,10 @@ Problem:
 Eventuality:
 Fixed relationship:
 Allowed movement and conditions:
+Past referent / held version:
+Present referent / statement version:
 Last checked result:
-Evidence / address:
+Evidence / address / revision:
 Unresolved alternatives:
 Next gate:
 ```
@@ -334,7 +344,7 @@ The following can be given to an AI at the start of a task:
 >
 > Orbit from the last verified checkpoint. If a step cannot pass, audit why. Bind a smaller problem if necessary, recover its evidence to the original gate, and retain the parent eventuality. If evidence is unavailable or the route repeats without progress, leave the gate open and explain why.
 >
-> When I say “C,” continue from the last checked checkpoint. When I say “audit,” compare the work against the original referent and find the first unsupported movement. End each material checkpoint with the verified result, the open gap and a concrete next step. Ask me only for missing decisions or information I need to supply.
+> When I say “C,” continue from the last checked checkpoint. When I say “audit,” compare the past and present referents against the original obligation and find the first unsupported movement. If bundling results, preserve each address and prove its connection to the shared work. Return exact results to their parent gates instead of calling a checked leaf the eventuality. End each material checkpoint with the verified result, the open gap and a concrete next step. Ask me only for missing decisions or information I need to supply.
 >
 > Separate attempts from completed work. Do not report a proof, test, source, action or publication as verified until the corresponding evidence exists.
 

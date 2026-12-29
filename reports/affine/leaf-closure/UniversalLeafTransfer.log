@@ -1,0 +1,11 @@
+UniversalLeafTransfer.lean:62:0: warning: automatically included section variable(s) unused in theorem `AffinityUniversalLeafTransfer.minimum_spanning_addresses`:
+  [FiniteDimensional K E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AffinityUniversalLeafTransfer.represented_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafTransfer.represented_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafTransfer.represented_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafTransfer.represented_past_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafTransfer.minimum_spanning_addresses' depends on axioms: [propext, Classical.choice, Quot.sound]

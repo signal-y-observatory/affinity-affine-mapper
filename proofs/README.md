@@ -8,6 +8,8 @@ Start with the mathematical operation, not the object it happens to act on. For 
 
 The proof area has one route for each construction. Examples may appear in several routes; their original proof files and questions are not duplicated or renamed.
 
+[Universal leaf closure](../reports/affine/leaf-closure/README.md): recover original addressed obligations, reduce exact affine equations to independent rows, and return through a proved parent reduction. Applications are nested under this construction.
+
 ## Translation and change of coordinates
 
 **Move:** translate, change basis, or transport both endpoints. **Fixed:** the directed difference for a common translation, or its prescribed image under the linear part.

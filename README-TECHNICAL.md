@@ -95,7 +95,9 @@ The [manuscript’s neighborhood construction](publications/SignalY.pdf#page=79)
 
 ## Core observational unit
 
-Two distinguishable states and the relation between them form the observational unit (A/B/R). Capital $R$ names the observed relation; lowercase $r$ names the displacement in an affine comparison. If you enter at $B$, that is the start of the investigation, not necessarily the start of the movement. An earlier state $A$ needs a witness that ties it to this result.
+Two distinguishable states and the relation between them form the observational unit (A/B/R): A is the held past referent, B the present referent, and R their observed relationship. Past and present are relative to the movement being examined, not necessarily timestamps. Capital $R$ names the observed relation; lowercase $r$ names the displacement in an affine comparison. If you enter at $B$, that is the start of the investigation, not necessarily the start of the movement. An earlier state $A$ needs a witness that ties it to this result. An admitted B may become the next A; the originating referent and witness must remain recoverable.
+
+For an addressed proof obligation, its version belongs to the present: retain the statement, assumptions, revision and available evidence. A repeated address does not prove continuity through a changed statement. The movement record, exact correspondence or parent reduction establishes that continuity. This is a working convention for proof and observation records, not a numerical affine model of arbitrary statements.
 
 <a name="when-a-layer-forms"></a>
 

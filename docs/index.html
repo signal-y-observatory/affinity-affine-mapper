@@ -70,7 +70,7 @@ h2{margin-top:25px}
 </style></head><body>
 <header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks"><a href="#affine-families">Affine families</a><a href="#leaderboard-intake">Top 10</a><a href="#math-working-language">Working language</a><a href="#pending-ledger">Proof status</a><a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
 <main><section class="hero" aria-labelledby="affinity-affine-mapper"><h1 id="affinity-affine-mapper">Affinity - Affine Mapper.</h1>
-<div class="hero-audio"><audio controls preload="metadata" src="assets/ai-solves-open-math-problems-with-lean.mp3" aria-label="AI Solves Open Math Problems With Lean"></audio></div>
+<div class="hero-audio"><audio controls preload="metadata" src="assets/how-ai-cracks-impossible-math-with-geometry.mp3" aria-label="How AI Cracks Impossible Math With Geometry"></audio></div>
 <p class="lead"><strong>Map the entire space first.</strong></p></section>
 <p>Start with what moves and what stays fixed. Begin at the intended result and recover the strongest checked midpoint. Prove a shared relationship once; carry each problem's own conditions and witnesses with it. Work on what differs.</p><p>An affine map has the form <span class="math">f(x)=Mx+t</span>. It sends displacement <span class="math">B−A</span> to <span class="math">M(B−A)</span> and preserves affine combinations. The offset cancels. Recognize the same mathematical work under different origins, labels and representations.</p><section id="affine-families" aria-labelledby="affine-index-title"><h2 id="affine-index-title">The affine families.</h2><p class="index-note">One shared relationship, many original questions. Open a family to recover the midpoint, the remaining gate and the exact proof targets.</p><details class="family" id="coordinate-displacement"><summary><span class="family-title">Coordinate change and displacement</span><span class="family-hint">Change the origin or coordinates; keep the directed relationship.</span><span class="family-count">7 grand · 4 additional</span></summary><div class="family-body"><dl class="relation"><dt>Shared midpoint</dt><dd><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineTranslationMovement.lean">Locked translation</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineLinearReconstruction.lean">inverse recovery</a>, <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/SetspaceCentered.lean">centered reflection</a>: common translation cancels; exact inverse recovers the original input; reflected coordinates negate about the center.</dd><dt>Remaining gate</dt><dd>Original metric, primality, polynomial inverse or global geometric conditions must still hold.</dd></dl><details class="family-group"><summary>Grand Challenges · 7</summary><details class="leaf"><summary>Resolution of singularities in positive characteristic.</summary><div class="leaf-body">
 <p><strong><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/r/9/resolution-of-singularities-in-positive-characte--94de7ce4d0b7/README.md">Resolution of singularities in positive characteristic.</a>]</strong> · Open root · mixed structure</p>
@@ -403,11 +403,178 @@ h2{margin-top:25px}
 
 <p><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/PROBLEMS.md">Full reviewed problem map</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/README.md">Frozen intake</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/proofs/LEFT-TO-SOLVE.md">Proof area</a></p><h2 id="grand-challenges-by-midpoint">Grand Challenges by midpoint</h2>
 <p>A midpoint is the proved relationship shared by the original hypotheses and the intended result. Work on what is still different. A checked construction does not establish a stronger conclusion.</p>
-<p><strong>Scope:</strong> all 50 Grand Challenges were retrieved on 27 December: 49 open, one catalog-labeled known (Chowla, no solution record). All 50 remain distinct. 48 cite shared kernels; two have no demonstrated affine bridge (Tarski and Vaught). A root-specific transfer requires its own hypotheses and proof.</p>
+<p><strong>Scope:</strong> all 50 Grand Challenges were retrieved on 27 December: 49 open, one catalog-labeled known (Chowla, no solution record). All 50 remain distinct. 48 cite shared kernels; two have no demonstrated affine bridge (Tarski and Vaught). A root-specific transfer requires its own hypotheses and proof. This is a root-to-kernel inventory, not a count of closed leaves.</p>
+<p><strong>Connection audit.</strong> Count the distinct catalog addresses in <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/grand-challenges/MIDPOINT-AUDIT.tsv">MIDPOINT-AUDIT.tsv</a>, retaining each root's connection class and every cited source. The snapshot has 18 distinct Lean source paths and 87 root-to-source citations, not 87 proved bridges. The same source can serve several roots, and a root can cite multiple sources. The six shape bundles partition the 50 roots; the source citations instead cross that partition.</p>
+<table>
+<thead>
+<tr>
+<th>Shape bundle</th>
+<th style="text-align: right;">Shared kernel only</th>
+<th style="text-align: right;">Root-specific work, gate open</th>
+<th style="text-align: right;">No bridge</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coordinate change and displacement</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>Affine combinations and generation</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Projection, fibers and residues</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>Iterated and conditional transport</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>Incidence, intersection and coverage</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>Additive relations and spectral counts</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>39</strong></td>
+<td style="text-align: right;"><strong>9</strong></td>
+<td style="text-align: right;"><strong>2</strong></td>
+<td style="text-align: right;"><strong>50</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cross-bundle source incidence.</strong> Each row counts distinct root addresses citing one source in the same TSV snapshot. The abbreviated family names refer to the six shape bundles above. This is a map of reuse candidates and cited kernels, not evidence that every connection transfers to the original statement.</p>
+<table>
+<thead>
+<tr>
+<th>Cited Lean source</th>
+<th style="text-align: right;">Root addresses</th>
+<th>Shape bundles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/verification/mathlib/SignalYGraphBall.lean">SignalYGraphBall</a></td>
+<td style="text-align: right;">9</td>
+<td>Iteration, Incidence</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/ExactGroupCommutator.lean">ExactGroupCommutator</a></td>
+<td style="text-align: right;">8</td>
+<td>Coordinate, Projection, Iteration, Additive</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/ExactResidueLift.lean">ExactResidueLift</a></td>
+<td style="text-align: right;">8</td>
+<td>Projection</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffinePathComposition.lean">AffinePathComposition</a></td>
+<td style="text-align: right;">7</td>
+<td>Iteration</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineRankCertificate.lean">AffineRankCertificate</a></td>
+<td style="text-align: right;">7</td>
+<td>Coordinate, Generation, Projection, Additive</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/verification/mathlib/SetspaceGramMatrix.lean">SetspaceGramMatrix</a></td>
+<td style="text-align: right;">7</td>
+<td>Additive</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/verification/mathlib/SetspaceGramSpectral.lean">SetspaceGramSpectral</a></td>
+<td style="text-align: right;">7</td>
+<td>Additive</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/SetspacePrime.lean">SetspacePrime</a></td>
+<td style="text-align: right;">6</td>
+<td>Coordinate, Projection, Additive</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean">ConvexActionUniformity</a></td>
+<td style="text-align: right;">5</td>
+<td>Coordinate, Incidence</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean">AffineCoverRankTwo</a></td>
+<td style="text-align: right;">4</td>
+<td>Incidence</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineGlueRecovery.lean">AffineGlueRecovery</a></td>
+<td style="text-align: right;">4</td>
+<td>Coordinate, Generation</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffineLinearReconstruction.lean">AffineLinearReconstruction</a></td>
+<td style="text-align: right;">4</td>
+<td>Coordinate, Projection, Iteration</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/SetspaceSpectral.lean">SetspaceSpectral</a></td>
+<td style="text-align: right;">4</td>
+<td>Iteration, Additive</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/affine/iterated-transport/collatz/CollatzAffineReceipt.lean">CollatzAffineReceipt</a></td>
+<td style="text-align: right;">2</td>
+<td>Iteration</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/h/7/how-is-the-structure-of-spectrum-in-cap-sets-wit--78f44589a70c/TernarySpectrumQuotient.lean">TernarySpectrumQuotient</a></td>
+<td style="text-align: right;">2</td>
+<td>Projection, Additive</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/RamanujanIntake.lean">RamanujanIntake</a></td>
+<td style="text-align: right;">1</td>
+<td>Additive</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/problems/entries/a/f/a-khintchine-type-theorem-for-affine-subspaces--fce2358122ae/AffineApproximationChart.lean">AffineApproximationChart</a></td>
+<td style="text-align: right;">1</td>
+<td>Projection</td>
+</tr>
+<tr>
+<td><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AtomicConservation.lean">AtomicConservation</a></td>
+<td style="text-align: right;">1</td>
+<td>Additive</td>
+</tr>
+</tbody>
+</table>
+<p>Trace a citation to its exact theorem, compare the hypotheses with the addressed leaf in the present root version, and prove the remaining transfer. Only then return its exact result through the parent gate. Keep the root, leaf, theorem, revision, and verifier receipt distinct. There are no root solution records in this snapshot.</p>
+<p><strong>Working-language verification (29 December 2026).</strong> On source revision <code>2a6374f0d2642c43390f43f3ecdcc645470f8b07</code>, Lean 4.36.0 completed <code>lake build +SignalY.AffinePathComposition +SignalY.GlobalAffineFiber +SignalY.ProofViewNestedGate</code> successfully (169 jobs, exit 0). <code>fiber_is_translate</code> and <code>unique_iff_trivial_common_kernel</code> reported no axioms; <code>bundle_compose</code> reported only <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>. The nested gate accepted <code>202 -&gt; 40 -&gt; 13</code> and rejected the alternate source <code>67</code> and wrong target <code>14</code>. This rechecks the language's cited movement kernels and their dependency build, not all 18 cited source modules, external leaf submissions, or any Grand Challenge root.</p>
 <p><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/proofs/MIDPOINTS.md">Whole-repository midpoint audit</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/proofs/MIDPOINT-SOURCES.tsv">Proof-file register</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/PROBLEMS.md">Original problem map</a></p>
 <p><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/grand-challenges/MIDPOINT-AUDIT.tsv">Re-audit: 50 root mappings</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/grand-challenges/GRAND-LIVE-STATUS.json">Live status</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/grand-challenges/MIDPOINT-NAMES.json">Named source checks</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/proofs/PROOF-AUDIT.md">Proof audit</a></p>
 <p><strong>Current construction:</strong> <a href="https://lefttosolve.com/p/Hadamard.HadamardConjecture.R1.H3.R1.H3.R2.H2">Hadamard balanced blocks</a>. Move from the required intersection mass backward to an actual family of balanced blocks. The incidence and Gram checks already exist; the construction does not.</p>
-<p><strong>Receipts:</strong> Goldbach H1 <a href="https://github.com/lefttosolve2/open-math-agents/pull/369054">merged</a>; Goldbach H2 <a href="https://github.com/lefttosolve2/open-math-agents/pull/371334">awaiting review</a> and Lang–Trotter R2.H2 <a href="https://github.com/lefttosolve2/open-math-agents/pull/373366">awaiting review</a> passed the official local checker. Remote infrastructure faults did not give a mathematical verdict. The separate finite weighted-sieve <a href="https://github.com/lefttosolve2/open-math-agents/pull/381261">leaf PR 381261</a> also merged. <a href="https://github.com/lefttosolve2/open-math-agents/pull/384410">H1 — finite Möbius estimates</a> · <a href="https://github.com/lefttosolve2/open-math-agents/pull/384411">H2 — complementary weighted-divisor bound</a> submitted after both exact native guards passed; awaiting external verification. Neither root is solved. No full-root leaderboard credit is asserted.</p>
+<p><strong>Receipts:</strong> Goldbach H1 <a href="https://github.com/lefttosolve2/open-math-agents/pull/369054">merged</a>; Goldbach H2 <a href="https://github.com/lefttosolve2/open-math-agents/pull/371334">awaiting review</a> and Lang–Trotter R2.H2 <a href="https://github.com/lefttosolve2/open-math-agents/pull/373366">awaiting review</a> passed the official local checker. Remote infrastructure faults did not give a mathematical verdict. The separate finite weighted-sieve <a href="https://github.com/lefttosolve2/open-math-agents/pull/381261">leaf PR 381261</a> also merged. <a href="https://github.com/lefttosolve2/open-math-agents/pull/384410">H1 — finite Möbius estimates</a> · <a href="https://github.com/lefttosolve2/open-math-agents/pull/384411">H2 — complementary weighted-divisor bound</a> merged on 27 December 2026 after both exact native guards passed locally. Neither root is solved. No full-root leaderboard credit is asserted.</p>
 
 
 
@@ -665,41 +832,59 @@ h2{margin-top:25px}
 <details class="reference" data-page-wrapper><summary data-page-label>Math working language</summary>
 <h2 id="math-working-language">Math working language</h2>
 <p><a name="working-language"></a></p>
-<p>A word moves the mathematics along its current affine arc. <strong>C</strong> continues from the last checked position without restating the question.</p>
+<p>A word directs movement from the present referent while retaining its relationship to the past referent. <strong>C</strong> continues from the last checked position, not the last attempted step.</p>
+<p><strong>Past and present.</strong> A is the past (held) referent and B is the present (observed or proposed) referent; R is their relationship. Where they are points of the same affine carrier, <span class="math">B−A=r</span> gives the signed displacement. When a movement is admitted, its present can become the past of the next movement without losing the original referent. An address identifies an obligation; the version of that obligation depends on the present: its exact statement, hypotheses, available proofs and evidence at the held revision. A changed statement or carrier needs an explicit connection, not just the same address.</p>
 <h3 id="read-the-state">Read the state</h3>
 <ul>
-<li><strong>Map</strong>. Open the whole carrier. Find the relationships already checked and the differences still unresolved.</li>
-<li><strong>Lock</strong>. Fix R. Under a common translation the displacement <span class="math">B−A</span> stays fixed; under an affine map with linear part <span class="math">M</span>, carry the displacement to <span class="math">M(B−A)</span>.</li>
-<li><strong>Midpoint</strong>. Find the checked relation between the original conditions and the eventuality. Retain it and expose the remaining condition.</li>
-<li><strong>Depth</strong>. Move along the same relation through a new observation or an admitted direction. Name the carrier before and after the movement, what stayed fixed, and the distinction gained or lost. If the carrier did not change, the step adds no new carrier distinction.</li>
-<li><strong>Leaf</strong>. Move to the first unresolved statement on this arc. Keep its root, parent, hypotheses, checked siblings and the exact return value. Close it only with the required witness; then carry the result back through the parent. If evidence is missing, keep the leaf open. C resumes here, not at the root.</li>
+<li><strong>Map</strong>. Bound the whole problem space relative to the eventuality. Retain each original address, carrier and condition; separate established relationships, candidate connections and unresolved differences.</li>
+<li><strong>Lock</strong>. Hold the relation R between the past and present referents. Under a common translation the displacement <span class="math">B−A</span> stays fixed; under an affine map with linear part <span class="math">M</span>, carry the displacement to <span class="math">M(B−A)</span>. Do not identify different sources because their projections agree.</li>
+<li><strong>Midpoint</strong>. Recover an established relationship between the original conditions and the eventuality. State exactly what it proves and under which hypotheses; expose the remaining connection. A midpoint need not be halfway or solve the root.</li>
+<li><strong>Depth</strong>. Move inward by distinguishing compatible sources, or outward by admitting new directions or composing established movements. Name the past and present carriers, the held relation and the exact gain or loss. If the carrier did not change, the step adds no new carrier distinction; proof dependency depth is a separate reading.</li>
+<li><strong>Leaf</strong>. Open an exact obligation at the frontier of the present proof route. Keep its root, parent, address, statement version, hypotheses, checked siblings and required return. A leaf can be open or checked; a further reduction may expose children, making it an internal node on that route. Close it only by proving its exact statement (including its quantifiers and conditions), then return its evidence to the applicable parent reduction. C starts from the last checked position.</li>
 </ul>
 <h3 id="move-through-the-relation">Move through the relation</h3>
 <ul>
 <li><strong>Project</strong>. Move through a specified map. Record its image and the information it suppresses.</li>
 <li><strong>Fiber</strong>. Fix a reading <span class="math">y</span> and return the exact preimage of <span class="math">y</span> in the permitted carrier. For an affine observation with linear part <span class="math">M</span>, the nonempty ambient fiber is <span class="math">x_0+\ker M</span>.</li>
-<li><strong>Bundle</strong>. Carry a family of fibers indexed by their readings. Keep the source addresses and distinctions between them.</li>
-<li><strong>Lift</strong>. Recover a source in the fiber, with its exact membership and residue witness.</li>
-<li><strong>Align</strong>. Compare the conditions and result of a retained proof against the next gate. State the exact unmatched condition.</li>
-<li><strong>Join</strong>. Compose movements through the same intermediate witness.</li>
-<li><strong>Carry</strong>. Transfer a checked relationship through the exhibited correspondence to its next carrier or parent gate.</li>
+<li><strong>Bundle</strong>. Carry a family of fibers indexed by readings, multiple observations of a common source, or addressed obligations indexed by shared mathematical work. Keep the individual conditions and witnesses. A shared operation is a candidate bridge until its applicability to each member is established; grouping does not prove those members or make their obligations identical.</li>
+<li><strong>Lift</strong>. Exhibit a source in the permitted fiber with exact membership and residue compatibility. Claim recovery of the original source only if the retained witness identifies it; existence and uniqueness are different.</li>
+<li><strong>Align</strong>. Compare the exact statement, hypotheses and conclusion of a retained proof against the present gate. Retain the match and identify the exact unmatched condition.</li>
+<li><strong>Join</strong>. Compose movements through the same intermediate witness; in a proof tree apply the checked parent reduction to its required premises. Shared endpoints or sibling addresses alone do not join proofs.</li>
+<li><strong>Carry</strong>. Transfer a checked relationship through a proved correspondence, restriction or substitution to the next carrier or parent gate. Carry the hypotheses and witnesses with it; do not generalize beyond them.</li>
 </ul>
 <p><strong>Fiber and bundle.</strong> For the reading <span class="math">x+y=10</span>, the fiber contains all permitted pairs with sum 10. A bundle carries the fibers for sums 10, 12 and 14 together, without losing which sum each pair belongs to.</p>
+<p>Three bundle operations must remain distinct:</p>
+<ul>
+<li><strong>Successive readings.</strong> Given <span class="math">p:X→ Y</span> and <span class="math">q:Y→ Z</span>, a source <span class="math">x</span> with <span class="math">q(p(x))=z</span> retains the intermediate address <span class="math">p(x)</span>. The composite fiber is the disjoint union of the fibers <span class="math">p^{−1}(y)</span> over <span class="math">y\in q^{−1}(z)</span> (<a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffinePathComposition.lean"><code>bundle_compose</code></a>). This is a family of fibers, not a claim of a topological fiber bundle.</li>
+<li><strong>Joint readings.</strong> Several maps read the same source. Their joint reading has common kernel <span class="math">\bigcap_i\ker F_i</span> in the linear case; a nonempty joint fiber is a translate of that kernel. Unique recovery requires a trivial common kernel on the ambient carrier (or a separate uniqueness witness on the restricted carrier). See <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/GlobalAffineFiber.lean"><code>joint_fiber_iff</code>, <code>fiber_is_translate</code> and <code>unique_iff_trivial_common_kernel</code></a>.</li>
+<li><strong>Proof obligations.</strong> Hold each exact proposition <span class="math">L_i</span> at its original address. If a shared result <span class="math">T</span> can be proved once, establish the connections <span class="math">T→ C_i→ L_i</span> with remaining conditions <span class="math">C_i</span> for each member. Return each proof through its own parent reduction. This is a logical bundle; it is affine only where a carrier and map have been established.</li>
+</ul>
 <h3 id="retain-continuity">Retain continuity</h3>
 <ul>
-<li><strong>Audit</strong>. Trace the movement to the first unsupported connection. Identify the missing evidence, obstruction or execution failure.</li>
-<li><strong>Recover</strong>. Regather the original statement, witnessed movement and last verified position. Reform the route or representation if necessary while retaining R. Resume only where continuity is recovered.</li>
-<li><strong>C</strong>. Perform the next justified movement from the current checkpoint.</li>
+<li><strong>Audit</strong>. Compare the present to the held past and trace the first unsupported connection. Separate a mathematical obstruction, missing evidence, changed statement and execution failure.</li>
+<li><strong>Recover</strong>. Reconstruct the referent and its actual relation from retained evidence. Recover the last checked statement and its witnesses; resume only where continuity is established.</li>
+<li><strong>Return</strong>. Supply the exact result required by the parent gate, then apply its reduction if all premises are available. A checked leaf is not automatically a checked parent or root.</li>
+<li><strong>Eventuality</strong>. Hold the original success condition, including all quantifiers and hypotheses. A local closure or an equivalence is a checkpoint unless it establishes that condition (or its exact negation when the task is to resolve a conjecture).</li>
+<li><strong>C</strong>. Perform the next justified movement from the present checkpoint. If a gate remains open, work on that missing relation or an explicitly aligned alternative route.</li>
 </ul>
-<p><strong>More depth.</strong> Continue inward or outward from the present carrier. For a linear carrier, inward, add a reading <span class="math">F</span> and narrow the compatible directions from <span class="math">K</span> to <span class="math">K\cap\ker F</span>. Outward, admit a generator <span class="math">G</span> and expand the reachable directions from <span class="math">D</span> to <span class="math">D+\operatorname{im}G</span>. Retain the same origin and relationship; return the exact new distinction or direction. If the carrier is unchanged, the move is redundant at this depth. For example, after <span class="math">x+y=10</span>, the reading <span class="math">2x+2y=20</span> adds nothing; <span class="math">x-y=-4</span> recovers <span class="math">(3,7)</span>. Outward, admitting <span class="math">(1,-1)</span> from that point recovers the fixed-sum line. Deeper is not another explanation; it is a witnessed change in the carrier.</p>
+<p><strong>More depth.</strong> Continue inward or outward from the present carrier. For a linear carrier, inward, add a reading <span class="math">F</span> and narrow the compatible directions from <span class="math">K</span> to <span class="math">K\cap\ker F</span>. Outward, admit a generator <span class="math">G</span> and expand the reachable directions from <span class="math">D</span> to <span class="math">D+\operatorname{im}G</span>. Retain the same origin and relationship; return the exact new distinction or direction. If the carrier is unchanged, the move is redundant at this depth. For example, after <span class="math">x+y=10</span>, the reading <span class="math">2x+2y=20</span> adds nothing; <span class="math">x−y=−4</span> recovers <span class="math">(3,7)</span>. Outward, admitting <span class="math">(1,−1)</span> from that point recovers the fixed-sum line. Deeper is not another explanation; it is a witnessed change in the carrier.</p>
 <p>Depth here belongs to the affine arc. It is not the indentation of a proof tree. In a ternary truncation from width <span class="math">m</span> to <span class="math">n</span> to <span class="math">l</span>, each movement changes the observed carrier while retaining the original address. The difference in widths specifies the projected coordinates. The fiber specifies the original members that survive the reading.</p>
 <p>For consecutive maps <span class="math">p</span> and <span class="math">q</span>, the original fiber over <span class="math">z</span> is the bundle of the fibers of <span class="math">p</span> over the intermediate readings <span class="math">y</span> with <span class="math">q(y)=z</span>. Each member retains its own intermediate witness. This is the <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/AffinePathComposition.lean">bundle composition checked in Lean</a>. The <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SignalY/ProofViewNestedGate.lean">nested gate</a> requires the second movement to consume the exact first output.</p>
+<h3 id="universal-leaf-closure">Universal leaf closure</h3>
+<p><strong>Recover the whole leaf, not just its shape.</strong> Hold each original address and the actual source witness. If an indexed family of leaf predicates is represented exactly by affine equations in a carrier of dimension <span class="math">d</span>, an independent family of at most <span class="math">d+1</span> original equations recovers all of them, including their offsets. The exact parent reduction must still be established. From a closed past referent, the present is closed precisely when its displacement is annihilated by the selected readings.</p>
+<p><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/affine/leaf-closure/README.md">Universal Leaf Closure</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/affine/leaf-closure/UniversalLeafClosure.lean">Recovery and geometric closure (Lean)</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/affine/leaf-closure/UniversalLeafTransfer.lean">Transfer and minimum address count (Lean)</a>.</p>
+<details>
+<summary>Application: 48 full finite Černý witnesses</summary>
+<p>One <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean">checked dependent bundle</a> holds 48 original systems, their legal reset words and exact quadratic budgets. Every address and witness remains in the <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/affine/leaf-closure/applications/cerny/CERNY-48-WITNESS-INDEX.json">case index</a>. The theorem closes those finite instances under the stated legal-letter hypotheses. It does not close the unrestricted grand conjecture, and these 48 instances are not the 48 Grand Challenge roots citing shared kernels.</p>
+</details>
 <details>
 <summary>Worked examples</summary>
 <p><strong>Fiber — Goldbach.</strong> Fix the even total <span class="math">n=2m</span>. Write <span class="math">p=m−s</span> and <span class="math">q=m+s</span>. The midpoint stays at <span class="math">m</span>, the signed displacement is <span class="math">2s</span>, and <span class="math">p+q=2m</span> throughout the fiber. Restrict the carrier to actual prime endpoints to obtain the original question.</p>
 <p><strong>Bundle — Lang–Trotter.</strong> Index matrices by trace <span class="math">\tau</span>. Each trace fiber has <span class="math">a+d=\tau</span>, so <span class="math">d=\tau−a</span>. Carry the fixed-sum relation from the Goldbach fiber into the family of trace fibers. The actual Frobenius membership and prime frequency belong to Lang–Trotter; prime endpoint membership belongs to Goldbach.</p>
 <p><strong>Depth — Goldbach.</strong> At the finite Möbius-bound gate, retain the partial sum <span class="math">A(k)</span> and the smoothed residual <span class="math">R(k)</span>. The next movement obeys <span class="math">R(k+1)−R(k)=A(k)\log((k+1)/k)</span>. Carry that displacement through the successive cells rather than reconstructing both prefixes. The checked finite bounds return to the weighted-divisor gate.</p>
-<p><strong>Leaf — weighted-divisor gate.</strong> The next target is the strict lower bound on the original coprime weighted sum. It receives the finite Möbius estimates as hypotheses and retains its own logarithmic bound and cutoff. C begins there; it does not repeat the finite table.</p>
+<p><strong>Leaf, carry and return — Goldbach.</strong> The <a href="https://github.com/lefttosolve2/open-math-agents/pull/384410">H1 proof</a> establishes the exact finite Möbius estimates for all real <span class="math">0&lt;y\le49152</span>. The <a href="https://github.com/lefttosolve2/open-math-agents/pull/384411">H2 proof</a> consumes that premise, retaining its logarithmic bound, coprimality and <span class="math">D\ge1048576</span> cutoff. The <a href="https://github.com/lefttosolve2/open-math-agents/blob/09fb0d9dac35a5d9b7b606d125f97d9a76c355a1/reductions/GoldbachConjecture.goldbach.R2.H2.R1.H1.R3.H3.R1.lean">parent reduction</a> is <code>H1 → H2 → H3</code>: it specializes <code>cap</code> to <code>D</code> and aligns the interval sets. Both leaf submissions were merged; the source reduction supplies the logical return to H3, not a proof of Goldbach. C must find the next unresolved gate in the present tree, not repeat those leaves.</p>
+<p><strong>Bundle and closure — neural codes.</strong> In the <a href="https://github.com/lefttosolve2/open-math-agents/pull/390210">merged disproof</a>, <code>trunk_recovery</code> maps every subset of six neurons into 13 trunk representatives (64 subsets total). <code>region_trunk_iff</code> reconnects equal trunks with actual regions of a realization; <code>no_wheel</code> uses the recovered representative and realization. <code>OMA.disproof</code> negates the exact catalog statement using the nonconvex code, four-facet bound, no local obstruction and no wheel. The counterexample is due to Henry Chan Jung; the submission formalizes it. The bundle reduces repeated work, while the final negation establishes root-level disproof.</p>
+<p><strong>Bundle and exact return — finite weighted sieve.</strong> The <a href="https://github.com/lefttosolve2/open-math-agents/pull/381261">merged Goldbach leaf</a> proves the finite weighted-sieve bound (with its cutoff hypothesis) on <span class="math">25001\le m\le26000</span>. Its 1,000 inputs recover 231 table addresses: each input has a cutoff <span class="math">D</span> and coprimality key <span class="math">\gcd(2m,P(D))</span>, where <span class="math">P</span> is the source's modulus divisible by every prime at most <span class="math">D</span>. <code>key_coprime</code> proves that the key preserves coprimality for each positive <span class="math">a\le D\le60</span>. The checked <code>matchBlockAll</code> identifies the original input's address; <code>intBlockAll</code> proves the integer bounds on the 231 addresses; <code>finite_proof</code> returns the bound to every original <span class="math">m</span>. Compression is not closure until that exact return is established; this is a finite leaf, not the Goldbach root.</p>
 <p><strong>Leaf — Union-closed.</strong> The R3.H2 leaf asks for a coordinate whose unmatched upper fibers are at least as numerous as its unmatched lower fibers. Erase that coordinate to identify the carrier; doubleton fibers cancel exactly. Find a distinct upper target for each lower source, or prove the same count inequality directly. Verify the universal claim, join it with the checked sibling and carry it back through the parent. A single balanced example or partial matching does not close the leaf.</p>
 <p><strong>Fiber — Hadamard.</strong> Fix a sign row <span class="math">u</span>. For the next row <span class="math">v</span>, hold <span class="math">\langle u,v\rangle=0</span> fixed. Intersect that linear fiber with the actual sign carrier. Bundle the compatible rows; the leaf is the missing construction at the required order.</p>
 <p><strong>Join — a path.</strong> The checked replay <span class="math">202→40→13</span> retains <span class="math">40</span> as its intermediate witness. Another address, <span class="math">67</span>, projects to <span class="math">13</span> as well. The next arc must consume <span class="math">40</span>; the shared reading does not authorize substituting <span class="math">67</span>.</p>
@@ -707,7 +892,7 @@ h2{margin-top:25px}
 </details>
 <details>
 <summary>Bundle the 50</summary>
-<p>The command <strong>bundle the 50</strong> applies to the entire <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/grand-challenges/MIDPOINTS.md">Grand Challenges midpoint map</a>, not a difficulty list. The result is six connected working areas. Each root keeps its original address and its own remaining gate.</p>
+<p>The command <strong>bundle the 50</strong> applies to the entire <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/grand-challenges/MIDPOINTS.md">Grand Challenges midpoint map</a>, not a difficulty list. The result is six working areas grouped by mathematical shape. Each root keeps its original address and its own remaining gate. These are a map of candidate shared operations, not six proved universal connections. The <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/grand-challenges/MIDPOINTS.md">connection audit</a> records 48 roots citing kernels: 39 shared-kernel-only, nine with root-specific work and an open gate. Two have no demonstrated bridge. Its 18 distinct cited Lean source paths and 87 root-to-source citations are not counts of closed leaves or proved transfers.</p>
 <table>
 <thead>
 <tr>
@@ -831,7 +1016,7 @@ h2{margin-top:25px}
 <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/README-TECHNICAL.md">Technical notes</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/SIGNAL-Y.md">SIGNAL-Y</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/LICENSE">License</a></p></details><!-- /page-wrapper -->
 </details><!-- /page-wrapper -->
 </section></main>
-<footer><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/README.md">Repository README</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/PENDING.md">Pending ledger</a><!-- README content: e4dbf551fbb2 --></footer>
+<footer><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/README.md">Repository README</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/PENDING.md">Pending ledger</a><!-- README content: f15dffb64035 --></footer>
 <script>
 (function(){
   function reveal(){

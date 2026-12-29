@@ -125,39 +125,62 @@ The [nested-gate Lean proof](SignalY/ProofViewNestedGate.lean) checks that each 
 
 <a name="working-language"></a>
 
-A word moves the mathematics along its current affine arc. **C** continues from the last checked position without restating the question.
+A word directs movement from the present referent while retaining its relationship to the past referent. **C** continues from the last checked position, not the last attempted step.
+
+**Past and present.** A is the past (held) referent and B is the present (observed or proposed) referent; R is their relationship. Where they are points of the same affine carrier, $B-A=r$ gives the signed displacement. When a movement is admitted, its present can become the past of the next movement without losing the original referent. An address identifies an obligation; the version of that obligation depends on the present: its exact statement, hypotheses, available proofs and evidence at the held revision. A changed statement or carrier needs an explicit connection, not just the same address.
 
 ### Read the state
 
-- **Map**. Open the whole carrier. Find the relationships already checked and the differences still unresolved.
-- **Lock**. Fix R. Under a common translation the displacement $B-A$ stays fixed; under an affine map with linear part $M$, carry the displacement to $M(B-A)$.
-- **Midpoint**. Find the checked relation between the original conditions and the eventuality. Retain it and expose the remaining condition.
-- **Depth**. Move along the same relation through a new observation or an admitted direction. Name the carrier before and after the movement, what stayed fixed, and the distinction gained or lost. If the carrier did not change, the step adds no new carrier distinction.
-- **Leaf**. Move to the first unresolved statement on this arc. Keep its root, parent, hypotheses, checked siblings and the exact return value. Close it only with the required witness; then carry the result back through the parent. If evidence is missing, keep the leaf open. C resumes here, not at the root.
+- **Map**. Bound the whole problem space relative to the eventuality. Retain each original address, carrier and condition; separate established relationships, candidate connections and unresolved differences.
+- **Lock**. Hold the relation R between the past and present referents. Under a common translation the displacement $B-A$ stays fixed; under an affine map with linear part $M$, carry the displacement to $M(B-A)$. Do not identify different sources because their projections agree.
+- **Midpoint**. Recover an established relationship between the original conditions and the eventuality. State exactly what it proves and under which hypotheses; expose the remaining connection. A midpoint need not be halfway or solve the root.
+- **Depth**. Move inward by distinguishing compatible sources, or outward by admitting new directions or composing established movements. Name the past and present carriers, the held relation and the exact gain or loss. If the carrier did not change, the step adds no new carrier distinction; proof dependency depth is a separate reading.
+- **Leaf**. Open an exact obligation at the frontier of the present proof route. Keep its root, parent, address, statement version, hypotheses, checked siblings and required return. A leaf can be open or checked; a further reduction may expose children, making it an internal node on that route. Close it only by proving its exact statement (including its quantifiers and conditions), then return its evidence to the applicable parent reduction. C starts from the last checked position.
 
 ### Move through the relation
 
 - **Project**. Move through a specified map. Record its image and the information it suppresses.
 - **Fiber**. Fix a reading $y$ and return the exact preimage of $y$ in the permitted carrier. For an affine observation with linear part $M$, the nonempty ambient fiber is $x_0+\ker M$.
-- **Bundle**. Carry a family of fibers indexed by their readings. Keep the source addresses and distinctions between them.
-- **Lift**. Recover a source in the fiber, with its exact membership and residue witness.
-- **Align**. Compare the conditions and result of a retained proof against the next gate. State the exact unmatched condition.
-- **Join**. Compose movements through the same intermediate witness.
-- **Carry**. Transfer a checked relationship through the exhibited correspondence to its next carrier or parent gate.
+- **Bundle**. Carry a family of fibers indexed by readings, multiple observations of a common source, or addressed obligations indexed by shared mathematical work. Keep the individual conditions and witnesses. A shared operation is a candidate bridge until its applicability to each member is established; grouping does not prove those members or make their obligations identical.
+- **Lift**. Exhibit a source in the permitted fiber with exact membership and residue compatibility. Claim recovery of the original source only if the retained witness identifies it; existence and uniqueness are different.
+- **Align**. Compare the exact statement, hypotheses and conclusion of a retained proof against the present gate. Retain the match and identify the exact unmatched condition.
+- **Join**. Compose movements through the same intermediate witness; in a proof tree apply the checked parent reduction to its required premises. Shared endpoints or sibling addresses alone do not join proofs.
+- **Carry**. Transfer a checked relationship through a proved correspondence, restriction or substitution to the next carrier or parent gate. Carry the hypotheses and witnesses with it; do not generalize beyond them.
 
 **Fiber and bundle.** For the reading $x+y=10$, the fiber contains all permitted pairs with sum 10. A bundle carries the fibers for sums 10, 12 and 14 together, without losing which sum each pair belongs to.
 
+Three bundle operations must remain distinct:
+
+- **Successive readings.** Given $p:X\to Y$ and $q:Y\to Z$, a source $x$ with $q(p(x))=z$ retains the intermediate address $p(x)$. The composite fiber is the disjoint union of the fibers $p^{-1}(y)$ over $y\in q^{-1}(z)$ ([`bundle_compose`](SignalY/AffinePathComposition.lean)). This is a family of fibers, not a claim of a topological fiber bundle.
+- **Joint readings.** Several maps read the same source. Their joint reading has common kernel $\bigcap_i\ker F_i$ in the linear case; a nonempty joint fiber is a translate of that kernel. Unique recovery requires a trivial common kernel on the ambient carrier (or a separate uniqueness witness on the restricted carrier). See [`joint_fiber_iff`, `fiber_is_translate` and `unique_iff_trivial_common_kernel`](SignalY/GlobalAffineFiber.lean).
+- **Proof obligations.** Hold each exact proposition $L_i$ at its original address. If a shared result $T$ can be proved once, establish the connections $T\to C_i\to L_i$ with remaining conditions $C_i$ for each member. Return each proof through its own parent reduction. This is a logical bundle; it is affine only where a carrier and map have been established.
+
 ### Retain continuity
 
-- **Audit**. Trace the movement to the first unsupported connection. Identify the missing evidence, obstruction or execution failure.
-- **Recover**. Regather the original statement, witnessed movement and last verified position. Reform the route or representation if necessary while retaining R. Resume only where continuity is recovered.
-- **C**. Perform the next justified movement from the current checkpoint.
+- **Audit**. Compare the present to the held past and trace the first unsupported connection. Separate a mathematical obstruction, missing evidence, changed statement and execution failure.
+- **Recover**. Reconstruct the referent and its actual relation from retained evidence. Recover the last checked statement and its witnesses; resume only where continuity is established.
+- **Return**. Supply the exact result required by the parent gate, then apply its reduction if all premises are available. A checked leaf is not automatically a checked parent or root.
+- **Eventuality**. Hold the original success condition, including all quantifiers and hypotheses. A local closure or an equivalence is a checkpoint unless it establishes that condition (or its exact negation when the task is to resolve a conjecture).
+- **C**. Perform the next justified movement from the present checkpoint. If a gate remains open, work on that missing relation or an explicitly aligned alternative route.
 
 **More depth.** Continue inward or outward from the present carrier. For a linear carrier, inward, add a reading $F$ and narrow the compatible directions from $K$ to $K\cap\ker F$. Outward, admit a generator $G$ and expand the reachable directions from $D$ to $D+\operatorname{im}G$. Retain the same origin and relationship; return the exact new distinction or direction. If the carrier is unchanged, the move is redundant at this depth. For example, after $x+y=10$, the reading $2x+2y=20$ adds nothing; $x-y=-4$ recovers $(3,7)$. Outward, admitting $(1,-1)$ from that point recovers the fixed-sum line. Deeper is not another explanation; it is a witnessed change in the carrier.
 
 Depth here belongs to the affine arc. It is not the indentation of a proof tree. In a ternary truncation from width $m$ to $n$ to $l$, each movement changes the observed carrier while retaining the original address. The difference in widths specifies the projected coordinates. The fiber specifies the original members that survive the reading.
 
 For consecutive maps $p$ and $q$, the original fiber over $z$ is the bundle of the fibers of $p$ over the intermediate readings $y$ with $q(y)=z$. Each member retains its own intermediate witness. This is the [bundle composition checked in Lean](SignalY/AffinePathComposition.lean). The [nested gate](SignalY/ProofViewNestedGate.lean) requires the second movement to consume the exact first output.
+
+### Universal leaf closure
+
+**Recover the whole leaf, not just its shape.** Hold each original address and the actual source witness. If an indexed family of leaf predicates is represented exactly by affine equations in a carrier of dimension $d$, an independent family of at most $d+1$ original equations recovers all of them, including their offsets. The exact parent reduction must still be established. From a closed past referent, the present is closed precisely when its displacement is annihilated by the selected readings.
+
+[Universal Leaf Closure](reports/affine/leaf-closure/README.md) · [Recovery and geometric closure (Lean)](reports/affine/leaf-closure/UniversalLeafClosure.lean) · [Transfer and minimum address count (Lean)](reports/affine/leaf-closure/UniversalLeafTransfer.lean).
+
+<details>
+<summary>Application: 48 full finite Černý witnesses</summary>
+
+One [checked dependent bundle](reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean) holds 48 original systems, their legal reset words and exact quadratic budgets. Every address and witness remains in the [case index](reports/affine/leaf-closure/applications/cerny/CERNY-48-WITNESS-INDEX.json). The theorem closes those finite instances under the stated legal-letter hypotheses. It does not close the unrestricted grand conjecture, and these 48 instances are not the 48 Grand Challenge roots citing shared kernels.
+
+</details>
 
 <details>
 <summary>Worked examples</summary>
@@ -168,7 +191,11 @@ For consecutive maps $p$ and $q$, the original fiber over $z$ is the bundle of t
 
 **Depth — Goldbach.** At the finite Möbius-bound gate, retain the partial sum $A(k)$ and the smoothed residual $R(k)$. The next movement obeys $R(k+1)-R(k)=A(k)\log((k+1)/k)$. Carry that displacement through the successive cells rather than reconstructing both prefixes. The checked finite bounds return to the weighted-divisor gate.
 
-**Leaf — weighted-divisor gate.** The next target is the strict lower bound on the original coprime weighted sum. It receives the finite Möbius estimates as hypotheses and retains its own logarithmic bound and cutoff. C begins there; it does not repeat the finite table.
+**Leaf, carry and return — Goldbach.** The [H1 proof](https://github.com/lefttosolve2/open-math-agents/pull/384410) establishes the exact finite Möbius estimates for all real $0<y\le49152$. The [H2 proof](https://github.com/lefttosolve2/open-math-agents/pull/384411) consumes that premise, retaining its logarithmic bound, coprimality and $D\ge1048576$ cutoff. The [parent reduction](https://github.com/lefttosolve2/open-math-agents/blob/09fb0d9dac35a5d9b7b606d125f97d9a76c355a1/reductions/GoldbachConjecture.goldbach.R2.H2.R1.H1.R3.H3.R1.lean) is `H1 → H2 → H3`: it specializes `cap` to `D` and aligns the interval sets. Both leaf submissions were merged; the source reduction supplies the logical return to H3, not a proof of Goldbach. C must find the next unresolved gate in the present tree, not repeat those leaves.
+
+**Bundle and closure — neural codes.** In the [merged disproof](https://github.com/lefttosolve2/open-math-agents/pull/390210), `trunk_recovery` maps every subset of six neurons into 13 trunk representatives (64 subsets total). `region_trunk_iff` reconnects equal trunks with actual regions of a realization; `no_wheel` uses the recovered representative and realization. `OMA.disproof` negates the exact catalog statement using the nonconvex code, four-facet bound, no local obstruction and no wheel. The counterexample is due to Henry Chan Jung; the submission formalizes it. The bundle reduces repeated work, while the final negation establishes root-level disproof.
+
+**Bundle and exact return — finite weighted sieve.** The [merged Goldbach leaf](https://github.com/lefttosolve2/open-math-agents/pull/381261) proves the finite weighted-sieve bound (with its cutoff hypothesis) on $25001\le m\le26000$. Its 1,000 inputs recover 231 table addresses: each input has a cutoff $D$ and coprimality key $\gcd(2m,P(D))$, where $P$ is the source's modulus divisible by every prime at most $D$. `key_coprime` proves that the key preserves coprimality for each positive $a\le D\le60$. The checked `matchBlockAll` identifies the original input's address; `intBlockAll` proves the integer bounds on the 231 addresses; `finite_proof` returns the bound to every original $m$. Compression is not closure until that exact return is established; this is a finite leaf, not the Goldbach root.
 
 **Leaf — Union-closed.** The R3.H2 leaf asks for a coordinate whose unmatched upper fibers are at least as numerous as its unmatched lower fibers. Erase that coordinate to identify the carrier; doubleton fibers cancel exactly. Find a distinct upper target for each lower source, or prove the same count inequality directly. Verify the universal claim, join it with the checked sibling and carry it back through the parent. A single balanced example or partial matching does not close the leaf.
 
@@ -183,7 +210,7 @@ For consecutive maps $p$ and $q$, the original fiber over $z$ is the bundle of t
 <details>
 <summary>Bundle the 50</summary>
 
-The command **bundle the 50** applies to the entire [Grand Challenges midpoint map](reports/left-to-solve/grand-challenges/MIDPOINTS.md), not a difficulty list. The result is six connected working areas. Each root keeps its original address and its own remaining gate.
+The command **bundle the 50** applies to the entire [Grand Challenges midpoint map](reports/left-to-solve/grand-challenges/MIDPOINTS.md), not a difficulty list. The result is six working areas grouped by mathematical shape. Each root keeps its original address and its own remaining gate. These are a map of candidate shared operations, not six proved universal connections. The [connection audit](reports/left-to-solve/grand-challenges/MIDPOINTS.md) records 48 roots citing kernels: 39 shared-kernel-only, nine with root-specific work and an open gate. Two have no demonstrated bridge. Its 18 distinct cited Lean source paths and 87 root-to-source citations are not counts of closed leaves or proved transfers.
 
 | Bundle | Depth to open next |
 | --- | --- |

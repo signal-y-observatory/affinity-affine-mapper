@@ -1,0 +1,27 @@
+UniversalLeafClosure.lean:114:0: warning: automatically included section variable(s) unused in theorem `AffinityUniversalLeafClosure.geometric_zero_iff`:
+  [FiniteDimensional K E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+UniversalLeafClosure.lean:156:0: warning: automatically included section variable(s) unused in theorem `AffinityUniversalLeafClosure.affine_row_exact`:
+  [FiniteDimensional K V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AffinityUniversalLeafClosure.pack_eq_iff' depends on axioms: [propext, Quot.sound]
+'AffinityUniversalLeafClosure.closure_witness_iff' does not depend on any axioms
+'AffinityUniversalLeafClosure.recovery_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.exact_parent' does not depend on any axioms
+'AffinityUniversalLeafClosure.separate_not_joint' does not depend on any axioms
+'AffinityUniversalLeafClosure.exists_address_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.universal_linear_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.rank_within_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.affine_rank_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.universal_affine_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.affine_closure_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.affine_parent_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.affine_exact_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.past_present_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffinityUniversalLeafClosure.exact_version_return' does not depend on any axioms
