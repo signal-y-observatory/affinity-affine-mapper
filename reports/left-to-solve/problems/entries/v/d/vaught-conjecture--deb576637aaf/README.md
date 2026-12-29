@@ -8,13 +8,12 @@
 
 ## Affine shape
 
-Lean source located; a shape has not been established.
-No reviewed move or invariant recorded yet.
+Recovered external carrier: countable graph adjacency arrays over F₂, with coordinate-permutation isomorphisms and finite-coordinate projections. The [graph construction](https://hexagonmath.org/pdf/2612.02175v1) uses transfinite grades and compactness to recover a common isomorphism witness; projections alone do not classify models.
 
 ## Current checkpoint
 
-Original research question; no accepted resolution recorded.
+External [Lean construction](https://github.com/cameronfreer/vc-simpler/blob/main/VCSimpler/FO/DecidableFirstOrderCounterexample.lean) exhibits a complete first-order theory with exactly ℵ₁ countable models up to isomorphism. The exact catalog cardinal dichotomy is refuted under ¬CH, but holds under CH; the perfect-set version fails unconditionally. Source/statement audit only; no independent full replay or Affinity root proof.
 
 ## Next checkpoint
 
-Compare the original statement. Record what moves, what stays fixed, and the exact result being asked for.
+Keep the cardinal statement and the perfect-set statement distinct; do not claim unconditional refutation of the catalog statement.

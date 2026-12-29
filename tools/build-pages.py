@@ -125,7 +125,7 @@ def make_readme_index():
         result += [readme_leaf(entry, pending_dir) for entry in routed[i]]
         result += ['</details>', '', '</details>', '']
     assert total == 50 and sum(map(len, routed)) == 16
-    result += ['**50 Grand Challenges · 16 additional tracks.** These are research tracks, not solved roots or guaranteed submissions.', '']
+    result += ['**50 Grand Challenges · 16 additional tracks.** Carrier placements: 48 citing Affinity kernels, 2 recovered externally. Placements are not solved roots or guaranteed submissions.', '']
     return "\n".join(result)
 
 readme = source.read_text(encoding="utf-8")
@@ -375,7 +375,7 @@ affine_index = ('<section id="affine-families" aria-labelledby="affine-index-tit
     '<p class="index-note">One shared relationship, many original questions. '
     'Open a family to recover the midpoint, the remaining gate and the exact proof targets.</p>'
     + "".join(family_cards) +
-    '<p class="index-foot">50 Grand Challenges · 16 additional tracks. These are research tracks, not solved roots or guaranteed submissions.</p></section>')
+    '<p class="index-foot">50 Grand Challenges · 16 additional tracks. Carrier placements: 48 citing Affinity kernels, 2 recovered externally. Placements are not solved roots or guaranteed submissions.</p></section>')
 
 # Check the full family index visually represented in README, not only
 # the shared source ledgers. Links are normalized to the same URLs.

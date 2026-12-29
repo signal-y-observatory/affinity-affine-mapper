@@ -28,7 +28,7 @@ This is the organizing principle for the entire repository. It keeps the origina
 | Mixed / theorem-level audit pending | 504 |
 | **Total** | **796** |
 
-**Grand Challenge rescan:** 50 live catalog statements retrieved, 49 open and one labeled known without a solution record (Chowla). 48 roots cite existing kernels, not necessarily a proved transfer to that root; Tarski and Vaught have no demonstrated bridge. [Detailed midpoint audit](../reports/left-to-solve/grand-challenges/MIDPOINT-AUDIT.tsv) · [Live status](../reports/left-to-solve/grand-challenges/GRAND-LIVE-STATUS.json).
+**Grand Challenge rescan:** 50 distinct roots mapped as of 29 December. The 27 December catalog snapshot had 49 open and one labeled known without a solution record (Chowla). 48 cite existing Affinity kernels; two external carriers (Tarski and Vaught) are now recovered. This is carrier placement, not a claim of 50 proved root transfers. [Detailed midpoint audit](../reports/left-to-solve/grand-challenges/MIDPOINT-AUDIT.tsv) · [Live status](../reports/left-to-solve/grand-challenges/GRAND-LIVE-STATUS.json).
 
 The assignments above are source-track routing, not individual theorem certification. The 250-file library and other mixed sections are not assigned a shape based solely on filenames. They must be read and rebound theorem by theorem. Staged/unpublished research is retained separately and will be reconciled without overwriting the public proof receipts.
 

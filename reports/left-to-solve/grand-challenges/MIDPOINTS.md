@@ -2,11 +2,11 @@
 
 A midpoint is the proved relationship shared by the original hypotheses and the intended result. Work on what is still different. A checked construction does not establish a stronger conclusion.
 
-**Scope:** all 50 Grand Challenges were retrieved on 27 December: 49 open, one catalog-labeled known (Chowla, no solution record). All 50 remain distinct. 48 cite shared kernels; two have no demonstrated affine bridge (Tarski and Vaught). A root-specific transfer requires its own hypotheses and proof. This is a root-to-kernel inventory, not a count of closed leaves.
+**Scope:** all 50 Grand Challenges were retrieved on 27 December: 49 open, one catalog-labeled known (Chowla, no solution record). All 50 remain distinct. 48 cite existing Affinity kernels. On 29 December, the two remaining carriers (Tarski and Vaught) were recovered from external mathematical proofs. All 50 now have carrier placements, not 50 proved root transfers or closed leaves.
 
-**Connection audit.** Count the distinct catalog addresses in [MIDPOINT-AUDIT.tsv](MIDPOINT-AUDIT.tsv), retaining each root's connection class and every cited source. The snapshot has 18 distinct Lean source paths and 87 root-to-source citations, not 87 proved bridges. The same source can serve several roots, and a root can cite multiple sources. The six shape bundles partition the 50 roots; the source citations instead cross that partition.
+**Connection audit.** Count the distinct catalog addresses in [MIDPOINT-AUDIT.tsv](MIDPOINT-AUDIT.tsv), retaining each root's connection class and every cited source. The 27 December local-source snapshot has 18 distinct Lean source paths and 87 root-to-source citations, not 87 proved bridges. The 29 December external carriers add no local Lean-source citations. The same source can serve several roots, and a root can cite multiple sources. The six shape bundles partition the 50 roots; the source citations instead cross that partition.
 
-| Shape bundle | Shared kernel only | Root-specific work, gate open | No bridge | Total |
+| Shape bundle | Shared kernel only | Root-specific work, gate open | External carrier recovered | Total |
 | --- | ---: | ---: | ---: | ---: |
 | Coordinate change and displacement | 7 | 0 | 0 | 7 |
 | Affine combinations and generation | 3 | 0 | 0 | 3 |
@@ -279,13 +279,13 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     [catalog](https://lefttosolve.com/p/ComplexityTheory.P_eq_BPP) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/PvsNP.lean#L61)
 
-- **[Tarski's exponential function problem.](../problems/entries/t/0/tarski-s-exponential-function-problem--0772dda13c8f/README.md)]** · Open root · no demonstrated bridge
+- **[Tarski's exponential function problem.](../problems/entries/t/0/tarski-s-exponential-function-problem--0772dda13c8f/README.md)]** · External affirmative result reported · affine carrier recovered
 
     **Original target:** Truth in the complete real exponential theory, with termination on all sentences.
 
-    **Shared midpoint:** No demonstrated existing affine bridge.
+    **Shared midpoint:** Recovered external affine-group carrier: for y = exp(z), use (a,b)(a′,b′) = (aa′, b + ab′), with b = (z − log y)/θ and θ = 2πi. The differential residual dz − dy/y transports under the group; rational-direction projection and residue/rank arguments are used in the [Schanuel proof](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/build/main.tex#L3164-L3438).
 
-    **Remaining gate:** No demonstrated affine carrier for arbitrary exponential quantifiers, and no decision procedure.
+    **Remaining gate:** External affirmative theorem for the exact decidability statement is reported machine-checked: [Solution.lean](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/Solution.lean), [verification](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/VERIFICATION.md). The [independent Schanuel replay](https://math.mit.edu/~drew/schanuel/index.html) supports its input. Our audit is a source/statement comparison, not an independent full replay or our own root proof.
 
     [catalog](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.tarski_exponential_function_problem) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean#L75)
 
@@ -335,7 +335,7 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     **Shared midpoint:** [AffinePathComposition](../../../SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.; [SignalYGraphBall](../../../verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [AffineLinearReconstruction](../../../SignalY/AffineLinearReconstruction.lean) (left_inverse_exact, nullspace_obstruction, composed_inverse): Left inverse implies injectivity; kernel obstruction and composition for represented maps.
 
-    **Remaining gate:** Compose maps and count budget, but a noninjective subset-image reset is not the existing translated ball; universal quadratic bound remains. The staged compatible affine-carrier reset bound is checked; arbitrary DFA maps do not descend automatically; see the [hard-pair step](https://lefttosolve.com/p/CernyConjecture.cerny_conjecture.R1.H1).
+    **Remaining gate:** The 48 finite reset witnesses are bundled in [Lean](../../../reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean). Local checkpoint 69 checks rooted forward/backward depth and pair-gap recovery. The universal full-carrier injection or total-depth bound K ≤ (n−1)² remains open: proper-cut matching and finite witnesses do not establish the full cut. Terminal rank-two and first-drop bounds are available; the higher-rank global budget is not closed.
 
     [catalog](https://lefttosolve.com/p/CernyConjecture.cerny_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CernyConjecture.lean#L60)
 
@@ -394,13 +394,13 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     [catalog](https://lefttosolve.com/p/UnionClosed.union_closed) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/UnionClosed.lean#L59)
 
-- **[Vaught conjecture](../problems/entries/v/d/vaught-conjecture--deb576637aaf/README.md)]** · Open root · no demonstrated bridge
+- **[Vaught conjecture](../problems/entries/v/d/vaught-conjecture--deb576637aaf/README.md)]** · External counterexample reported · cardinal scope conditional
 
     **Original target:** At most countably many or continuum many isomorphism classes.
 
-    **Shared midpoint:** No demonstrated existing affine bridge.
+    **Shared midpoint:** Recovered external carrier: countable graph adjacency arrays over F₂, with coordinate-permutation isomorphisms and finite-coordinate projections. The [graph construction](https://hexagonmath.org/pdf/2612.02175v1) uses transfinite grades and compactness to recover a common isomorphism witness; projections alone do not classify models.
 
-    **Remaining gate:** Isomorphism is not generally affine; no demonstrated bridge to the model-spectrum dichotomy.
+    **Remaining gate:** External [Lean construction](https://github.com/cameronfreer/vc-simpler/blob/main/VCSimpler/FO/DecidableFirstOrderCounterexample.lean) exhibits a complete first-order theory with exactly ℵ₁ countable models up to isomorphism. The exact catalog cardinal dichotomy is refuted under ¬CH, but holds under CH; the perfect-set version fails unconditionally. Source/statement audit only; no independent full replay or Affinity root proof.
 
     [catalog](https://lefttosolve.com/p/VaughtConjecture.vaught_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/VaughtConjecture.lean#L44)
 
@@ -585,4 +585,4 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
 These placements reuse the previous full intake source comparison, with all 68 newly linked paths confirmed in the public repository at `13d9bd151526b327b0299ef176505d41ccf1da13`. The current public source register contains 793 distinct Lean source links; the earlier 835-source staged inventory and subsequent proof receipts remain separate. Eighteen relevant bodies were read in the midpoint rescan, not all 793 recompiled. A classification is not a theorem, an analogy is not a reduction, and a local checker receipt is not a merged proof.
 
-The next checkpoint is Hadamard's actual balanced-block construction. If no new condition closes, retain the midpoint and move to another mapped problem rather than repeatedly proving it.
+Current priority: Černý's universal full-carrier depth bound. The 29 December external carrier recoveries are not Affinity submissions.

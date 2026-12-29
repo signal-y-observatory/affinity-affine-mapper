@@ -8,13 +8,12 @@
 
 ## Affine shape
 
-Lean source located; a shape has not been established.
-No reviewed move or invariant recorded yet.
+Recovered external affine-group carrier: for y = exp(z), use (a,b)(a′,b′) = (aa′, b + ab′), with b = (z − log y)/θ and θ = 2πi. The differential residual dz − dy/y transports under the group; rational-direction projection and residue/rank arguments are used in the [Schanuel proof](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/build/main.tex#L3164-L3438).
 
 ## Current checkpoint
 
-Original research question; no accepted resolution recorded.
+External affirmative theorem for the exact decidability statement is reported machine-checked: [Solution.lean](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/Solution.lean), [verification](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/VERIFICATION.md). The [independent Schanuel replay](https://math.mit.edu/~drew/schanuel/index.html) supports its input. Our audit is a source/statement comparison, not an independent full replay or our own root proof.
 
 ## Next checkpoint
 
-Compare the original statement. Record what moves, what stays fixed, and the exact result being asked for.
+Record any independent replay separately; do not submit the already reported external result as new work.

@@ -8,13 +8,12 @@
 
 ## Affine shape
 
-Lean source located; a shape has not been established.
-No reviewed move or invariant recorded yet.
+Iterated legal map composition on subset images, with rooted forward and backward depth, retained witnesses, and exact pair-gap recovery.
 
 ## Current checkpoint
 
-Original research question; no accepted resolution recorded.
+The 48 finite reset witnesses are bundled in [Lean](https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean). Local checkpoint 69 checks rooted forward/backward depth and pair-gap recovery. The universal full-carrier injection or total-depth bound K ≤ (n−1)² remains open: proper-cut matching and finite witnesses do not establish the full cut. Terminal rank-two and first-drop bounds are available; the higher-rank global budget is not closed.
 
 ## Next checkpoint
 
-Compare the original statement. Record what moves, what stays fixed, and the exact result being asked for.
+Prove the complete injection or a genuine total-depth bound; no additional proper-cut checks count as full closure.

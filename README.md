@@ -458,13 +458,13 @@ Compose admitted steps; keep the intermediate witness.
 <details>
 <summary>Tarski's exponential function problem.</summary>
 
-**[Tarski's exponential function problem.](reports/left-to-solve/problems/entries/t/0/tarski-s-exponential-function-problem--0772dda13c8f/README.md)** · Open root · no demonstrated bridge
+**[Tarski's exponential function problem.](reports/left-to-solve/problems/entries/t/0/tarski-s-exponential-function-problem--0772dda13c8f/README.md)** · External affirmative result reported · affine carrier recovered
 
 **Original target:** Truth in the complete real exponential theory, with termination on all sentences.
 
-**Shared midpoint:** No demonstrated existing affine bridge.
+**Shared midpoint:** Recovered external affine-group carrier: for y = exp(z), use (a,b)(a′,b′) = (aa′, b + ab′), with b = (z − log y)/θ and θ = 2πi. The differential residual dz − dy/y transports under the group; rational-direction projection and residue/rank arguments are used in the [Schanuel proof](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/build/main.tex#L3164-L3438).
 
-**Remaining gate:** No demonstrated affine carrier for arbitrary exponential quantifiers, and no decision procedure.
+**Remaining gate:** External affirmative theorem for the exact decidability statement is reported machine-checked: [Solution.lean](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/Solution.lean), [verification](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/VERIFICATION.md). The [independent Schanuel replay](https://math.mit.edu/~drew/schanuel/index.html) supports its input. Our audit is a source/statement comparison, not an independent full replay or our own root proof.
 
 [catalog](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.tarski_exponential_function_problem) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean#L75)
 
@@ -539,7 +539,7 @@ Compose admitted steps; keep the intermediate witness.
 
 **Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.; [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) (left_inverse_exact, nullspace_obstruction, composed_inverse): Left inverse implies injectivity; kernel obstruction and composition for represented maps.
 
-**Remaining gate:** Compose maps and count budget, but a noninjective subset-image reset is not the existing translated ball; universal quadratic bound remains. The staged compatible affine-carrier reset bound is checked; arbitrary DFA maps do not descend automatically; see the [hard-pair step](https://lefttosolve.com/p/CernyConjecture.cerny_conjecture.R1.H1).
+**Remaining gate:** The 48 finite reset witnesses are bundled in [Lean](reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean). Local checkpoint 69 checks rooted forward/backward depth and pair-gap recovery. The universal full-carrier injection or total-depth bound K ≤ (n−1)² remains open: proper-cut matching and finite witnesses do not establish the full cut. Terminal rank-two and first-drop bounds are available; the higher-rank global budget is not closed.
 
 [catalog](https://lefttosolve.com/p/CernyConjecture.cerny_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CernyConjecture.lean#L60)
 
@@ -652,13 +652,13 @@ Change the configuration; keep its actual connections.
 <details>
 <summary>Vaught conjecture</summary>
 
-**[Vaught conjecture](reports/left-to-solve/problems/entries/v/d/vaught-conjecture--deb576637aaf/README.md)** · Open root · no demonstrated bridge
+**[Vaught conjecture](reports/left-to-solve/problems/entries/v/d/vaught-conjecture--deb576637aaf/README.md)** · External counterexample reported · cardinal scope conditional
 
 **Original target:** At most countably many or continuum many isomorphism classes.
 
-**Shared midpoint:** No demonstrated existing affine bridge.
+**Shared midpoint:** Recovered external carrier: countable graph adjacency arrays over F₂, with coordinate-permutation isomorphisms and finite-coordinate projections. The [graph construction](https://hexagonmath.org/pdf/2612.02175v1) uses transfinite grades and compactness to recover a common isomorphism witness; projections alone do not classify models.
 
-**Remaining gate:** Isomorphism is not generally affine; no demonstrated bridge to the model-spectrum dichotomy.
+**Remaining gate:** External [Lean construction](https://github.com/cameronfreer/vc-simpler/blob/main/VCSimpler/FO/DecidableFirstOrderCounterexample.lean) exhibits a complete first-order theory with exactly ℵ₁ countable models up to isomorphism. The exact catalog cardinal dichotomy is refuted under ¬CH, but holds under CH; the perfect-set version fails unconditionally. Source/statement audit only; no independent full replay or Affinity root proof.
 
 [catalog](https://lefttosolve.com/p/VaughtConjecture.vaught_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/VaughtConjecture.lean#L44)
 
@@ -1013,7 +1013,7 @@ Group sums or spectra; keep the multiplicity and constraints.
 
 </details>
 
-**50 Grand Challenges · 16 additional tracks.** These are research tracks, not solved roots or guaranteed submissions.
+**50 Grand Challenges · 16 additional tracks.** Carrier placements: 48 citing Affinity kernels, 2 recovered externally. Placements are not solved roots or guaranteed submissions.
 <!-- END GENERATED AFFINE INDEX -->
 
 <!-- BEGIN README PRESENTATION -->
