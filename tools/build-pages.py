@@ -9,11 +9,139 @@ import markdown
 REPO = "https://github.com/signal-y-observatory/affinity-affine-mapper"
 parser = argparse.ArgumentParser()
 parser.add_argument("--preview", type=Path)
+parser.add_argument("--sync-readme", action="store_true", help="Refresh the generated README family index from the proof ledgers")
 parser.add_argument("--check", action="store_true", help="Fail if the generated page differs from the committed HTML")
 args = parser.parse_args()
 root = Path(__file__).resolve().parents[1]
 source = root / "README.md"
+# The six families and primary route of every additional track are shared by
+# the repository README and the rendered page.
+families = [
+    ("coordinate-displacement", "Coordinate change and displacement", "Change the origin or coordinates; keep the directed relationship.", 7),
+    ("combinations-generation", "Affine combinations and generation", "Construct from existing points; keep the parent relation.", 3),
+    ("projection-fibers", "Projection, fibers and residues", "Change the reading; keep the witness that recovers its source.", 9),
+    ("conditional-transport", "Iterated and conditional transport", "Compose admitted steps; keep the intermediate witness.", 11),
+    ("incidence-coverage", "Incidence, intersection and coverage", "Change the configuration; keep its actual connections.", 8),
+    ("additive-spectral", "Additive relations and spectral counts", "Group sums or spectra; keep the multiplicity and constraints.", 12),
+]
+
+pending_routes = {
+    "Odd-cycle Shannon capacity": 5,
+    "Erdős 723": 4, "Erdős 724": 4, "Three MOLS at order ten": 4,
+    "Erdős 1159": 4, "Cap-set configurations": 5, "Green 50": 5,
+    "Covering all but k points": 4,
+    "Minimum-area lattice parallelogram": 0,
+    "Counting lattice polytopes by volume": 1,
+    "Voronoi conjecture": 4, "Affine images of plane sets": 0,
+    "Affine invariant of convex bodies": 0,
+    "Affine characterization of ellipsoids": 0, "Khintchine divergence": 2,
+    "Collatz": 3,
+}
+
+INDEX_BEGIN = "<!-- BEGIN GENERATED AFFINE INDEX -->"
+INDEX_END = "<!-- END GENERATED AFFINE INDEX -->"
+PRESENT_BEGIN = "<!-- BEGIN README PRESENTATION -->"
+PRESENT_END = "<!-- END README PRESENTATION -->"
+CLOSE_BEGIN = "<!-- BEGIN README CLOSE -->"
+CLOSE_END = "<!-- END README CLOSE -->"
+
+def replace_block(text, begin, end, content):
+    assert text.count(begin) == text.count(end) == 1, (begin, end)
+    left, suffix = text.split(begin, 1)
+    _, right = suffix.split(end, 1)
+    return left + begin + "\n" + content.rstrip() + "\n" + end + right
+
+def remove_block(text, begin, end):
+    assert text.count(begin) == text.count(end) == 1, (begin, end)
+    left, suffix = text.split(begin, 1)
+    _, right = suffix.split(end, 1)
+    return left + right
+
+def rebase_md(text, directory):
+    def link(m):
+        target = m.group(2)
+        parts = urlsplit(target)
+        if parts.scheme or target.startswith("#"):
+            return m.group(0)
+        path = posixpath.normpath(posixpath.join(directory, parts.path))
+        return "[" + m.group(1) + "](" + path + ("#" + parts.fragment if parts.fragment else "") + ")"
+    return re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", link, text)
+
+def raw_groups(text):
+    return re.findall(r'<details(?: markdown="1")?>\s*<summary>(.*?)</summary>\s*(.*?)</details>', text, re.S)
+
+def raw_rows(text):
+    return [r.strip() for r in re.split(r'(?m)^- ', text) if r.strip()]
+
+def row_label(text):
+    match = re.search(r"\[([^\]\n]+)\]\(", text)
+    assert match, text[:100]
+    return match.group(1).replace("$", "")
+
+def readme_leaf(row, directory):
+    label = html.escape(row_label(row), quote=False)
+    # The ledger uses an indented Markdown list body. In a disclosure, the
+    # same exact body is unindented and the link is rebased to the repo root.
+    row = re.sub(r'(?m)^    ', '', row)
+    row = row.replace(")]**", ")**")
+    return "<details>\n<summary>" + label + "</summary>\n\n" + rebase_md(row, directory) + "\n\n</details>\n"
+
+def make_readme_index():
+    grand_dir = "reports/left-to-solve/grand-challenges"
+    pending_dir = "reports/left-to-solve"
+    groups = raw_groups((root / grand_dir / "MIDPOINTS.md").read_text(encoding="utf-8"))
+    assert len(groups) == 6
+    pending_groups = raw_groups((root / pending_dir / "PENDING.md").read_text(encoding="utf-8"))
+    assert len(pending_groups) == 4
+    routed = [[] for _ in families]
+    seen = set()
+    for _, group in pending_groups:
+        for row in raw_rows(group):
+            name = row_label(row)
+            assert name in pending_routes and name not in seen, name
+            seen.add(name)
+            routed[pending_routes[name]].append(row)
+    assert seen == set(pending_routes)
+    overview = (root / "proofs/MIDPOINTS.md").read_text(encoding="utf-8")
+    shared = overview.split("## Shared relationships", 1)[1].split("## ", 1)[0]
+    shared_rows = [line.strip("|").split(" | ") for line in shared.splitlines() if line.startswith("| ")][2:]
+    assert len(shared_rows) == 6
+    result = ['<a name="grand-challenge-breakdown"></a>', '<a name="affine-families"></a>', '## The affine families.', '',
+        'One shared relationship, many original questions. Open a family to recover the midpoint, the remaining gate and the exact proof targets.', '']
+    total = 0
+    for i, ((slug, name, hint, count), row, group) in enumerate(zip(families, shared_rows, groups)):
+        label, rel, gate = (x.strip() for x in row)
+        assert label == name and group[0].startswith(name)
+        rows = raw_rows(group[1])
+        assert len(rows) == count
+        total += count
+        result += [f'<a name="{slug}"></a>', '<details>',
+            f'<summary>{name} · {count} grand · {len(routed[i])} additional</summary>', '',
+            hint, '', '**Shared midpoint:** ' + rebase_md(rel, "proofs"), '',
+            '**Remaining gate:** ' + rebase_md(gate, "proofs"), '',
+            '<details>', f'<summary>Grand Challenges · {count}</summary>', '']
+        result += [readme_leaf(entry, grand_dir) for entry in rows]
+        result += ['</details>', '', '<details>', f'<summary>Additional tracks · {len(routed[i])}</summary>', '']
+        result += [readme_leaf(entry, pending_dir) for entry in routed[i]]
+        result += ['</details>', '', '</details>', '']
+    assert total == 50 and sum(map(len, routed)) == 16
+    result += ['**50 Grand Challenges · 16 additional tracks.** These are research tracks, not solved roots or guaranteed submissions.', '']
+    return "\n".join(result)
+
 readme = source.read_text(encoding="utf-8")
+index = make_readme_index()
+synced = replace_block(readme, INDEX_BEGIN, INDEX_END, index)
+if args.sync_readme:
+    assert not args.check, "Choose --sync-readme or --check"
+    source.write_text(synced, encoding="utf-8", newline="\n")
+    readme = synced
+else:
+    assert readme == synced, "README affine index is stale: run --sync-readme"
+readme_core = remove_block(readme, INDEX_BEGIN, INDEX_END)
+readme_core = remove_block(readme_core, PRESENT_BEGIN, PRESENT_END)
+readme_core = remove_block(readme_core, CLOSE_BEGIN, CLOSE_END)
+readme_core, wrapper_count = re.subn(r"<!-- BEGIN README RESEARCH WRAPPER -->.*?<!-- END README RESEARCH WRAPPER -->", "", readme_core, flags=re.S)
+assert wrapper_count == 3, "README research disclosures changed"
 title_match = re.match(r"^# ([^\n]+)", readme)
 assert title_match, "README must begin with a title"
 title = title_match.group(1)
@@ -35,7 +163,8 @@ def rewrite_link(m, base="."):
         dest += "#" + parts.fragment
     return "[" + label + "](" + dest + ")"
 
-body = re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", rewrite_link, readme)
+_ = re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", rewrite_link, readme)
+body = re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", rewrite_link, readme_core)
 body = body.replace("<details>", '<details markdown="1">')
 # The one repository self-link is unnecessary in the page it points to.
 owner, slug = REPO.rstrip("/").split("/")[-2:]
@@ -64,7 +193,7 @@ parts = re.split(r'(?=<h2 id="[^"]+">)', rest)
 introduction = parts[0]
 assert introduction.strip(), "Missing core introduction"
 core = ('<section class="hero" aria-labelledby="' + heading_id + '">' + heading + "\n"
-        + lead.replace("<p>", '<p class="lead">', 1) + introduction + "</section>")
+        + lead.replace("<p>", '<p class="lead">', 1) + "</section>\n" + introduction)
 research_ids = ("math-working-language", "proofs-and-examples-by-affine-shape", "left-to-solve")
 research_labels = ("Math working language", "Proofs and examples by affine shape", "Left to Solve")
 research_parts = []
@@ -92,7 +221,7 @@ def midpoint_record(path):
     directory = posixpath.dirname(path)
     raw = re.sub(r"^# ", "## ", raw, count=1)
     raw = re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", lambda m: rewrite_link(m, directory), raw)
-    raw = raw.replace("<details>", '<details markdown="1">')
+    raw = raw.replace("<details>", '<details markdown="1">').replace(")]**", ")**")
     return markdown.markdown(raw, extensions=["tables", "fenced_code", "toc", "md_in_html"], output_format="html5")
 
 midpoint_overview = midpoint_record("proofs/MIDPOINTS.md")
@@ -145,14 +274,7 @@ assert source_check.structure == rendered_check.structure, "README/Page ordered 
 # The six affine families are the page's single primary research index.
 # Every Grand Challenge and every supplemental pending row is routed once;
 # the originating Markdown remains untouched and linked from the page.
-families = [
-    ("coordinate-displacement", "Coordinate change and displacement", "Change the origin or coordinates; keep the directed relationship.", 7),
-    ("combinations-generation", "Affine combinations and generation", "Construct from existing points; keep the parent relation.", 3),
-    ("projection-fibers", "Projection, fibers and residues", "Change the reading; keep the witness that recovers its source.", 9),
-    ("conditional-transport", "Iterated and conditional transport", "Compose admitted steps; keep the intermediate witness.", 11),
-    ("incidence-coverage", "Incidence, intersection and coverage", "Change the configuration; keep its actual connections.", 8),
-    ("additive-spectral", "Additive relations and spectral counts", "Group sums or spectra; keep the multiplicity and constraints.", 12),
-]
+
 
 def display_text(value):
     return html.unescape(re.sub(r"<[^>]+>", "", value)).strip()
@@ -183,18 +305,7 @@ pending_groups = extract_groups(pending)
 assert len(pending_groups) == 4
 # These 16 existing tracks are routed by their primary mathematical
 # relationship, rather than by discipline. Boundaries remain verbatim.
-pending_routes = {
-    "Odd-cycle Shannon capacity": 5,
-    "Erdős 723": 4, "Erdős 724": 4, "Three MOLS at order ten": 4,
-    "Erdős 1159": 4, "Cap-set configurations": 5, "Green 50": 5,
-    "Covering all but k points": 4,
-    "Minimum-area lattice parallelogram": 0,
-    "Counting lattice polytopes by volume": 1,
-    "Voronoi conjecture": 4, "Affine images of plane sets": 0,
-    "Affine invariant of convex bodies": 0,
-    "Affine characterization of ellipsoids": 0, "Khintchine divergence": 2,
-    "Collatz": 3,
-}
+
 routed = [[] for _ in families]
 seen = set()
 for group in pending_groups:
@@ -249,11 +360,54 @@ def without_groups(markup, groups):
 pending_archive = without_groups(pending, pending_groups)
 grand_archive = without_groups(midpoint_grand, grand_groups)
 affine_index = ('<section id="affine-families" aria-labelledby="affine-index-title">'
-    '<h2 id="affine-index-title">The affine families.</h2>'
+    '<a name="grand-challenge-breakdown"></a><h2 id="affine-index-title">The affine families.</h2>'
     '<p class="index-note">One shared relationship, many original questions. '
     'Open a family to recover the midpoint, the remaining gate and the exact proof targets.</p>'
     + "".join(family_cards) +
     '<p class="index-foot">50 Grand Challenges · 16 additional tracks. These are research tracks, not solved roots or guaranteed submissions.</p></section>')
+
+# Check the full family index visually represented in README, not only
+# the shared source ledgers. Links are normalized to the same URLs.
+class LeafParity(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.depth = 0
+        self.summary = False
+        self.leaves = []
+        self.current = None
+    def handle_starttag(self, tag, attrs):
+        if tag == "details":
+            self.depth += 1
+            if self.depth == 3:
+                self.current = ([], [])
+        if tag == "summary" and self.depth == 3:
+            self.summary = True
+        if tag == "a" and self.depth == 3 and not self.summary:
+            href = dict(attrs).get("href")
+            if href is not None:
+                self.current[1].append(href)
+    def handle_endtag(self, tag):
+        if tag == "summary" and self.depth == 3:
+            self.summary = False
+        if tag == "details":
+            if self.depth == 3:
+                self.leaves.append((" ".join("".join(self.current[0]).split()), self.current[1]))
+                self.current = None
+            self.depth -= 1
+    def handle_data(self, data):
+        if self.depth == 3 and not self.summary:
+            self.current[0].append(data)
+
+index_markup = re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", rewrite_link, index)
+index_markup = markdown.markdown(index_markup.replace("<details>", '<details markdown="1">'),
+                                extensions=["tables", "toc", "md_in_html"], output_format="html5")
+readme_leaf_check = LeafParity()
+readme_leaf_check.feed(index_markup)
+page_leaf_check = LeafParity()
+page_leaf_check.feed(affine_index)
+assert len(readme_leaf_check.leaves) == len(page_leaf_check.leaves) == 66
+for number, (left, right) in enumerate(zip(readme_leaf_check.leaves, page_leaf_check.leaves), 1):
+    assert left == right, ("README/Pages leaf divergence", number, left, right)
 
 nav_links = ('<a href="#affine-families">Families</a>'
              '<a href="#math-working-language">Language</a>'
@@ -374,4 +528,4 @@ else:
     (out / "index.html").write_text(page, encoding="utf-8", newline="\n")
     (out / ".nojekyll").touch()
 print("PAGE VERIFIED:", out / "index.html")
-print("README source parity verified; exactly three research sections retained; pending ledger and midpoint records rendered; audio absent; all local anchors resolve")
+print("README/Pages parity verified: 66 exact track bodies and links, six affine families, three research sections; audio absent; all local anchors resolve")

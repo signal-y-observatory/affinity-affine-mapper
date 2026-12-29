@@ -4,13 +4,1045 @@
 
 **Map the entire space first.**
 
-Hold the past referent `A` fixed. The present `B` moves relative to it. Lock the directed displacement `r = B − A` before transporting the pair.
+Hold the past referent `A` fixed. The present referent `B` moves relative to it. Lock the directed displacement `r = B − A` before transporting the pair.
 
 An affine map has the form `f(x) = Mx + t`.
 
 **`B − A = r ⇒ f(B) − f(A) = Mr`**
 
 The offset cancels; affine combinations are preserved. Prove a shared relationship once, keeping its conditions and witnesses.
+
+<!-- BEGIN GENERATED AFFINE INDEX -->
+<a name="grand-challenge-breakdown"></a>
+<a name="affine-families"></a>
+## The affine families.
+
+One shared relationship, many original questions. Open a family to recover the midpoint, the remaining gate and the exact proof targets.
+
+<a name="coordinate-displacement"></a>
+<details>
+<summary>Coordinate change and displacement · 7 grand · 4 additional</summary>
+
+Change the origin or coordinates; keep the directed relationship.
+
+**Shared midpoint:** [Locked translation](SignalY/AffineTranslationMovement.lean), [inverse recovery](SignalY/AffineLinearReconstruction.lean), [centered reflection](SignalY/SetspaceCentered.lean): common translation cancels; exact inverse recovers the original input; reflected coordinates negate about the center.
+
+**Remaining gate:** Original metric, primality, polynomial inverse or global geometric conditions must still hold.
+
+<details>
+<summary>Grand Challenges · 7</summary>
+
+<details>
+<summary>Resolution of singularities in positive characteristic.</summary>
+
+**[Resolution of singularities in positive characteristic.](reports/left-to-solve/problems/entries/r/9/resolution-of-singularities-in-positive-characte--94de7ce4d0b7/README.md)** · Open root · mixed structure
+
+**Original target:** Preserve its birational class; construct a proper birational smooth model.
+
+**Shared midpoint:** [AffineGlueRecovery](SignalY/AffineGlueRecovery.lean) (coordinate_recovery, affine_glue): Coordinate and coefficient recovery for modeled tagged affine state.
+
+**Remaining gate:** Affine coordinate recovery is local linear algebra, not resolution by birational modifications.
+
+[catalog](https://lefttosolve.com/p/AlgebraicGeometry.resolution_of_singularities) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ResolutionOfSingularities.lean#L105)
+
+</details>
+
+<details>
+<summary>Inverse Galois problem</summary>
+
+**[Inverse Galois problem](reports/left-to-solve/problems/entries/i/2/inverse-galois-problem--20d5184679cd/README.md)** · Open root · mixed structure
+
+**Original target:** Every finite group realized as a Galois group over the rationals.
+
+**Shared midpoint:** [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.; [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) (uniformity_necessary, separated_pairs_obstruction): Continuous injective isometric realization of compact actions forces equicontinuity.
+
+**Remaining gate:** Representing a group or preserving its multiplication does not produce a field extension.
+
+[catalog](https://lefttosolve.com/p/InverseGalois.inverse_galois_problem) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/InverseGalois.lean#L53)
+
+</details>
+
+<details>
+<summary>Novikov conjecture</summary>
+
+**[Novikov conjecture](reports/left-to-solve/problems/entries/n/f/novikov-conjecture--fe46480fd7bd/README.md)** · Open root · mixed structure
+
+**Original target:** Higher signatures invariant under oriented homotopy equivalence.
+
+**Shared midpoint:** [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) (uniformity_necessary, separated_pairs_obstruction): Continuous injective isometric realization of compact actions forces equicontinuity.
+
+**Remaining gate:** Metric or affine-action equivalence is a different relation from homotopy and does not supply characteristic-class invariance.
+
+[catalog](https://lefttosolve.com/p/wp-novikov-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-novikov-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Jacobian conjecture</summary>
+
+**[Jacobian conjecture](reports/left-to-solve/problems/entries/j/a/jacobian-conjecture--a9c43eec0567/README.md)** · Open root · mixed structure
+
+**Original target:** Global polynomial inverse over every characteristic-zero field in scope.
+
+**Shared midpoint:** [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) (left_inverse_exact, nullspace_obstruction, composed_inverse): Left inverse implies injectivity; kernel obstruction and composition for represented maps.
+
+**Remaining gate:** Linear left-inverse recovery covers the genuinely affine subcase only; polynomial local Jacobian is not a global inverse.
+
+[catalog](https://lefttosolve.com/p/JacobianConjecture.jacobian_conjecture_two_variables) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/JacobianConjecture.lean#L118)
+
+</details>
+
+<details>
+<summary>Weak cosmic censorship conjecture</summary>
+
+**[Weak cosmic censorship conjecture](reports/left-to-solve/problems/entries/w/a/weak-cosmic-censorship-conjecture--a44637c5186e/README.md)** · Open root · mixed structure
+
+**Original target:** Generic future null infinity completeness in the maximal globally hyperbolic development.
+
+**Shared midpoint:** [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) (uniformity_necessary, separated_pairs_obstruction): Continuous injective isometric realization of compact actions forces equicontinuity.
+
+**Remaining gate:** Affine/metric action controls only coordinate examples; no Einstein evolution, causal or genericity theorem.
+
+[catalog](https://lefttosolve.com/p/wpc-weak-cosmic-censorship) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-weak-cosmic-censorship.lean)
+
+</details>
+
+<details>
+<summary>Mumford–Tate conjecture</summary>
+
+**[Mumford–Tate conjecture](reports/left-to-solve/problems/entries/m/7/mumfordtate-conjecture--7228bc4f4039/README.md)** · Open root · mixed structure
+
+**Original target:** Equality of the indicated connected groups for the given abelian variety.
+
+**Shared midpoint:** [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.; [AffineRankCertificate](SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.
+
+**Remaining gate:** Finite matrix group and rank facts do not identify the arithmetic Galois/period groups.
+
+[catalog](https://lefttosolve.com/p/wpc-mumford-tate-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-mumford-tate-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Cramér's Conjecture</summary>
+
+**[Cramér's Conjecture](reports/left-to-solve/problems/entries/c/c/cramer-s-conjecture--c1c96a7a6529/README.md)** · Open root · direct operation
+
+**Original target:** Next-prime membership and gap O(log² p) uniformly asymptotically.
+
+**Shared midpoint:** [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.; [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
+
+**Remaining gate:** Displacement is affine but shifting need not preserve primality or consecutiveness; no prime-gap upper bound.
+
+[catalog](https://lefttosolve.com/p/CramerConjecture.cramer_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CramerConjecture.lean#L92)
+
+</details>
+
+</details>
+
+<details>
+<summary>Additional tracks · 4</summary>
+
+<details>
+<summary>Minimum-area lattice parallelogram</summary>
+
+[Minimum-area lattice parallelogram](reports/left-to-solve/problems/entries/l/7/lattice-parallelogram-of-minimal-area-containing--77300c49aaf0/README.md) — **Catalog proof accepted, scope review pending.** [Original entry](https://lefttosolve.com/p/mo-209824) checks the lower bound 2 only; sharp universal upper bound remains.
+
+</details>
+
+<details>
+<summary>Affine images of plane sets</summary>
+
+[Affine images of plane sets](reports/left-to-solve/problems/entries/w/4/which-subsets-of-the-plane-are-similar-to-all-th--4c475729dd5e/README.md) — **Catalog proof accepted, scope review pending.** [Original entry](https://lefttosolve.com/p/mo-375339) covers a narrower parabola addendum; unrestricted unbounded classification needs a faithful target.
+
+</details>
+
+<details>
+<summary>Affine invariant of convex bodies</summary>
+
+[Affine invariant of convex bodies](reports/left-to-solve/problems/entries/a/a/an-affine-invariant-of-convex-bodies--a3cda68bbb80/README.md) — **Catalog proof accepted, scope review pending.** [Original entry](https://lefttosolve.com/p/mo-160754): planar Question 3 already proved and independently replayed; retain its credit. Other original questions need distinct statements.
+
+</details>
+
+<details>
+<summary>Affine characterization of ellipsoids</summary>
+
+[Affine characterization of ellipsoids](reports/left-to-solve/problems/entries/a/d/an-affine-characterization-of-ellipsoids--dd2c9cf9f18d/README.md) — **Catalog refutation accepted, scope review pending.** [Original entry](https://lefttosolve.com/p/mo-286244): original ellipsoid assertion refuted; central-symmetry Question 1a and higher dimensions are separate obligations. Reconcile unpublished planar symmetry receipts before a new submission.
+
+</details>
+
+</details>
+
+</details>
+
+<a name="combinations-generation"></a>
+<details>
+<summary>Affine combinations and generation · 3 grand · 1 additional</summary>
+
+Construct from existing points; keep the parent relation.
+
+**Shared midpoint:** [Cage edge interpolation](BUCKYBALL.md), [Gaudiene subdivision](GAUDIENE-PROJECTION.md), [lattice volume](reports/left-to-solve/problems/entries/c/3/counting-lattice-polytopes-by-volume--30bb25bf90cd/README.md): barycentric coefficients and determinant-scaled ratios recover original relations.
+
+**Remaining gate:** Actual site distinctness, incidence, physical realizability and joint dimension/volume bounds remain specific.
+
+<details>
+<summary>Grand Challenges · 3</summary>
+
+<details>
+<summary>Hodge conjecture</summary>
+
+**[Hodge conjecture](reports/left-to-solve/problems/entries/h/0/hodge-conjecture--086faceaf209/README.md)** · Open root · mixed structure
+
+**Original target:** Rational Hodge classes must lie in the span of algebraic cycles.
+
+**Shared midpoint:** [AffineGlueRecovery](SignalY/AffineGlueRecovery.lean) (coordinate_recovery, affine_glue): Coordinate and coefficient recovery for modeled tagged affine state.; [AffineRankCertificate](SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.
+
+**Remaining gate:** Linear span recovery does not construct algebraic cycles; compare the Lean chain formulation with the classical cohomological statement.
+
+[catalog](https://lefttosolve.com/p/wp-hodge-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-hodge-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Tate conjecture</summary>
+
+**[Tate conjecture](reports/left-to-solve/problems/entries/t/a/tate-conjecture--a8ee6dad227e/README.md)** · Open root · mixed structure
+
+**Original target:** Every specified invariant class generated by algebraic cycles.
+
+**Shared midpoint:** [AffineGlueRecovery](SignalY/AffineGlueRecovery.lean) (coordinate_recovery, affine_glue): Coordinate and coefficient recovery for modeled tagged affine state.; [AffineRankCertificate](SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.
+
+**Remaining gate:** Exact vector span is only the linear layer; algebraicity and étale comparison remain.
+
+[catalog](https://lefttosolve.com/p/wp-tate-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-tate-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Fujita conjecture</summary>
+
+**[Fujita conjecture](reports/left-to-solve/problems/entries/f/7/fujita-conjecture--78ac3902229c/README.md)** · Open root · mixed structure
+
+**Original target:** Global generation for m≥n+1 and very ampleness for m≥n+2 in classical scope.
+
+**Shared midpoint:** [AffineGlueRecovery](SignalY/AffineGlueRecovery.lean) (coordinate_recovery, affine_glue): Coordinate and coefficient recovery for modeled tagged affine state.; [AffineRankCertificate](SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.
+
+**Remaining gate:** A checked affine interpolation span does not produce global holomorphic sections or separate points and tangents.
+
+[catalog](https://lefttosolve.com/p/wp-fujita-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-fujita-conjecture.lean)
+
+</details>
+
+</details>
+
+<details>
+<summary>Additional tracks · 1</summary>
+
+<details>
+<summary>Counting lattice polytopes by volume</summary>
+
+[Counting lattice polytopes by volume](reports/left-to-solve/problems/entries/c/3/counting-lattice-polytopes-by-volume--30bb25bf90cd/README.md) — **Catalog proof accepted, scope review pending.** [Original entry](https://lefttosolve.com/p/mo-394854): fixed normalized cap covered; joint dimension and volume growth remain separate.
+
+</details>
+
+</details>
+
+</details>
+
+<a name="projection-fibers"></a>
+<details>
+<summary>Projection, fibers and residues · 9 grand · 1 additional</summary>
+
+Change the reading; keep the witness that recovers its source.
+
+**Shared midpoint:** [Exact residue lift](SignalY/ExactResidueLift.lean), [gluing rank](reports/left-to-solve/problems/entries/n/0/necessary-and-sufficient-conditions-for-affine-m--01bc0c483e78/README.md), [broadcast projection](BROADCAST-PROJECTION.md): explicit correction fibers and lost-rank witnesses recover the source when enough information is retained.
+
+**Remaining gate:** Rank alone is not complexity; congruence membership is not prime distribution; capacity proof only covers its stated channel.
+
+<details>
+<summary>Grand Challenges · 9</summary>
+
+<details>
+<summary>Do one-way functions exist?</summary>
+
+**[Do one-way functions exist?](reports/left-to-solve/problems/entries/d/d/do-one-way-functions-exist--d2514b127698/README.md)** · Open root · mixed structure
+
+**Original target:** Output equality and input distribution; inversion probability negligible.
+
+**Shared midpoint:** [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) (left_inverse_exact, nullspace_obstruction, composed_inverse): Left inverse implies injectivity; kernel obstruction and composition for represented maps.
+
+**Remaining gate:** An information-loss fiber is not a computational hardness certificate. Injective functions may also be hard to invert.
+
+[catalog](https://lefttosolve.com/p/wpc-one-way-functions) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-one-way-functions.lean)
+
+</details>
+
+<details>
+<summary>Elliott–Halberstam conjecture</summary>
+
+**[Elliott–Halberstam conjecture](reports/left-to-solve/problems/entries/e/c/elliotthalberstam-conjecture--c24339a1a815/README.md)** · Open root · direct operation
+
+**Original target:** Preserve exact congruence membership; bound the average prime-count discrepancy up to x^θ.
+
+**Shared midpoint:** [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.; [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
+
+**Remaining gate:** Congruence lifting does not imply uniform analytic prime distribution.
+
+[catalog](https://lefttosolve.com/p/ElliottHalberstamConjecture.elliott_halberstam) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean#L51)
+
+</details>
+
+<details>
+<summary>Grothendieck–Katz p-curvature conjecture</summary>
+
+**[Grothendieck–Katz p-curvature conjecture](reports/left-to-solve/problems/entries/g/a/grothendieckkatz-p-curvature-conjecture--ac87e816467b/README.md)** · Open root · mixed structure
+
+**Original target:** The stated vanishing p-curvature implication to algebraic solutions.
+
+**Shared midpoint:** [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.; [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) (left_inverse_exact, nullspace_obstruction, composed_inverse): Left inverse implies injectivity; kernel obstruction and composition for represented maps.
+
+**Remaining gate:** Finite modular lifts do not give algebraicity of differential solutions; audit exact formulation before reuse.
+
+[catalog](https://lefttosolve.com/p/wp-grothendieck-katz-p-curvature-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-grothendieck-katz-p-curvature-conjecture.lean)
+
+</details>
+
+<details>
+<summary>The Bateman-Horn Conjecture</summary>
+
+**[The Bateman-Horn Conjecture](reports/left-to-solve/problems/entries/t/6/the-bateman-horn-conjecture--68370e17745a/README.md)** · Open root · mixed structure
+
+**Original target:** Admissible irreducible polynomials obey the predicted asymptotic joint prime count.
+
+**Shared midpoint:** [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.; [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
+
+**Remaining gate:** Exact local roots are ingredients, not prime-value asymptotics or convergence of the predicted density.
+
+[catalog](https://lefttosolve.com/p/BatemanHornConjecture.bateman_horn_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BatemanHornConjecture.lean#L82)
+
+</details>
+
+<details>
+<summary>Cohen–Lenstra Heuristic (Imaginary Quadratic Case, u = 0)</summary>
+
+**[Cohen–Lenstra Heuristic (Imaginary Quadratic Case, $u = 0$)](reports/left-to-solve/problems/entries/c/b/cohenlenstra-heuristic-imaginary-quadratic-case--b541a4339804/README.md)** · Open root · mixed structure
+
+**Original target:** Limiting distribution of odd-p Sylow groups with the specified weights.
+
+**Shared midpoint:** [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.; [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.
+
+**Remaining gate:** Finite residue and group structure do not count number fields or determine the distribution.
+
+[catalog](https://lefttosolve.com/p/CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L83)
+
+</details>
+
+<details>
+<summary>Littlewood conjectures</summary>
+
+**[Littlewood conjectures](reports/left-to-solve/problems/entries/l/d/littlewood-conjectures--d35c40d149fd/README.md)** · Open root · direct operation
+
+**Original target:** Simultaneous residues approach zero at the multiplicative rate liminf n·dist(nα,ℤ)·dist(nβ,ℤ)=0.
+
+**Shared midpoint:** [AffineApproximationChart](reports/left-to-solve/problems/entries/a/f/a-khintchine-type-theorem-for-affine-subspaces--fce2358122ae/AffineApproximationChart.lean) (exact_row_residual, integer_translate_hit_iff): Graph residual and invariance of approximation hits under integer translation.; [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.
+
+**Remaining gate:** Existing integer-translation invariance and approximation charts are genuine shared operations; the multiplicative uniform-in-α,β limit remains. The staged canonical residue/wedge and clipped strip calculations are checked; universal covering remains at the [exact residue-cover step](https://lefttosolve.com/p/LittlewoodConjecture.littlewood_conjecture.R1.H2.R1.H2.R2.H2).
+
+[catalog](https://lefttosolve.com/p/LittlewoodConjecture.littlewood_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LittlewoodConjecture.lean#L46)
+
+</details>
+
+<details>
+<summary>Weight monodromy conjecture</summary>
+
+**[Weight monodromy conjecture](reports/left-to-solve/problems/entries/w/7/weight-monodromy-conjecture--713803a688e0/README.md)** · Open root · mixed structure
+
+**Original target:** Pure weights of each stipulated graded piece.
+
+**Shared midpoint:** [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.; [TernarySpectrumQuotient](reports/left-to-solve/problems/entries/h/7/how-is-the-structure-of-spectrum-in-cap-sets-wit--78f44589a70c/TernarySpectrumQuotient.lean) (quotient_rank, quotientCharacter_injective, factors_iff): Exact ternary frequency quotient rank and character recovery.
+
+**Remaining gate:** Residue and quotient rank accounting do not prove the arithmetic weight statement.
+
+[catalog](https://lefttosolve.com/p/wp-weight-monodromy-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-weight-monodromy-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Lang–Trotter conjecture (fixed trace)</summary>
+
+**[Lang–Trotter conjecture (fixed trace)](reports/left-to-solve/problems/entries/l/7/langtrotter-conjecture-fixed-trace--74f10f119e18/README.md)** · Open root · mixed structure
+
+**Original target:** Fixed-trace prime-count asymptotic with the prescribed density constant.
+
+**Shared midpoint:** [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.; [AffineRankCertificate](SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.
+
+**Remaining gate:** Residue and coordinate reconstruction are local; global Frobenius equidistribution at fixed trace and the asymptotic are missing. The direct Hasse-coefficient attempt recovered the exact centered trace for p>16 and agreed with 89 independent point counts, but does not establish its frequency. H1 actual bounded index is a classical theorem still needing formalization; H2 submitted; H3 parked. [Hasse invariant source](https://math.mit.edu/~drew/BristolLecture3.pdf).
+
+[catalog](https://lefttosolve.com/p/wpc-lang-trotter-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-lang-trotter-conjecture.lean)
+
+</details>
+
+<details>
+<summary>The integer factorization problem</summary>
+
+**[The integer factorization problem](reports/left-to-solve/problems/entries/t/8/the-integer-factorization-problem--844579473b4c/README.md)** · Open root · mixed structure
+
+**Original target:** Complete prime factor list computable in polynomial time.
+
+**Shared midpoint:** [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.; [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.
+
+**Remaining gate:** Least-missing irreducibility and modular witnesses guarantee neither efficient factor recovery nor the complexity bound.
+
+[catalog](https://lefttosolve.com/p/PolyTime.isPolyTime_primeFactorsList) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/IntegerFactorization.lean#L52)
+
+</details>
+
+</details>
+
+<details>
+<summary>Additional tracks · 1</summary>
+
+<details>
+<summary>Khintchine divergence</summary>
+
+[Khintchine divergence](reports/left-to-solve/problems/entries/a/f/a-khintchine-type-theorem-for-affine-subspaces--fce2358122ae/README.md) — **Open.** [Original target](https://lefttosolve.com/p/arxiv-2002.06221): unrestricted divergence; existing rational/conditional branches do not prove the general result.
+
+</details>
+
+</details>
+
+</details>
+
+<a name="conditional-transport"></a>
+<details>
+<summary>Iterated and conditional transport · 11 grand · 1 additional</summary>
+
+Compose admitted steps; keep the intermediate witness.
+
+**Shared midpoint:** [Path composition](SignalY/AffinePathComposition.lean), [discrete balls](BALL-GRAPH.md), [Collatz finite itinerary](reports/affine/iterated-transport/collatz/README.md): composition retains intermediate labels and exact membership.
+
+**Remaining gate:** Arbitrary reset, infinite convergence and noncommutative diameter are separate gates.
+
+<details>
+<summary>Grand Challenges · 11</summary>
+
+<details>
+<summary>P ≠ NP</summary>
+
+**[P ≠ NP](reports/left-to-solve/problems/entries/p/6/p-np--6267fd5fcb92/README.md)** · Open root · mixed structure
+
+**Original target:** Same decision relation; polynomial-time verification versus polynomial-time decision.
+
+**Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.
+
+**Remaining gate:** Composition of a certified path is not a polynomial-time algorithm or a class separation.
+
+[catalog](https://lefttosolve.com/p/ComplexityTheory.P_ne_NP) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/PvsNP.lean#L45)
+
+</details>
+
+<details>
+<summary>P = BPP</summary>
+
+**[P = BPP](reports/left-to-solve/problems/entries/p/f/p-bpp--f71223ca870a/README.md)** · Open root · mixed structure
+
+**Original target:** Same accepted language; bounded error replaced by deterministic polynomial time.
+
+**Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.
+
+**Remaining gate:** Composition or replay of one execution does not eliminate randomness within polynomial cost.
+
+[catalog](https://lefttosolve.com/p/ComplexityTheory.P_eq_BPP) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/PvsNP.lean#L61)
+
+</details>
+
+<details>
+<summary>Tarski's exponential function problem.</summary>
+
+**[Tarski's exponential function problem.](reports/left-to-solve/problems/entries/t/0/tarski-s-exponential-function-problem--0772dda13c8f/README.md)** · Open root · no demonstrated bridge
+
+**Original target:** Truth in the complete real exponential theory, with termination on all sentences.
+
+**Shared midpoint:** No demonstrated existing affine bridge.
+
+**Remaining gate:** No demonstrated affine carrier for arbitrary exponential quantifiers, and no decision procedure.
+
+[catalog](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.tarski_exponential_function_problem) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean#L75)
+
+</details>
+
+<details>
+<summary>Conjectures about the Mandelbrot and Multibrot sets — MLC</summary>
+
+**[Conjectures about the Mandelbrot and Multibrot sets — MLC](reports/left-to-solve/problems/entries/c/5/conjectures-about-the-mandelbrot-and-multibrot-s--50b85de7d820/README.md)** · Open root · mixed structure
+
+**Original target:** Local connectivity of the entire Mandelbrot set.
+
+**Shared midpoint:** [CollatzAffineReceipt](reports/affine/iterated-transport/collatz/CollatzAffineReceipt.lean) (every_finite_orbit, branch_recovery): Exact affine formula conditional on finite Collatz itinerary; branch recovery.
+
+**Remaining gate:** Branchwise affine orbit receipts for integers do not control nonlinear complex parameter topology.
+
+[catalog](https://lefttosolve.com/p/Mandelbrot.MLC) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L111)
+
+</details>
+
+<details>
+<summary>Dynamic optimality conjecture for splay trees</summary>
+
+**[Dynamic optimality conjecture for splay trees](reports/left-to-solve/problems/entries/d/5/dynamic-optimality-conjecture-for-splay-trees--51ef3620ce0c/README.md)** · Open root · mixed structure
+
+**Original target:** BST order and same request sequence; constant-factor competitiveness against an optimum.
+
+**Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.; [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.
+
+**Remaining gate:** Reachability and legal composition do not compare the accumulated online and offline costs.
+
+[catalog](https://lefttosolve.com/p/wpc-dynamic-optimality) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-dynamic-optimality.lean)
+
+</details>
+
+<details>
+<summary>NP ≠ coNP</summary>
+
+**[NP ≠ coNP](reports/left-to-solve/problems/entries/n/6/np-conp--630bae82324f/README.md)** · Open root · mixed structure
+
+**Original target:** NP differs from coNP.
+
+**Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.
+
+**Remaining gate:** A legal certificate transfer does not separate the complexity classes.
+
+[catalog](https://lefttosolve.com/p/ComplexityTheory.NP_ne_coNP) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/PvsNP.lean#L53)
+
+</details>
+
+<details>
+<summary>Sarnak conjecture</summary>
+
+**[Sarnak conjecture](reports/left-to-solve/problems/entries/s/e/sarnak-conjecture--ed89e7b00d79/README.md)** · Current catalog page not rechecked · mixed structure
+
+**Original target:** Weighted averages vanish for each continuous observable.
+
+**Shared midpoint:** [CollatzAffineReceipt](reports/affine/iterated-transport/collatz/CollatzAffineReceipt.lean) (every_finite_orbit, branch_recovery): Exact affine formula conditional on finite Collatz itinerary; branch recovery.; [SetspaceSpectral](SignalY/SetspaceSpectral.lean) (telescope, root_power, norm_transfer): Finite algebraic series and conditional root/norm identities.
+
+**Remaining gate:** Finite orbit recovery and algebraic cancellation identities do not imply Möbius disjointness.
+
+[catalog](https://lefttosolve.com/p/wp-sarnak-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-sarnak-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Černý Conjecture</summary>
+
+**[Černý Conjecture](reports/left-to-solve/problems/entries/c/0/cerny-conjecture--075d611ff24d/README.md)** · Open root · mixed structure
+
+**Original target:** One word collapses all states with length at most (n−1)².
+
+**Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.; [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) (left_inverse_exact, nullspace_obstruction, composed_inverse): Left inverse implies injectivity; kernel obstruction and composition for represented maps.
+
+**Remaining gate:** Compose maps and count budget, but a noninjective subset-image reset is not the existing translated ball; universal quadratic bound remains. The staged compatible affine-carrier reset bound is checked; arbitrary DFA maps do not descend automatically; see the [hard-pair step](https://lefttosolve.com/p/CernyConjecture.cerny_conjecture.R1.H1).
+
+[catalog](https://lefttosolve.com/p/CernyConjecture.cerny_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CernyConjecture.lean#L60)
+
+</details>
+
+<details>
+<summary>Babai–Seress Conjecture (Conjecture 1.7)</summary>
+
+**[Babai–Seress Conjecture (Conjecture 1.7)](reports/left-to-solve/problems/entries/b/2/babaiseress-conjecture-conjecture-1-7--2fb886ac918f/README.md)** · Open root · mixed structure
+
+**Original target:** Uniform polylogarithmic worst-case Cayley diameter.
+
+**Shared midpoint:** [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.
+
+**Remaining gate:** An additive translation ball and a commutator residue identity do not bound all noncommutative Cayley diameters. The checked conditional escape witness requires an actual ball with enough distinct elements; general polylogarithmic radius missing at the [escape step](https://lefttosolve.com/p/BabaiSeressConjectures.babai_seress_conjecture.R3.H1).
+
+[catalog](https://lefttosolve.com/p/BabaiSeressConjectures.babai_seress_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L168)
+
+</details>
+
+<details>
+<summary>The Andrews-Curtis conjecture.</summary>
+
+**[The Andrews-Curtis conjecture.](reports/left-to-solve/problems/entries/t/6/the-andrews-curtis-conjecture--623c6fe72133/README.md)** · Open root · mixed structure
+
+**Original target:** Reach the standard relators under the permitted equivalence.
+
+**Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.; [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.
+
+**Remaining gate:** Composition and group residues do not establish orbit completeness in a free group.
+
+[catalog](https://lefttosolve.com/p/AndrewsCurtis.andrews_curtis_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AndrewsCurtis.lean#L77)
+
+</details>
+
+<details>
+<summary>Does the Jones polynomial detect the unknot?</summary>
+
+**[Does the Jones polynomial detect the unknot?](reports/left-to-solve/problems/entries/d/d/does-the-jones-polynomial-detect-the-unknot--d7135f6c279b/README.md)** · Open root · mixed structure
+
+**Original target:** Jones polynomial equal to 1 forces the unknot under Markov equivalence.
+
+**Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.
+
+**Remaining gate:** A preserved invariant need not distinguish equivalence classes; no completeness theorem.
+
+[catalog](https://lefttosolve.com/p/wpc-jones-unknot) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-jones-unknot.lean)
+
+</details>
+
+</details>
+
+<details>
+<summary>Additional tracks · 1</summary>
+
+<details>
+<summary>Collatz</summary>
+
+[Collatz](reports/affine/iterated-transport/collatz/README.md) — **Open.** [Original target](https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture): universal convergence; finite transport and residue recovery do not establish it.
+
+</details>
+
+</details>
+
+</details>
+
+<a name="incidence-coverage"></a>
+<details>
+<summary>Incidence, intersection and coverage · 8 grand · 6 additional</summary>
+
+Change the configuration; keep its actual connections.
+
+**Shared midpoint:** [Finite incidence](reports/left-to-solve/finite-incidence/README.md), [binary flat recovery](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/README.md): actual intersection counts, recoverable cell labels, exact omitted points.
+
+**Remaining gate:** Existence of new configurations, including the Hadamard balanced block family, is not given by the counting identities.
+
+<details>
+<summary>Grand Challenges · 8</summary>
+
+<details>
+<summary>Is graph isomorphism in P?</summary>
+
+**[Is graph isomorphism in P?](reports/left-to-solve/problems/entries/i/6/is-graph-isomorphism-in-p--6b092e5464e6/README.md)** · Open root · direct operation
+
+**Original target:** Graph isomorphism is preserved; decide isomorphism in polynomial time.
+
+**Shared midpoint:** [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.
+
+**Remaining gate:** Graph reachability is not an isomorphism test or a polynomial-time complexity guarantee.
+
+[catalog](https://lefttosolve.com/p/wpc-graph-isomorphism-in-p) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-graph-isomorphism-in-p.lean)
+
+</details>
+
+<details>
+<summary>Union-closed sets conjecture</summary>
+
+**[Union-closed sets conjecture](reports/left-to-solve/problems/entries/u/7/union-closed-sets-conjecture--7969f7cb2416/README.md)** · Open root · mixed structure
+
+**Original target:** A nontrivial union-closed family has an element in at least half its sets.
+
+**Shared midpoint:** [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) (flat_iff_card_and_displacements, four_point_flat_gate): Binary flats characterized by cardinality and displacement closure; four-point gate.
+
+**Remaining gate:** Union is OR, not affine XOR. Binary flat closure is not a union-closed frequency theorem.
+
+[catalog](https://lefttosolve.com/p/UnionClosed.union_closed) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/UnionClosed.lean#L59)
+
+</details>
+
+<details>
+<summary>Vaught conjecture</summary>
+
+**[Vaught conjecture](reports/left-to-solve/problems/entries/v/d/vaught-conjecture--deb576637aaf/README.md)** · Open root · no demonstrated bridge
+
+**Original target:** At most countably many or continuum many isomorphism classes.
+
+**Shared midpoint:** No demonstrated existing affine bridge.
+
+**Remaining gate:** Isomorphism is not generally affine; no demonstrated bridge to the model-spectrum dichotomy.
+
+[catalog](https://lefttosolve.com/p/VaughtConjecture.vaught_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/VaughtConjecture.lean#L44)
+
+</details>
+
+<details>
+<summary>Evasiveness (Aanderaa–Karp–Rosenberg) conjecture</summary>
+
+**[Evasiveness (Aanderaa–Karp–Rosenberg) conjecture](reports/left-to-solve/problems/entries/e/4/evasiveness-aanderaakarprosenberg-conjecture--4e82496e4097/README.md)** · Open root · direct operation
+
+**Original target:** Every correct decision tree for a nontrivial monotone property has worst depth n choose 2.
+
+**Shared midpoint:** [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) (flat_iff_card_and_displacements, four_point_flat_gate): Binary flats characterized by cardinality and displacement closure; four-point gate.
+
+**Remaining gate:** Exact edge/incidence bookkeeping does not imply the adversarial decision-tree lower bound.
+
+[catalog](https://lefttosolve.com/p/wpc-evasiveness-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-evasiveness-conjecture.lean)
+
+</details>
+
+<details>
+<summary>GNRS conjecture</summary>
+
+**[GNRS conjecture](reports/left-to-solve/problems/entries/g/b/gnrs-conjecture--bbb03acc1e1e/README.md)** · Open root · mixed structure
+
+**Original target:** Uniform bounded distortion for every connected graph in the family.
+
+**Shared midpoint:** [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) (uniformity_necessary, separated_pairs_obstruction): Continuous injective isometric realization of compact actions forces equicontinuity.
+
+**Remaining gate:** Exact translation-ball geometry or compact-action isometry does not guarantee a uniformly bounded ℓ¹ distortion embedding.
+
+[catalog](https://lefttosolve.com/p/wp-gnrs-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-gnrs-conjecture.lean)
+
+</details>
+
+<details>
+<summary>List edge-colouring conjecture</summary>
+
+**[List edge-colouring conjecture](reports/left-to-solve/problems/entries/l/f/list-edge-colouring-conjecture--f4e130317a67/README.md)** · Open root · direct operation
+
+**Original target:** For all loopless finite multigraphs, lists of chromatic-index size admit proper edge coloring.
+
+**Shared midpoint:** [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) (flat_iff_card_and_displacements, four_point_flat_gate): Binary flats characterized by cardinality and displacement closure; four-point gate.; [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.
+
+**Remaining gate:** Incidence and exact membership accounting do not construct a globally compatible coloring.
+
+[catalog](https://lefttosolve.com/p/wpc-list-edge-colouring-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-list-edge-colouring-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Lovász's conjecture (1970).</summary>
+
+**[Lovász's conjecture (1970).](reports/left-to-solve/problems/entries/l/7/lovasz-s-conjecture-1970--7ddbe16672ae/README.md)** · Open root · direct operation
+
+**Original target:** Hamiltonian path visits each original vertex exactly once.
+
+**Shared midpoint:** [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) (uniformity_necessary, separated_pairs_obstruction): Continuous injective isometric realization of compact actions forces equicontinuity.
+
+**Remaining gate:** Connectivity and exact balls give reach, not a spanning path without repetition.
+
+[catalog](https://lefttosolve.com/p/LovaszConjecture.lovasz_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LovaszConjecture.lean#L60)
+
+</details>
+
+<details>
+<summary>Vizing's conjecture (1968).</summary>
+
+**[Vizing's conjecture (1968).](reports/left-to-solve/problems/entries/v/4/vizing-s-conjecture-1968--493970c8c229/README.md)** · Open root · direct operation
+
+**Original target:** Domination number of product at least product of factors’ domination numbers.
+
+**Shared midpoint:** [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) (flat_iff_card_and_displacements, four_point_flat_gate): Binary flats characterized by cardinality and displacement closure; four-point gate.
+
+**Remaining gate:** Cover witnesses and coordinate projection do not prove the multiplicative domination bound. The staged product-slab counterexample falsifies projection-only domination, not the conjecture; see the [critical-product step](https://lefttosolve.com/p/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H2).
+
+[catalog](https://lefttosolve.com/p/VizingConjecture.vizing_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/VizingConjecture.lean#L49)
+
+</details>
+
+</details>
+
+<details>
+<summary>Additional tracks · 6</summary>
+
+<details>
+<summary>Erdős 723</summary>
+
+[Erdős 723](reports/left-to-solve/erdos-723/README.md) — **Known result, catalog hold.** [Bounded order ≤11 target](https://lefttosolve.com/p/Erdos723.erdos_723.variants.leq_11): formalize published order-ten exclusion; weight 16 and primitive 19 remain. No proof submission while the hold remains.
+
+</details>
+
+<details>
+<summary>Erdős 724</summary>
+
+[Erdős 724](reports/left-to-solve/erdos-724/README.md) — **Open.** [Original target](https://lefttosolve.com/p/Erdos724.erdos_724): uniform square-root MOLS bound beyond prime powers; known exponent 1/17 is a different result.
+
+</details>
+
+<details>
+<summary>Three MOLS at order ten</summary>
+
+[Three MOLS at order ten](https://lefttosolve.com/p/aist-three-mols-order-10) — **Open.** Three mutually orthogonal Latin squares of order ten; existence remains distinct.
+
+</details>
+
+<details>
+<summary>Erdős 1159</summary>
+
+[Erdős 1159](reports/left-to-solve/problems/entries/e/7/erdos-problem-1159--71bf505a89cc/README.md) — **Open.** [Original target](https://lefttosolve.com/p/Erdos1159.erdos_1159): uniform bounded cap over every projective plane.
+
+</details>
+
+<details>
+<summary>Covering all but k points</summary>
+
+[Covering all but k points](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/README.md) — **Catalog proof accepted, scope review pending.** [Original entry](https://lefttosolve.com/p/mo-118135): inclusion-exclusion determines exact feasibility; higher-rank closed formulas remain a separate obligation. Do not resubmit the existing proof.
+
+</details>
+
+<details>
+<summary>Voronoi conjecture</summary>
+
+[Voronoi conjecture](reports/left-to-solve/problems/entries/v/6/voronoi-s-conjecture-on-parallelohedra--6000492cc061/README.md) — **Open.** [Lattice](https://lefttosolve.com/p/wp-in-parallelohedron) and [translational](https://lefttosolve.com/p/wp-voronoi-diagram) encodings share the original question. Compatibility and geometric witnesses in dimension six and above remain.
+
+</details>
+
+</details>
+
+</details>
+
+<a name="additive-spectral"></a>
+<details>
+<summary>Additive relations and spectral counts · 12 grand · 3 additional</summary>
+
+Group sums or spectra; keep the multiplicity and constraints.
+
+**Shared midpoint:** [Cap-set spectrum](proofs/CAP-SET.md), [Green 50](reports/left-to-solve/problems/entries/b/1/ben-green-s-open-problem-50--14ea37abe77b/README.md), [Goldbach finite mass](reports/left-to-solve/grand-challenges/submission-ready/README.md): exact translated pieces and multiplicities, finite residue mass.
+
+**Remaining gate:** The unrestricted sumset codimension, infinite prime cancellation and binary entropy estimates remain distinct.
+
+<details>
+<summary>Grand Challenges · 12</summary>
+
+<details>
+<summary>The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD</summary>
+
+**[The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD](reports/left-to-solve/problems/entries/t/9/the-birch-and-swinnerton-dyer-bsd-conjecture-wea--9b59c70762d1/README.md)** · Open root · mixed structure
+
+**Original target:** Rational Mordell–Weil rank equals order of vanishing at s=1.
+
+**Shared midpoint:** [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.; [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.
+
+**Remaining gate:** Finite rank and group displacement do not link rational points to analytic vanishing.
+
+[catalog](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/BSD.lean#L113)
+
+</details>
+
+<details>
+<summary>Yang–Mills existence and mass gap</summary>
+
+**[Yang–Mills existence and mass gap](reports/left-to-solve/problems/entries/y/8/yangmills-existence-and-mass-gap--8b5e8701af2d/README.md)** · Open root · mixed structure
+
+**Original target:** Construct the stipulated quantum field for every compact simple gauge group with positive mass gap.
+
+**Shared midpoint:** [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.; [AtomicConservation](SignalY/AtomicConservation.lean) (charge_conserved, nuclei_preserved): Modeled finite charge and nuclei conservation.
+
+**Remaining gate:** Finite positive semidefinite matrices and conservation laws do not construct a continuum quantum field or establish the gap.
+
+[catalog](https://lefttosolve.com/p/wpc-yang-mills-existence-and-mass-gap) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-yang-mills-existence-and-mass-gap.lean)
+
+</details>
+
+<details>
+<summary>Friedgut–Kalai entropy–influence conjecture</summary>
+
+**[Friedgut–Kalai entropy–influence conjecture](reports/left-to-solve/problems/entries/f/9/friedgutkalai-entropyinfluence-conjecture--95c5aeed29fa/README.md)** · Open root · direct operation
+
+**Original target:** Spectral entropy bounded by a universal constant times influence.
+
+**Shared midpoint:** [TernarySpectrumQuotient](reports/left-to-solve/problems/entries/h/7/how-is-the-structure-of-spectrum-in-cap-sets-wit--78f44589a70c/TernarySpectrumQuotient.lean) (quotient_rank, quotientCharacter_injective, factors_iff): Exact ternary frequency quotient rank and character recovery.
+
+**Remaining gate:** Ternary character quotients preserve labels and rank, not the binary entropy–influence inequality. The live [within-level entropy step](https://lefttosolve.com/p/wpc-entropy-influence-conjecture.R1.H2) remains open; entropy of levels is already proved upstream.
+
+[catalog](https://lefttosolve.com/p/wpc-entropy-influence-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-entropy-influence-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Hadamard's conjecture</summary>
+
+**[Hadamard's conjecture](reports/left-to-solve/problems/entries/h/8/hadamard-s-conjecture--89ca2ff798ce/README.md)** · Open root · direct operation
+
+**Original target:** At every order 4k, entries ±1 and pairwise row inner products zero, with squared norm 4k.
+
+**Shared midpoint:** [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.
+
+**Remaining gate:** Gram positivity and symmetry are available; existence of an orthogonal sign matrix for every order is not. The earlier [signed correlation branch](https://lefttosolve.com/p/Hadamard.HadamardConjecture.R2.H2.R1.H2) and the [balanced-block completion branch](https://lefttosolve.com/p/Hadamard.HadamardConjecture.R1.H3.R1.H3.R2.H2) are distinct. A row-support size of 2k and pair intersection k give sign orthogonality; constructing 4k−10 or 4k−9 actual rows with the required parity is not yet established.
+
+[catalog](https://lefttosolve.com/p/Hadamard.HadamardConjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Hadamard.lean#L91)
+
+</details>
+
+<details>
+<summary>Log-rank conjecture</summary>
+
+**[Log-rank conjecture](reports/left-to-solve/problems/entries/l/2/log-rank-conjecture--2905ef89dbbc/README.md)** · Open root · direct operation
+
+**Original target:** Deterministic communication cost polylogarithmic in real matrix rank.
+
+**Shared midpoint:** [AffineRankCertificate](SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.
+
+**Remaining gate:** Rank recovery is linear; protocol partition and communication-cost upper bound must be proved separately. The existing overlap-rank gate is exact; it does not imply the needed large monochromatic rectangles. The catalog's transfer step is already proved.
+
+[catalog](https://lefttosolve.com/p/wpc-log-rank-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-log-rank-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Quantum unique ergodicity conjecture</summary>
+
+**[Quantum unique ergodicity conjecture](reports/left-to-solve/problems/entries/q/6/quantum-unique-ergodicity-conjecture--67b23eae1dbd/README.md)** · Open root · mixed structure
+
+**Original target:** Quantum unique ergodicity, an asymptotic microlocal distribution statement.
+
+**Shared midpoint:** [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.
+
+**Remaining gate:** Finite Gram and adjoint certificates do not establish high-energy equidistribution.
+
+[catalog](https://lefttosolve.com/p/wp-quantum-unique-ergodicity-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-quantum-unique-ergodicity-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Generalized Ramanujan conjecture for GL(n)</summary>
+
+**[Generalized Ramanujan conjecture for GL(n)](reports/left-to-solve/problems/entries/g/9/generalized-ramanujan-conjecture-for-gl-n--99d6bdc458d7/README.md)** · Open root · mixed structure
+
+**Original target:** Temperedness in the stated places, for the specified automorphic family.
+
+**Shared midpoint:** [RamanujanIntake](RamanujanIntake.lean) (pentagonal_affine, partition5_residue, partition5_exact): Pentagonal displacement and residue-five indices, not automorphic forms.; [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.
+
+**Remaining gate:** Classical Ramanujan identities share a name, not the conjecture. No automorphic temperedness bridge.
+
+[catalog](https://lefttosolve.com/p/wpc-generalized-ramanujan) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-generalized-ramanujan.lean)
+
+</details>
+
+<details>
+<summary>Online Boolean matrix–vector (OMv) conjecture</summary>
+
+**[Online Boolean matrix–vector (OMv) conjecture](reports/left-to-solve/problems/entries/o/9/online-boolean-matrixvector-omv-conjecture--9bb5c0d69823/README.md)** · Open root · mixed structure
+
+**Original target:** Correct Boolean outputs; exclude a truly subcubic online algorithm under the stated model.
+
+**Shared midpoint:** [AffineRankCertificate](SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.; [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.
+
+**Remaining gate:** Boolean OR/AND is not field matrix multiplication; no word-RAM lower bound follows.
+
+[catalog](https://lefttosolve.com/p/wpc-omv-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-omv-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Chowla's Conjecture</summary>
+
+**[Chowla's Conjecture](reports/left-to-solve/problems/entries/c/f/chowla-s-conjecture--f36db4e6603b/README.md)** · Catalog labels known; scope unconfirmed · direct operation
+
+**Original target:** Unweighted Cesàro correlations tend to zero for each nonempty distinct-shift pattern.
+
+**Shared midpoint:** [SetspaceSpectral](SignalY/SetspaceSpectral.lean) (telescope, root_power, norm_transfer): Finite algebraic series and conditional root/norm identities.; [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
+
+**Remaining gate:** Shared translation is genuine; no Liouville cancellation proof. Live catalog labels this known without a solution record; verify status and scope separately.
+
+[catalog](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L57)
+
+</details>
+
+<details>
+<summary>Selberg's 1/4 conjecture</summary>
+
+**[Selberg's 1/4 conjecture](reports/left-to-solve/problems/entries/s/1/selberg-s-1-4-conjecture--1cfddcae3267/README.md)** · Open root · mixed structure
+
+**Original target:** Positive cusp eigenvalues at least 1/4.
+
+**Shared midpoint:** [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.; [SetspaceSpectral](SignalY/SetspaceSpectral.lean) (telescope, root_power, norm_transfer): Finite algebraic series and conditional root/norm identities.
+
+**Remaining gate:** Finite matrix positivity and root identities are not a hyperbolic spectral lower bound.
+
+[catalog](https://lefttosolve.com/p/wp-selberg-s-1-4-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-selberg-s-1-4-conjecture.lean)
+
+</details>
+
+<details>
+<summary>Goldbach's conjecture</summary>
+
+**[Goldbach's conjecture](reports/left-to-solve/problems/entries/g/f/goldbach-s-conjecture--f0632260ee99/README.md)** · Open root · direct operation
+
+**Original target:** Actual prime membership at both endpoints for every even n>2.
+
+**Shared midpoint:** [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.; [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
+
+**Remaining gate:** Exact difference and least-missing irreducible lemma exist; neither guarantees a prime pair at every even displacement. H1 covers the finite range and H2 the complementary tail. H1 merged, H2 accepted locally and awaiting external review; frequency cancellation and other Goldbach obligations remain.
+
+[catalog](https://lefttosolve.com/p/GoldbachConjecture.goldbach) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/GoldbachConjecture.lean#L36)
+
+</details>
+
+<details>
+<summary>Lehmer's Mahler measure problem</summary>
+
+**[Lehmer's Mahler measure problem](reports/left-to-solve/problems/entries/l/d/lehmer-s-mahler-measure-problem--ddc345cf020a/README.md)** · Open root · mixed structure
+
+**Original target:** Uniform positive gap of Mahler measure above 1.
+
+**Shared midpoint:** [SetspaceSpectral](SignalY/SetspaceSpectral.lean) (telescope, root_power, norm_transfer): Finite algebraic series and conditional root/norm identities.
+
+**Remaining gate:** Root-power and norm-transfer identities do not establish a universal lower bound over all polynomials.
+
+[catalog](https://lefttosolve.com/p/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean#L58)
+
+</details>
+
+</details>
+
+<details>
+<summary>Additional tracks · 3</summary>
+
+<details>
+<summary>Odd-cycle Shannon capacity</summary>
+
+[Odd-cycle Shannon capacity](https://lefttosolve.com/p/itp-shannon-capacity-c7) — **Open.** Exact target: 7-cycle Shannon capacity; uniform strict gap still open.
+
+</details>
+
+<details>
+<summary>Cap-set configurations</summary>
+
+[Cap-set configurations](reports/left-to-solve/finite-affine-configurations/README.md) — **Statement repair.** [All dimensions](https://lefttosolve.com/p/wp-cap-set) and [dimension eight](https://lefttosolve.com/p/aist-cap-set-dimension-8) were marked mis-stated. Establish actual extremal sizes using faithful declarations, not the existing tautology or lower-bound-only result.
+
+</details>
+
+<details>
+<summary>Green 50</summary>
+
+[Green 50](reports/left-to-solve/problems/entries/b/1/ben-green-s-open-problem-50--14ea37abe77b/README.md) — **Open.** [Original target](https://lefttosolve.com/p/Green50.green_50): unrestricted small-density logarithmic codimension.
+
+</details>
+
+</details>
+
+</details>
+
+**50 Grand Challenges · 16 additional tracks.** These are research tracks, not solved roots or guaranteed submissions.
+<!-- END GENERATED AFFINE INDEX -->
+
+<!-- BEGIN README PRESENTATION -->
+<details>
+<summary>Proof status and submission receipts</summary>
+
+[Pending proofs and review status](reports/left-to-solve/PENDING.md) · [Grand Challenge register](reports/left-to-solve/grand-challenges/MIDPOINTS.md) · [Left to Solve profile](https://lefttosolve.com/a/signal-y-observatory)
+
+</details>
+
+<details>
+<summary>Repository-wide midpoint and proof audit</summary>
+
+[Midpoint audit](proofs/MIDPOINTS.md) · [Proof audit](proofs/PROOF-AUDIT.md) · [Lean source index](proofs/FILES.md)
+
+</details>
+
+## Research and method
+
+<details>
+<summary>Working language, proofs and Left to Solve</summary>
+
+<!-- END README PRESENTATION -->
+
+<!-- BEGIN README RESEARCH WRAPPER -->
+<details>
+<summary>Math working language</summary>
+
+<!-- END README RESEARCH WRAPPER -->
 
 ## Math working language
 
@@ -67,6 +1099,14 @@ The [48 finite Černý witnesses](reports/affine/leaf-closure/applications/cerny
 
 [Working with AI through language](guides/AI-WITH-LANGUAGE.md) · [Technical notes](README-TECHNICAL.md)
 
+<!-- BEGIN README RESEARCH WRAPPER -->
+</details>
+
+<details>
+<summary>Proofs and examples by affine shape</summary>
+
+<!-- END README RESEARCH WRAPPER -->
+
 ## Proofs and examples by affine shape
 
 <a name="apply"></a>
@@ -93,126 +1133,19 @@ From the repository root: `lake build`. [Windows viewer](tools/proof-view/DISCRE
 
 </details>
 
+<!-- BEGIN README RESEARCH WRAPPER -->
+</details>
+
+<details>
+<summary>Left to Solve</summary>
+
+<!-- END README RESEARCH WRAPPER -->
+
 ## Left to Solve
 
 [Pending proofs and review status](reports/left-to-solve/PENDING.md) · [Grand Challenges by midpoint](reports/left-to-solve/grand-challenges/MIDPOINTS.md) · [Proofs by affine shape](proofs/LEFT-TO-SOLVE.md) · [Problem map](reports/left-to-solve/PROBLEMS.md)
 
-### Grand Challenge breakdown
-
-**50 original roots mapped.** The Pages audit lists 48 open roots, one catalog label marked known with scope unconfirmed, and one catalog page not rechecked. No full-root closure is claimed in this breakdown.
-
-Open an affine family for the original addressed questions and remaining obligations.
-
-<details>
-<summary>Coordinate change and displacement — 7 (1 direct; 6 mixed)</summary>
-
-| Original question | Root status / affine bridge | Shared midpoint | Remaining gate |
-| --- | --- | --- | --- |
-| [Resolution of singularities in positive characteristic.](reports/left-to-solve/problems/entries/r/9/resolution-of-singularities-in-positive-characte--94de7ce4d0b7/README.md) | Open root · mixed structure | [AffineGlueRecovery](SignalY/AffineGlueRecovery.lean) | Affine coordinate recovery is local linear algebra, not resolution by birational modifications. |
-| [Inverse Galois problem](reports/left-to-solve/problems/entries/i/2/inverse-galois-problem--20d5184679cd/README.md) | Open root · mixed structure | [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean); [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) | Representing a group or preserving its multiplication does not produce a field extension. |
-| [Novikov conjecture](reports/left-to-solve/problems/entries/n/f/novikov-conjecture--fe46480fd7bd/README.md) | Open root · mixed structure | [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) | Metric or affine-action equivalence is a different relation from homotopy and does not supply characteristic-class invariance. |
-| [Jacobian conjecture](reports/left-to-solve/problems/entries/j/a/jacobian-conjecture--a9c43eec0567/README.md) | Open root · mixed structure | [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) | Linear left-inverse recovery covers the genuinely affine subcase only; polynomial local Jacobian is not a global inverse. |
-| [Weak cosmic censorship conjecture](reports/left-to-solve/problems/entries/w/a/weak-cosmic-censorship-conjecture--a44637c5186e/README.md) | Open root · mixed structure | [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) | Affine/metric action controls only coordinate examples; no Einstein evolution, causal or genericity theorem. |
-| [Mumford–Tate conjecture](reports/left-to-solve/problems/entries/m/7/mumfordtate-conjecture--7228bc4f4039/README.md) | Open root · mixed structure | [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean); [AffineRankCertificate](SignalY/AffineRankCertificate.lean) | Finite matrix group and rank facts do not identify the arithmetic Galois/period groups. |
-| [Cramér's Conjecture](reports/left-to-solve/problems/entries/c/c/cramer-s-conjecture--c1c96a7a6529/README.md) | Open root · direct operation | [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean); [SetspacePrime](SignalY/SetspacePrime.lean) | Displacement is affine but shifting need not preserve primality or consecutiveness; no prime-gap upper bound. |
-
-[Full family on Pages](https://signal-y-observatory.github.io/affinity-affine-mapper/#coordinate-displacement)
-
-</details>
-
-<details>
-<summary>Affine combinations and generation — 3 (3 mixed)</summary>
-
-| Original question | Root status / affine bridge | Shared midpoint | Remaining gate |
-| --- | --- | --- | --- |
-| [Hodge conjecture](reports/left-to-solve/problems/entries/h/0/hodge-conjecture--086faceaf209/README.md) | Open root · mixed structure | [AffineGlueRecovery](SignalY/AffineGlueRecovery.lean); [AffineRankCertificate](SignalY/AffineRankCertificate.lean) | Linear span recovery does not construct algebraic cycles; compare the Lean chain formulation with the classical cohomological statement. |
-| [Tate conjecture](reports/left-to-solve/problems/entries/t/a/tate-conjecture--a8ee6dad227e/README.md) | Open root · mixed structure | [AffineGlueRecovery](SignalY/AffineGlueRecovery.lean); [AffineRankCertificate](SignalY/AffineRankCertificate.lean) | Exact vector span is only the linear layer; algebraicity and étale comparison remain. |
-| [Fujita conjecture](reports/left-to-solve/problems/entries/f/7/fujita-conjecture--78ac3902229c/README.md) | Open root · mixed structure | [AffineGlueRecovery](SignalY/AffineGlueRecovery.lean); [AffineRankCertificate](SignalY/AffineRankCertificate.lean) | A checked affine interpolation span does not produce global holomorphic sections or separate points and tangents. |
-
-[Full family on Pages](https://signal-y-observatory.github.io/affinity-affine-mapper/#combinations-generation)
-
-</details>
-
-<details>
-<summary>Projection, fibers and residues — 9 (2 direct; 7 mixed)</summary>
-
-| Original question | Root status / affine bridge | Shared midpoint | Remaining gate |
-| --- | --- | --- | --- |
-| [Do one-way functions exist?](reports/left-to-solve/problems/entries/d/d/do-one-way-functions-exist--d2514b127698/README.md) | Open root · mixed structure | [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) | An information-loss fiber is not a computational hardness certificate. Injective functions may also be hard to invert. |
-| [Elliott–Halberstam conjecture](reports/left-to-solve/problems/entries/e/c/elliotthalberstam-conjecture--c24339a1a815/README.md) | Open root · direct operation | [ExactResidueLift](SignalY/ExactResidueLift.lean); [SetspacePrime](SignalY/SetspacePrime.lean) | Congruence lifting does not imply uniform analytic prime distribution. |
-| [Grothendieck–Katz p-curvature conjecture](reports/left-to-solve/problems/entries/g/a/grothendieckkatz-p-curvature-conjecture--ac87e816467b/README.md) | Open root · mixed structure | [ExactResidueLift](SignalY/ExactResidueLift.lean); [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) | Finite modular lifts do not give algebraicity of differential solutions; audit exact formulation before reuse. |
-| [The Bateman-Horn Conjecture](reports/left-to-solve/problems/entries/t/6/the-bateman-horn-conjecture--68370e17745a/README.md) | Open root · mixed structure | [ExactResidueLift](SignalY/ExactResidueLift.lean); [SetspacePrime](SignalY/SetspacePrime.lean) | Exact local roots are ingredients, not prime-value asymptotics or convergence of the predicted density. |
-| [Cohen–Lenstra Heuristic (Imaginary Quadratic Case, `u = 0`)](reports/left-to-solve/problems/entries/c/b/cohenlenstra-heuristic-imaginary-quadratic-case--b541a4339804/README.md) | Open root · mixed structure | [ExactResidueLift](SignalY/ExactResidueLift.lean); [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) | Finite residue and group structure do not count number fields or determine the distribution. |
-| [Littlewood conjectures](reports/left-to-solve/problems/entries/l/d/littlewood-conjectures--d35c40d149fd/README.md) | Open root · direct operation | [AffineApproximationChart](reports/left-to-solve/problems/entries/a/f/a-khintchine-type-theorem-for-affine-subspaces--fce2358122ae/AffineApproximationChart.lean); [ExactResidueLift](SignalY/ExactResidueLift.lean) | Existing integer-translation invariance and approximation charts are genuine shared operations; the multiplicative uniform-in-α,β limit remains. The staged canonical residue/wedge and clipped strip calculations are checked; universal covering remains at the exact residue-cover step. |
-| [Weight monodromy conjecture](reports/left-to-solve/problems/entries/w/7/weight-monodromy-conjecture--713803a688e0/README.md) | Open root · mixed structure | [ExactResidueLift](SignalY/ExactResidueLift.lean); [TernarySpectrumQuotient](reports/left-to-solve/problems/entries/h/7/how-is-the-structure-of-spectrum-in-cap-sets-wit--78f44589a70c/TernarySpectrumQuotient.lean) | Residue and quotient rank accounting do not prove the arithmetic weight statement. |
-| [Lang–Trotter conjecture (fixed trace)](reports/left-to-solve/problems/entries/l/7/langtrotter-conjecture-fixed-trace--74f10f119e18/README.md) | Open root · mixed structure | [ExactResidueLift](SignalY/ExactResidueLift.lean); [AffineRankCertificate](SignalY/AffineRankCertificate.lean) | Residue and coordinate reconstruction are local; global Frobenius equidistribution at fixed trace and the asymptotic are missing. The direct Hasse-coefficient attempt recovered the exact centered trace for p>16 and agreed with 89 independent point counts, but does not establish its frequency. H1 actual bounded index is a classical theorem still needing formalization; H2 submitted; H3 parked. Hasse invariant source. |
-| [The integer factorization problem](reports/left-to-solve/problems/entries/t/8/the-integer-factorization-problem--844579473b4c/README.md) | Open root · mixed structure | [SetspacePrime](SignalY/SetspacePrime.lean); [ExactResidueLift](SignalY/ExactResidueLift.lean) | Least-missing irreducibility and modular witnesses guarantee neither efficient factor recovery nor the complexity bound. |
-
-[Full family on Pages](https://signal-y-observatory.github.io/affinity-affine-mapper/#projection-fibers)
-
-</details>
-
-<details>
-<summary>Iterated and conditional transport — 11 (10 mixed; 1 no bridge)</summary>
-
-| Original question | Root status / affine bridge | Shared midpoint | Remaining gate |
-| --- | --- | --- | --- |
-| [P ≠ NP](reports/left-to-solve/problems/entries/p/6/p-np--6267fd5fcb92/README.md) | Open root · mixed structure | [AffinePathComposition](SignalY/AffinePathComposition.lean) | Composition of a certified path is not a polynomial-time algorithm or a class separation. |
-| [P = BPP](reports/left-to-solve/problems/entries/p/f/p-bpp--f71223ca870a/README.md) | Open root · mixed structure | [AffinePathComposition](SignalY/AffinePathComposition.lean) | Composition or replay of one execution does not eliminate randomness within polynomial cost. |
-| [Tarski's exponential function problem.](reports/left-to-solve/problems/entries/t/0/tarski-s-exponential-function-problem--0772dda13c8f/README.md) | Open root · no demonstrated bridge | No demonstrated existing affine bridge. | No demonstrated affine carrier for arbitrary exponential quantifiers, and no decision procedure. |
-| [Conjectures about the Mandelbrot and Multibrot sets — MLC](reports/left-to-solve/problems/entries/c/5/conjectures-about-the-mandelbrot-and-multibrot-s--50b85de7d820/README.md) | Open root · mixed structure | [CollatzAffineReceipt](reports/affine/iterated-transport/collatz/CollatzAffineReceipt.lean) | Branchwise affine orbit receipts for integers do not control nonlinear complex parameter topology. |
-| [Dynamic optimality conjecture for splay trees](reports/left-to-solve/problems/entries/d/5/dynamic-optimality-conjecture-for-splay-trees--51ef3620ce0c/README.md) | Open root · mixed structure | [AffinePathComposition](SignalY/AffinePathComposition.lean); [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) | Reachability and legal composition do not compare the accumulated online and offline costs. |
-| [NP ≠ coNP](reports/left-to-solve/problems/entries/n/6/np-conp--630bae82324f/README.md) | Open root · mixed structure | [AffinePathComposition](SignalY/AffinePathComposition.lean) | A legal certificate transfer does not separate the complexity classes. |
-| [Sarnak conjecture](reports/left-to-solve/problems/entries/s/e/sarnak-conjecture--ed89e7b00d79/README.md) | Current catalog page not rechecked · mixed structure | [CollatzAffineReceipt](reports/affine/iterated-transport/collatz/CollatzAffineReceipt.lean); [SetspaceSpectral](SignalY/SetspaceSpectral.lean) | Finite orbit recovery and algebraic cancellation identities do not imply Möbius disjointness. |
-| [Černý Conjecture](reports/left-to-solve/problems/entries/c/0/cerny-conjecture--075d611ff24d/README.md) | Open root · mixed structure | [AffinePathComposition](SignalY/AffinePathComposition.lean); [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean); [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) | Compose maps and count budget, but a noninjective subset-image reset is not the existing translated ball; universal quadratic bound remains. The staged compatible affine-carrier reset bound is checked; arbitrary DFA maps do not descend automatically; see the hard-pair step. |
-| [Babai–Seress Conjecture (Conjecture 1.7)](reports/left-to-solve/problems/entries/b/2/babaiseress-conjecture-conjecture-1-7--2fb886ac918f/README.md) | Open root · mixed structure | [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean); [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) | An additive translation ball and a commutator residue identity do not bound all noncommutative Cayley diameters. The checked conditional escape witness requires an actual ball with enough distinct elements; general polylogarithmic radius missing at the escape step. |
-| [The Andrews-Curtis conjecture.](reports/left-to-solve/problems/entries/t/6/the-andrews-curtis-conjecture--623c6fe72133/README.md) | Open root · mixed structure | [AffinePathComposition](SignalY/AffinePathComposition.lean); [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) | Composition and group residues do not establish orbit completeness in a free group. |
-| [Does the Jones polynomial detect the unknot?](reports/left-to-solve/problems/entries/d/d/does-the-jones-polynomial-detect-the-unknot--d7135f6c279b/README.md) | Open root · mixed structure | [AffinePathComposition](SignalY/AffinePathComposition.lean) | A preserved invariant need not distinguish equivalence classes; no completeness theorem. |
-
-[Full family on Pages](https://signal-y-observatory.github.io/affinity-affine-mapper/#conditional-transport)
-
-</details>
-
-<details>
-<summary>Incidence, intersection and coverage — 8 (5 direct; 2 mixed; 1 no bridge)</summary>
-
-| Original question | Root status / affine bridge | Shared midpoint | Remaining gate |
-| --- | --- | --- | --- |
-| [Is graph isomorphism in P?](reports/left-to-solve/problems/entries/i/6/is-graph-isomorphism-in-p--6b092e5464e6/README.md) | Open root · direct operation | [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) | Graph reachability is not an isomorphism test or a polynomial-time complexity guarantee. |
-| [Union-closed sets conjecture](reports/left-to-solve/problems/entries/u/7/union-closed-sets-conjecture--7969f7cb2416/README.md) | Open root · mixed structure | [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) | Union is OR, not affine XOR. Binary flat closure is not a union-closed frequency theorem. |
-| [Vaught conjecture](reports/left-to-solve/problems/entries/v/d/vaught-conjecture--deb576637aaf/README.md) | Open root · no demonstrated bridge | No demonstrated existing affine bridge. | Isomorphism is not generally affine; no demonstrated bridge to the model-spectrum dichotomy. |
-| [Evasiveness (Aanderaa–Karp–Rosenberg) conjecture](reports/left-to-solve/problems/entries/e/4/evasiveness-aanderaakarprosenberg-conjecture--4e82496e4097/README.md) | Open root · direct operation | [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean); [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) | Exact edge/incidence bookkeeping does not imply the adversarial decision-tree lower bound. |
-| [GNRS conjecture](reports/left-to-solve/problems/entries/g/b/gnrs-conjecture--bbb03acc1e1e/README.md) | Open root · mixed structure | [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean); [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) | Exact translation-ball geometry or compact-action isometry does not guarantee a uniformly bounded ℓ¹ distortion embedding. |
-| [List edge-colouring conjecture](reports/left-to-solve/problems/entries/l/f/list-edge-colouring-conjecture--f4e130317a67/README.md) | Open root · direct operation | [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean); [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) | Incidence and exact membership accounting do not construct a globally compatible coloring. |
-| [Lovász's conjecture (1970).](reports/left-to-solve/problems/entries/l/7/lovasz-s-conjecture-1970--7ddbe16672ae/README.md) | Open root · direct operation | [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean); [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) | Connectivity and exact balls give reach, not a spanning path without repetition. |
-| [Vizing's conjecture (1968).](reports/left-to-solve/problems/entries/v/4/vizing-s-conjecture-1968--493970c8c229/README.md) | Open root · direct operation | [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean); [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) | Cover witnesses and coordinate projection do not prove the multiplicative domination bound. The staged product-slab counterexample falsifies projection-only domination, not the conjecture; see the critical-product step. |
-
-[Full family on Pages](https://signal-y-observatory.github.io/affinity-affine-mapper/#incidence-coverage)
-
-</details>
-
-<details>
-<summary>Additive relations and spectral counts — 12 (5 direct; 7 mixed)</summary>
-
-| Original question | Root status / affine bridge | Shared midpoint | Remaining gate |
-| --- | --- | --- | --- |
-| [The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD](reports/left-to-solve/problems/entries/t/9/the-birch-and-swinnerton-dyer-bsd-conjecture-wea--9b59c70762d1/README.md) | Open root · mixed structure | [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean); [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean); [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) | Finite rank and group displacement do not link rational points to analytic vanishing. |
-| [Yang–Mills existence and mass gap](reports/left-to-solve/problems/entries/y/8/yangmills-existence-and-mass-gap--8b5e8701af2d/README.md) | Open root · mixed structure | [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean); [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean); [AtomicConservation](SignalY/AtomicConservation.lean) | Finite positive semidefinite matrices and conservation laws do not construct a continuum quantum field or establish the gap. |
-| [Friedgut–Kalai entropy–influence conjecture](reports/left-to-solve/problems/entries/f/9/friedgutkalai-entropyinfluence-conjecture--95c5aeed29fa/README.md) | Open root · direct operation | [TernarySpectrumQuotient](reports/left-to-solve/problems/entries/h/7/how-is-the-structure-of-spectrum-in-cap-sets-wit--78f44589a70c/TernarySpectrumQuotient.lean) | Ternary character quotients preserve labels and rank, not the binary entropy–influence inequality. The live within-level entropy step remains open; entropy of levels is already proved upstream. |
-| [Hadamard's conjecture](reports/left-to-solve/problems/entries/h/8/hadamard-s-conjecture--89ca2ff798ce/README.md) | Open root · direct operation | [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean); [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) | Gram positivity and symmetry are available; existence of an orthogonal sign matrix for every order is not. The earlier signed correlation branch and the balanced-block completion branch are distinct. A row-support size of 2k and pair intersection k give sign orthogonality; constructing 4k−10 or 4k−9 actual rows with the required parity is not yet established. |
-| [Log-rank conjecture](reports/left-to-solve/problems/entries/l/2/log-rank-conjecture--2905ef89dbbc/README.md) | Open root · direct operation | [AffineRankCertificate](SignalY/AffineRankCertificate.lean) | Rank recovery is linear; protocol partition and communication-cost upper bound must be proved separately. The existing overlap-rank gate is exact; it does not imply the needed large monochromatic rectangles. The catalog's transfer step is already proved. |
-| [Quantum unique ergodicity conjecture](reports/left-to-solve/problems/entries/q/6/quantum-unique-ergodicity-conjecture--67b23eae1dbd/README.md) | Open root · mixed structure | [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean); [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) | Finite Gram and adjoint certificates do not establish high-energy equidistribution. |
-| [Generalized Ramanujan conjecture for GL(n)](reports/left-to-solve/problems/entries/g/9/generalized-ramanujan-conjecture-for-gl-n--99d6bdc458d7/README.md) | Open root · mixed structure | [RamanujanIntake](RamanujanIntake.lean); [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean); [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) | Classical Ramanujan identities share a name, not the conjecture. No automorphic temperedness bridge. |
-| [Online Boolean matrix–vector (OMv) conjecture](reports/left-to-solve/problems/entries/o/9/online-boolean-matrixvector-omv-conjecture--9bb5c0d69823/README.md) | Open root · mixed structure | [AffineRankCertificate](SignalY/AffineRankCertificate.lean); [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean); [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) | Boolean OR/AND is not field matrix multiplication; no word-RAM lower bound follows. |
-| [Chowla's Conjecture](reports/left-to-solve/problems/entries/c/f/chowla-s-conjecture--f36db4e6603b/README.md) | Catalog labels known; scope unconfirmed · direct operation | [SetspaceSpectral](SignalY/SetspaceSpectral.lean); [SetspacePrime](SignalY/SetspacePrime.lean) | Shared translation is genuine; no Liouville cancellation proof. Live catalog labels this known without a solution record; verify status and scope separately. |
-| [Selberg's 1/4 conjecture](reports/left-to-solve/problems/entries/s/1/selberg-s-1-4-conjecture--1cfddcae3267/README.md) | Open root · mixed structure | [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean); [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean); [SetspaceSpectral](SignalY/SetspaceSpectral.lean) | Finite matrix positivity and root identities are not a hyperbolic spectral lower bound. |
-| [Goldbach's conjecture](reports/left-to-solve/problems/entries/g/f/goldbach-s-conjecture--f0632260ee99/README.md) | Open root · direct operation | [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean); [SetspacePrime](SignalY/SetspacePrime.lean) | Exact difference and least-missing irreducible lemma exist; neither guarantees a prime pair at every even displacement. H1 covers the finite range and H2 the complementary tail. H1 merged, H2 accepted locally and awaiting external review; frequency cancellation and other Goldbach obligations remain. |
-| [Lehmer's Mahler measure problem](reports/left-to-solve/problems/entries/l/d/lehmer-s-mahler-measure-problem--ddc345cf020a/README.md) | Open root · mixed structure | [SetspaceSpectral](SignalY/SetspaceSpectral.lean) | Root-power and norm-transfer identities do not establish a universal lower bound over all polynomials. |
-
-[Full family on Pages](https://signal-y-observatory.github.io/affinity-affine-mapper/#additive-spectral)
-
-</details>
-
+[Grand Challenge breakdown](#grand-challenge-breakdown) and [proof status by affine family](#affine-families).
 
 [Browse the 49,602 tracking pages](reports/left-to-solve/problems/README.md). Each original question retains its statement, verified work and next obligation. [Submission record](reports/left-to-solve/README.md) distinguishes Lean verification, external review and unresolved roots.
 
@@ -231,3 +1164,9 @@ Open an affine family for the original addressed questions and remaining obligat
 <a name="14-how-the-design-lets-work-loop-across-flats"></a>
 
 [Manuscript (PDF)](publications/SignalY.pdf) · [Architecture](ARCHITECTURE.md) · [SIGNAL-Y](SIGNAL-Y.md) · [License](LICENSE)
+
+<!-- BEGIN README CLOSE -->
+</details>
+
+</details>
+<!-- END README CLOSE -->
