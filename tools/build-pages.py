@@ -62,32 +62,18 @@ def nest(label, content):
 rest = canonical[hero.end():]
 parts = re.split(r'(?=<h2 id="[^"]+">)', rest)
 introduction = parts[0]
-intro = re.match(r"\s*<p>.*?</p>", introduction, re.S)
-assert intro, "Missing core introduction"
-assert len(parts) > 2, "Expected original article sections"
+assert introduction.strip(), "Missing core introduction"
 core = ('<section class="hero" aria-labelledby="' + heading_id + '">' + heading + "\n"
-        + lead.replace("<p>", '<p class="lead">', 1) + "</section>" + introduction[:intro.end()]
-        + nest("How the method transfers and verifies", introduction[intro.end():]))
-references = []
+        + lead.replace("<p>", '<p class="lead">', 1) + "</section>" + introduction)
+research_ids = ("math-working-language", "proofs-and-examples-by-affine-shape", "left-to-solve")
+research_labels = ("Math working language", "Proofs and examples by affine shape", "Left to Solve")
+research_parts = []
 for part in parts[1:]:
-    match = re.match(r'<h2 id="([^"]+)">(.*?)</h2>', part, re.S)
-    assert match, "Missing original section heading"
-    anchor, label = match.groups()
-    label = html.unescape(re.sub(r"<[^>]+>", "", label))
-    if anchor == "example":
-        prefix = re.match(r'<h2[^>]*>.*?</h2>\s*<p>.*?</p>\s*<p>.*?</p>', part, re.S)
-        assert prefix, "Missing core example"
-        core += part[:prefix.end()] + nest("Why original scope matters", part[prefix.end():])
-    elif anchor == "why-affine-work-is-faster":
-        # Retain the speed rationale and affine-map identity; nest the longer worked comparisons.
-        prefix = re.match(r'<h2[^>]*>.*?</h2>\s*<p>.*?</p>\s*<p>.*?</p>', part, re.S)
-        assert prefix, "The core affine explanation must remain visible"
-        core += part[:prefix.end()]
-        references.append(nest("Worked speed comparisons", part[prefix.end():]))
-    else:
-        references.append(nest(label, part))
-assert references, "No nested reference material"
-reference_html = "".join(references)
+    m = re.match(r'<h2 id="([^"]+)">', part)
+    assert m, "Missing README section heading"
+    research_parts.append((m.group(1), part))
+assert tuple(a for a, _ in research_parts) == research_ids
+reference_html = "".join(nest(label, part) for label, (_, part) in zip(research_labels, research_parts))
 rendered = core + reference_html
 # Pending proofs are a project ledger rather than README prose. Keep this
 # separate so users can update the exact outstanding obligation independently.
@@ -269,74 +255,7 @@ affine_index = ('<section id="affine-families" aria-labelledby="affine-index-tit
     + "".join(family_cards) +
     '<p class="index-foot">50 Grand Challenges · 16 additional tracks. These are research tracks, not solved roots or guaranteed submissions.</p></section>')
 
-# Public leaderboard tracking remains a compact disclosure, separate from
-# Affinity's own proof claims. Refresh explicitly with tools/refresh-leaderboard.py.
-snapshot_path = root / "reports" / "left-to-solve" / "LEADERBOARD-TOP10.json"
-board = json.loads(snapshot_path.read_text(encoding="utf-8"))
-assert board["schema"] == "affinity-public-topten/v1"
-leaders = board["leaders"]
-assert [r["rank"] for r in leaders] == list(range(1, 11))
-assert len({r["handle"].casefold() for r in leaders}) == 10
-assert sum(r["export_records"] for r in leaders) == board["tracked_export_records"]
-assert sum(board["families"].values()) == board["tracked_export_records"]
-assert sum(board["outcomes"].values()) == board["tracked_export_records"]
-assert all(sum(r["families"].values()) == sum(r["outcomes"].values()) == r["export_records"] for r in leaders)
-def num(n):
-    return f"{n:,}"
-outcome_labels = {
-    "open": "Open (site-labeled)", "pending": "Statement review pending",
-    "misstated": "Mis-stated", "known": "Known", "warmup": "Warmup",
-    "step": "Reduction step", "other": "Other",
-}
-family_labels = {slug: name for slug, name, _, _ in families}
-family_labels["mixed-unmapped"] = "Mixed / unmapped"
-def outcome_line(counts):
-    return " · ".join(html.escape(outcome_labels[key]) + " " + num(value)
-                      for key, value in counts.items() if value)
-def profile_link(h):
-    assert re.fullmatch(r"[A-Za-z0-9-]+", h)
-    return '<a href="https://lefttosolve.com/a/' + quote(h, safe="") + '">@' + html.escape(h) + '</a>'
-rank_rows = []
-track_rows = []
-for r in leaders:
-    h = r["handle"]
-    rank_rows.append(
-        '<tr><td>' + str(r["rank"]) + ' ' + profile_link(h) + '</td>'
-        '<td>' + num(r["board_points"]) + '</td><td>' + num(r["board_proofs"]) + '</td>'
-        '<td>' + f'{r["points_per_board_proof"]:.2f}' + '</td></tr>')
-    mapped = " · ".join(html.escape(family_labels[k]) + " " + num(v)
-                         for k, v in r["families"].items() if v)
-    track_rows.append(
-        '<details class="contributor"><summary>' + html.escape(h) + ' · ' + num(r["export_records"]) + ' export records</summary>'
-        '<p>' + outcome_line(r["outcomes"]) + '</p><p class="index-note">' + mapped + '</p></details>')
-family_count_rows = []
-for key, label in family_labels.items():
-    label = html.escape(label)
-    if key != "mixed-unmapped":
-        label = '<a href="#' + key + '">' + label + '</a>'
-    family_count_rows.append('<tr><td>' + label + '</td><td>' + num(board["families"][key]) + '</td></tr>')
-timestamp = html.escape(board["sources"]["leaderboard"]["retrieved_utc"][:16].replace("T", " ") + " UTC")
-export_time = html.escape(board["sources"]["solver_export"]["retrieved_utc"][:16].replace("T", " ") + " UTC")
-mapped_total = board["tracked_export_records"] - board["families"]["mixed-unmapped"]
-leaderboard_html = (
-    '<section id="leaderboard-intake" class="secondary">'
-    + nest("Left to Solve · top 10",
-        '<p class="index-note">Snapshot ' + timestamp + '. <a href="https://lefttosolve.com/#leaderboard">Live leaderboard</a> · '
-        '<a href="https://lefttosolve.com/api/solved">Public solver-of-record export</a> (' + export_time + ')</p>'
-        '<table class="leader-ranks"><thead><tr><th>Rank / contributor</th><th>Points</th><th>Lean proofs</th><th>Pts/proof</th></tr></thead><tbody>'
-        + "".join(rank_rows) + '</tbody></table>'
-        '<p class="index-note">Board totals: ' + num(board["leaderboard_totals"]["points"]) + ' points · ' + num(board["leaderboard_totals"]["lean_proofs"]) + ' Lean proofs.</p>'
-        '<h3>Tracked proof records</h3><p><strong>' + num(board["tracked_export_records"]) + '</strong> from the ' + num(board["all_solver_export_rows"]) + '-row public export. These are solver-of-record rows, not the full historical leaderboard totals.</p>'
-        '<p class="index-note">' + outcome_line(board["outcomes"]) + '.</p>'
-        '<h3>Affine routing · public metadata</h3><p class="index-note">' + num(mapped_total) + ' records routed by existing Grand Challenge parent or one distinctive title/parent-ID cue. Multiple/no cues are kept unmapped. Reduction steps inherit the parent route; no proof-body audit or new proof claim.</p>'
-        '<table class="leader-families"><thead><tr><th>Affine family</th><th>Records</th></tr></thead><tbody>'
-        + "".join(family_count_rows) + '</tbody></table>'
-        '<details><summary>Per-contributor records and outcomes</summary>' + "".join(track_rows) + '</details>'
-        '<p class="index-note"><a href="' + REPO + '/blob/main/reports/left-to-solve/LEADERBOARD-TOP10.json">Exact snapshot and routing criteria</a> · <a href="' + REPO + '/blob/main/tools/refresh-leaderboard.py">Refresh script</a>.</p>'
-       ) + '</section>')
-
 nav_links = ('<a href="#affine-families">Affine families</a>'
-             '<a href="#leaderboard-intake">Top 10</a>'
              '<a href="#math-working-language">Working language</a>'
              '<a href="#pending-ledger">Proof status</a>')
 
@@ -399,42 +318,22 @@ footer a{color:var(--muted)}
 .leaf>summary{font-size:.9rem;font-weight:500}
 .leaf-body{font-size:.91rem;overflow-wrap:anywhere}.leaf-body p{margin:0 0 9px}
 .secondary{margin-top:32px;border-top:1px solid var(--line)}
-.leader-ranks td:not(:first-child),.leader-ranks th:not(:first-child),.leader-families td:last-child,.leader-families th:last-child{text-align:right}
-.leader-ranks th:first-child{width:38%}.leader-families th:first-child{width:76%}
-.contributor{padding:10px 0}.contributor p{font-size:.88rem}
 .hero{margin-bottom:12px}.hero .lead{text-align:center}
 main{padding-top:36px}
 h2{margin-top:25px}
 @media(max-width:620px){.family>summary{grid-template-columns:1fr;gap:3px}.family-count{grid-row:auto;grid-column:1}.family-hint{grid-row:auto}.family-body{padding-left:10px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 """
-ex_at = core.index('<h2 id="example">')
-why_at = core.index('<h2 id="why-affine-work-is-faster">')
-method_at = core.index('<details class="reference"')
-affine_formula = re.search(r'<p>An affine map has the form .*?</p>', core[why_at:], re.S)
-assert affine_formula, "Missing visible affine identity"
-# Keep the opening formula and only the three requested research disclosures.
-# The omitted explanatory sections remain in the repository README.
-core = core[:method_at] + affine_formula.group(0)
-research_ids = ("math-working-language", "proofs-and-examples-by-affine-shape", "left-to-solve")
-research_labels = ("Math working language", "Proofs and examples by affine shape", "Left to Solve")
-research_parts = []
-for part in parts[1:]:
-    m = re.match(r'<h2 id="([^"]+)">', part)
-    if m and m.group(1) in research_ids:
-        research_parts.append((m.group(1), part))
-assert tuple(a for a, _ in research_parts) == research_ids
-reference_html = "".join(nest(label, part) for label, (_, part) in zip(research_labels, research_parts))
 page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>""" + html.escape(title) + """</title>
 <meta name="description" content=""" + '"' + html.escape(description, quote=True) + '"' + """>
 <style>""" + style + """</style></head><body>
 <header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks">""" + nav_links + """<a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
-<main>""" + core + affine_index + leaderboard_html + """
+<main>""" + core + affine_index + """
 <section id="pending-ledger" class="secondary">""" + nest("Proof status and submission receipts", '<p class="index-note">Published audit snapshot. Current external status: <a href="https://lefttosolve.com/a/signal-y-observatory">Left to Solve profile</a>.</p>' + pending_archive + grand_archive) + """</section>
 <section id="midpoint-audit">""" + nest("Repository-wide midpoint and proof audit", midpoint_archive) + """</section>
-<section aria-labelledby="research"><h2 id="research">Research and method</h2>""" + nest("Working language, transfer examples and reference", reference_html) + """</section></main>
+<section aria-labelledby="research"><h2 id="research">Research and method</h2>""" + nest("Working language, proofs and Left to Solve", reference_html) + """</section></main>
 <footer><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/README.md">Repository README</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/PENDING.md">Pending ledger</a><!-- README content: """ + readme_blob[:12] + """ --></footer>
 <script>
 (function(){
@@ -444,7 +343,6 @@ page = """<!doctype html>
     try{id=decodeURIComponent(id)}catch(e){return}
     var target=document.getElementById(id)||document.getElementsByName(id)[0];
     if(!target)return;
-    if(target.id==="leaderboard-intake"){var child=target.querySelector("details");if(child)child.open=true}
     for(var el=target;el;el=el.parentElement){if(el.tagName==="DETAILS")el.open=true}
     target.scrollIntoView({block:"start"});
   }
@@ -453,8 +351,7 @@ page = """<!doctype html>
   document.addEventListener("click",function(e){var link=e.target.closest('a[href^="#"]');if(link&&link.hash===location.hash)reveal()});
 })();
 </script></body></html>"""
-# The selected research sections, visible core and complete proof ledgers retain every source link.
-# Other README sections intentionally remain available through the repository link.
+# The README content and complete proof ledgers retain every source link.
 from collections import Counter
 before_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', core + reference_html + pending + midpoint_grand + midpoint_overview))
 after_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', page))
@@ -467,6 +364,7 @@ assert all(f in check.ids for f in check.fragments), set(check.fragments) - chec
 assert check.h1 == 1
 assert "midpoint-audit" in check.ids and "grand-challenges-by-midpoint" in check.ids
 assert check.audio == 0 and not check.audio_sources, "Unexpected audio player"
+assert "leaderboard-intake" not in page and "Top 10" not in page and "top 10" not in page, "Leaderboard display must be absent"
 out = args.preview or root / "docs"
 if args.check:
     assert (out / "index.html").read_bytes() == page.encode("utf-8"), "Pages is stale: regenerate from README.md"
