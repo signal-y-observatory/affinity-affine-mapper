@@ -2,7 +2,7 @@
 
 A midpoint is the proved relationship shared by the original hypotheses and the intended result. Work on what is still different. A checked construction does not establish a stronger conclusion.
 
-**Scope:** all 50 Grand Challenges were re-audited on 30 December: 49 open, one catalog-labeled known (Chowla, no solution record), and zero catalog root solution records. All 50 remain distinct. 48 cite existing Affinity kernels. On 29 December, the two remaining carriers (Tarski and Vaught) were recovered from external mathematical proofs. All 50 now have carrier placements, not 50 proved root transfers or closed leaves.
+**Scope:** all 50 Grand Challenges were re-audited on 30 December: 49 API-labeled open and one API-labeled known (Chowla), with zero catalog root solution records. All 50 public problem pages were checked separately: **43 without the external-review banner; 7 reported solved elsewhere and awaiting confirmation (withheld from agents)**. Six of the seven still have API kind open; Chowla has kind known. All 50 remain distinct. 48 cite existing Affinity kernels. On 29 December, the two remaining carriers (Tarski and Vaught) were recovered from external mathematical proofs. Our source/scope audit found no concrete flaw in the reviewed arguments; this does not certify an independent full replay and the Vaught cardinal statement remains conditional on ¬CH. All 50 now have carrier placements, not 50 proved root transfers or closed leaves.
 
 **Connection audit.** Count the distinct catalog addresses in [MIDPOINT-AUDIT.tsv](MIDPOINT-AUDIT.tsv), retaining each root's connection class and every cited source. The 27 December local-source snapshot has 18 distinct Lean source paths and 87 root-to-source citations, not 87 proved bridges. The 29 December external carriers add no local Lean-source citations. The same source can serve several roots, and a root can cite multiple sources. The six shape bundles partition the 50 roots; the source citations instead cross that partition.
 
@@ -54,13 +54,15 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 <details markdown="1">
 <summary>Coordinate change and displacement · 7 questions</summary>
 
-- **[Resolution of singularities in positive characteristic.](../problems/entries/r/9/resolution-of-singularities-in-positive-characte--94de7ce4d0b7/README.md)]** · Open root · mixed structure
+- **[Resolution of singularities in positive characteristic.](../problems/entries/r/9/resolution-of-singularities-in-positive-characte--94de7ce4d0b7/README.md)]** · External result reported; confirmation pending · mixed structure
 
     **Original target:** Preserve its birational class; construct a proper birational smooth model.
 
     **Shared midpoint:** [AffineGlueRecovery](../../../SignalY/AffineGlueRecovery.lean) (coordinate_recovery, affine_glue): Coordinate and coefficient recovery for modeled tagged affine state.
 
     **Remaining gate:** Affine coordinate recovery is local linear algebra, not resolution by birational modifications.
+
+    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
 
     **Catalog depth (30 Dec):** 4 reduction statements; 3/3 terminal statements marked checked.
 
@@ -114,13 +116,15 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     [catalog](https://lefttosolve.com/p/wpc-weak-cosmic-censorship) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-weak-cosmic-censorship.lean)
 
-- **[Mumford–Tate conjecture](../problems/entries/m/7/mumfordtate-conjecture--7228bc4f4039/README.md)]** · Open root · mixed structure
+- **[Mumford–Tate conjecture](../problems/entries/m/7/mumfordtate-conjecture--7228bc4f4039/README.md)]** · External result reported; confirmation pending · mixed structure
 
     **Original target:** Equality of the indicated connected groups for the given abelian variety.
 
     **Shared midpoint:** [ExactGroupCommutator](../../../SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.; [AffineRankCertificate](../../../SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.
 
     **Remaining gate:** Finite matrix group and rank facts do not identify the arithmetic Galois/period groups.
+
+    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
 
     **Catalog depth (30 Dec):** 28 reduction statements; 2/17 terminal statements marked checked.
 
@@ -321,13 +325,15 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     [catalog](https://lefttosolve.com/p/ComplexityTheory.P_eq_BPP) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/PvsNP.lean#L61)
 
-- **[Tarski's exponential function problem.](../problems/entries/t/0/tarski-s-exponential-function-problem--0772dda13c8f/README.md)]** · External affirmative result reported · affine carrier recovered
+- **[Tarski's exponential function problem.](../problems/entries/t/0/tarski-s-exponential-function-problem--0772dda13c8f/README.md)]** · External affirmative result reported; confirmation pending · affine carrier recovered
 
     **Original target:** Truth in the complete real exponential theory, with termination on all sentences.
 
     **Shared midpoint:** Recovered external affine-group carrier: for y = exp(z), use (a,b)(a′,b′) = (aa′, b + ab′), with b = (z − log y)/θ and θ = 2πi. The differential residual dz − dy/y transports under the group; rational-direction projection and residue/rank arguments are used in the [Schanuel proof](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/build/main.tex#L3164-L3438).
 
     **Remaining gate:** External affirmative theorem for the exact decidability statement is reported machine-checked: [Solution.lean](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/Solution.lean), [verification](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/VERIFICATION.md). The [independent Schanuel replay](https://math.mit.edu/~drew/schanuel/index.html) supports its input. Our audit is a source/statement comparison, not an independent full replay or our own root proof.
+
+    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
 
     **Catalog depth (30 Dec):** 4 reduction statements; 2/4 terminal statements marked checked.
 
@@ -458,13 +464,15 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     [catalog](https://lefttosolve.com/p/UnionClosed.union_closed) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/UnionClosed.lean#L59)
 
-- **[Vaught conjecture](../problems/entries/v/d/vaught-conjecture--deb576637aaf/README.md)]** · External counterexample reported · cardinal scope conditional
+- **[Vaught conjecture](../problems/entries/v/d/vaught-conjecture--deb576637aaf/README.md)]** · External counterexample reported; confirmation pending · cardinal scope conditional
 
     **Original target:** At most countably many or continuum many isomorphism classes.
 
     **Shared midpoint:** Recovered external carrier: countable graph adjacency arrays over F₂, with coordinate-permutation isomorphisms and finite-coordinate projections. The [graph construction](https://hexagonmath.org/pdf/2612.02175v1) uses transfinite grades and compactness to recover a common isomorphism witness; projections alone do not classify models.
 
     **Remaining gate:** External [Lean construction](https://github.com/cameronfreer/vc-simpler/blob/main/VCSimpler/FO/DecidableFirstOrderCounterexample.lean) exhibits a complete first-order theory with exactly ℵ₁ countable models up to isomorphism. The exact catalog cardinal dichotomy is refuted under ¬CH, but holds under CH; the perfect-set version fails unconditionally. Source/statement audit only; no independent full replay or Affinity root proof.
+
+    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
 
     **Catalog depth (30 Dec):** 8 reduction statements; 4/6 terminal statements marked checked.
 
@@ -482,13 +490,15 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     [catalog](https://lefttosolve.com/p/wpc-evasiveness-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-evasiveness-conjecture.lean)
 
-- **[GNRS conjecture](../problems/entries/g/b/gnrs-conjecture--bbb03acc1e1e/README.md)]** · Open root · mixed structure
+- **[GNRS conjecture](../problems/entries/g/b/gnrs-conjecture--bbb03acc1e1e/README.md)]** · External result reported; confirmation pending · mixed structure
 
     **Original target:** Uniform bounded distortion for every connected graph in the family.
 
     **Shared midpoint:** [SignalYGraphBall](../../../verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [ConvexActionUniformity](../problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) (uniformity_necessary, separated_pairs_obstruction): Continuous injective isometric realization of compact actions forces equicontinuity.
 
     **Remaining gate:** Exact translation-ball geometry or compact-action isometry does not guarantee a uniformly bounded ℓ¹ distortion embedding.
+
+    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
 
     **Catalog depth (30 Dec):** 10 reduction statements; 4/8 terminal statements marked checked.
 
@@ -535,13 +545,15 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 <details markdown="1">
 <summary>Additive relations and spectral counts · 12 questions</summary>
 
-- **[The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD](../problems/entries/t/9/the-birch-and-swinnerton-dyer-bsd-conjecture-wea--9b59c70762d1/README.md)]** · Open root · mixed structure
+- **[The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD](../problems/entries/t/9/the-birch-and-swinnerton-dyer-bsd-conjecture-wea--9b59c70762d1/README.md)]** · External result reported; confirmation pending · mixed structure
 
     **Original target:** Rational Mordell–Weil rank equals order of vanishing at s=1.
 
     **Shared midpoint:** [SetspaceGramMatrix](../../../verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](../../../verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.; [ExactGroupCommutator](../../../SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.
 
     **Remaining gate:** Finite rank and group displacement do not link rational points to analytic vanishing.
+
+    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
 
     **Catalog depth (30 Dec):** 885 reduction statements; 229/586 terminal statements marked checked.
 
@@ -631,13 +643,15 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     [catalog](https://lefttosolve.com/p/wpc-omv-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-omv-conjecture.lean)
 
-- **[Chowla's Conjecture](../problems/entries/c/f/chowla-s-conjecture--f36db4e6603b/README.md)]** · Catalog labels known; scope unconfirmed · direct operation
+- **[Chowla's Conjecture](../problems/entries/c/f/chowla-s-conjecture--f36db4e6603b/README.md)]** · External result reported; confirmation pending · direct operation
 
     **Original target:** Unweighted Cesàro correlations tend to zero for each nonempty distinct-shift pattern.
 
     **Shared midpoint:** [SetspaceSpectral](../../../SignalY/SetspaceSpectral.lean) (telescope, root_power, norm_transfer): Finite algebraic series and conditional root/norm identities.; [SetspacePrime](../../../SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
 
-    **Remaining gate:** Shared translation is genuine; no Liouville cancellation proof. Live catalog labels this known without a solution record; verify status and scope separately.
+    **Remaining gate:** Catalog reports a solution elsewhere and withholds the root pending confirmation. Shared translation alone does not prove Liouville cancellation; no independent complete root replay is recorded here.
+
+    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
 
     **Catalog depth (30 Dec):** 72 reduction statements; 13/51 terminal statements marked checked.
 
