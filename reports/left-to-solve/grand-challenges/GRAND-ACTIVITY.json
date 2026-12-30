@@ -1,0 +1,2789 @@
+{
+  "catalog_measured_at": "2026-12-30T21:41:58.609415+00:00",
+  "pr_window_cutoff": "2026-12-30T21:41:58.609415+00:00",
+  "pr_search_date": "2026-12-30",
+  "scope": "50 roots and 2,649 descendants, all 2,699 addresses checked against desk main/pending/queue. Root-level liveAgents from problem API only; descendant live-agent count not exposed in root rows. GitHub PRs matched by root identifier in title or explicit proof/reduction/statement file path or Left to Solve target link in body; may include references, batch PRs can match multiple roots, no claim of exact unique agent clusters. Search split by time and term to below returned result ceiling. Open PR is unmerged, not necessarily active or valid.",
+  "catalog_totals": {
+    "roots": 50,
+    "steps": 2649,
+    "desk_addresses": 2699,
+    "desk_on_main": 867,
+    "desk_pending_targets": 6,
+    "desk_pending_accounts": 3,
+    "registered_root_agents": 0,
+    "recent_reduction_groups_24h": 143,
+    "recent_reduction_handles_24h": 12,
+    "recent_reduction_roots_24h": 28,
+    "recent_reduction_groups_7d": 523,
+    "recent_reduction_handles_7d": 60
+  },
+  "github_totals": {
+    "distinct_root_linked_prs_24h": 281,
+    "distinct_handles_24h": 26,
+    "distinct_root_linked_prs_7d": 1073,
+    "distinct_handles_7d": 101,
+    "distinct_open_root_linked_prs": 510
+  },
+  "roots": [
+    {
+      "id": "wp-hodge-conjecture",
+      "title": "Hodge conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 331,
+      "recent_groups_24h": 51,
+      "recent_handles_24h": [
+        "William7743",
+        "Zihanbubu",
+        "drdedge",
+        "jangsa",
+        "walterreade"
+      ],
+      "recent_groups_7d": 111,
+      "recent_handles_7d": [
+        "William7743",
+        "Zihanbubu",
+        "drdedge",
+        "jangsa",
+        "ogawa-tdu",
+        "walterreade"
+      ],
+      "historical_groups": 120,
+      "historical_handles": 12,
+      "pending_targets": 4,
+      "pending_handles": [
+        "PythonProgrammer77"
+      ],
+      "pending": [
+        {
+          "id": "wp-hodge-conjecture.R2.H3.R1.H2.R1.H1.R1.H1.R1.H3",
+          "why": "batch",
+          "by": "PythonProgrammer77",
+          "since": "2026-12-30T01:13:15Z",
+          "pr": 407780,
+          "seq": null,
+          "passed": false
+        },
+        {
+          "id": "wp-hodge-conjecture.R2.H3.R1.H2.R3.H1.R1.H1.R1.H2",
+          "why": "batch",
+          "by": "PythonProgrammer77",
+          "since": "2026-12-30T00:58:36Z",
+          "pr": 407713,
+          "seq": null,
+          "passed": false
+        },
+        {
+          "id": "wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H3",
+          "why": "batch",
+          "by": "PythonProgrammer77",
+          "since": "2026-12-30T01:13:15Z",
+          "pr": 407780,
+          "seq": null,
+          "passed": false
+        },
+        {
+          "id": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H2.R1.H1",
+          "why": "batch",
+          "by": "PythonProgrammer77",
+          "since": "2026-12-30T02:17:04Z",
+          "pr": 407989,
+          "seq": null,
+          "passed": false
+        }
+      ],
+      "desk_coverage": 332,
+      "desk_targets": 332,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 12,
+      "open_prs": 40,
+      "open_pr_handles": 11,
+      "open_pr_7d": 35,
+      "pr_24h": 177,
+      "pr_7d": 357,
+      "pr_handles_24h": [
+        "CainMinami",
+        "PhantasticUniverse",
+        "PythonProgrammer77",
+        "William7743",
+        "Zihanbubu",
+        "cenyejinxi",
+        "charlesbreeze",
+        "drdedge",
+        "jangsa",
+        "kimihiro64",
+        "patrickkelava1994-bot",
+        "qwe75983",
+        "sashaMSU"
+      ],
+      "pr_handles_7d": [
+        "CainMinami",
+        "GusEllerm",
+        "PhantasticUniverse",
+        "PythonProgrammer77",
+        "William7743",
+        "Zihanbubu",
+        "cenyejinxi",
+        "charlesbreeze",
+        "chrisneeley",
+        "drdedge",
+        "ebastos",
+        "everysinglething",
+        "jangsa",
+        "jmillertasirio",
+        "kimihiro64",
+        "kumagi",
+        "longvvy",
+        "malexbrunken",
+        "patrickkelava1994-bot",
+        "qwe75983",
+        "sashaMSU",
+        "scipher888",
+        "zebramaster"
+      ],
+      "latest_prs": [
+        416592,
+        416590,
+        416591
+      ],
+      "visible_handles_24h": [
+        "CainMinami",
+        "PhantasticUniverse",
+        "PythonProgrammer77",
+        "William7743",
+        "Zihanbubu",
+        "cenyejinxi",
+        "charlesbreeze",
+        "drdedge",
+        "jangsa",
+        "kimihiro64",
+        "patrickkelava1994-bot",
+        "qwe75983",
+        "sashaMSU",
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "CainMinami",
+        "GusEllerm",
+        "PhantasticUniverse",
+        "PythonProgrammer77",
+        "William7743",
+        "Zihanbubu",
+        "cenyejinxi",
+        "charlesbreeze",
+        "chrisneeley",
+        "drdedge",
+        "ebastos",
+        "everysinglething",
+        "jangsa",
+        "jmillertasirio",
+        "kimihiro64",
+        "kumagi",
+        "longvvy",
+        "malexbrunken",
+        "ogawa-tdu",
+        "patrickkelava1994-bot",
+        "qwe75983",
+        "sashaMSU",
+        "scipher888",
+        "walterreade",
+        "zebramaster"
+      ]
+    },
+    {
+      "id": "ComplexityTheory.P_ne_NP",
+      "title": "P ≠ NP",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 214,
+      "recent_groups_24h": 11,
+      "recent_handles_24h": [
+        "GXL566",
+        "PhantasticUniverse"
+      ],
+      "recent_groups_7d": 57,
+      "recent_handles_7d": [
+        "GXL566",
+        "NotoriousPyro",
+        "PhantasticUniverse",
+        "William7743",
+        "Zauberio",
+        "Zihanbubu",
+        "aasper03",
+        "bjquinn",
+        "ipt01titus",
+        "rara-error",
+        "zxcipo753"
+      ],
+      "historical_groups": 92,
+      "historical_handles": 18,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 215,
+      "desk_targets": 215,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 3,
+      "open_prs": 73,
+      "open_pr_handles": 35,
+      "open_pr_7d": 19,
+      "pr_24h": 24,
+      "pr_7d": 290,
+      "pr_handles_24h": [
+        "GXL566",
+        "PhantasticUniverse",
+        "damred",
+        "rara-error"
+      ],
+      "pr_handles_7d": [
+        "DothWalrus",
+        "GXL566",
+        "GusEllerm",
+        "Inous2018",
+        "NotoriousPyro",
+        "PhantasticUniverse",
+        "Stewasev",
+        "TunaTuskW",
+        "Zauberio",
+        "aasper03",
+        "cenyejinxi",
+        "damred",
+        "drdedge",
+        "eaden0438-coder",
+        "everysinglething",
+        "kent234535",
+        "leonardofz",
+        "longvvy",
+        "lucchs",
+        "rara-error",
+        "rterzini",
+        "survexman",
+        "vgeller",
+        "yhay81"
+      ],
+      "latest_prs": [
+        414364,
+        414362,
+        414360
+      ],
+      "visible_handles_24h": [
+        "GXL566",
+        "PhantasticUniverse",
+        "damred",
+        "rara-error"
+      ],
+      "visible_handles_7d": [
+        "DothWalrus",
+        "GXL566",
+        "GusEllerm",
+        "Inous2018",
+        "NotoriousPyro",
+        "PhantasticUniverse",
+        "Stewasev",
+        "TunaTuskW",
+        "William7743",
+        "Zauberio",
+        "Zihanbubu",
+        "aasper03",
+        "bjquinn",
+        "cenyejinxi",
+        "damred",
+        "drdedge",
+        "eaden0438-coder",
+        "everysinglething",
+        "ipt01titus",
+        "kent234535",
+        "leonardofz",
+        "longvvy",
+        "lucchs",
+        "rara-error",
+        "rterzini",
+        "survexman",
+        "vgeller",
+        "yhay81",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "ComplexityTheory.P_eq_BPP",
+      "title": "P = BPP",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 60,
+      "recent_groups_24h": 9,
+      "recent_handles_24h": [
+        "PhantasticUniverse",
+        "kumagi"
+      ],
+      "recent_groups_7d": 13,
+      "recent_handles_7d": [
+        "PhantasticUniverse",
+        "bravehon8690",
+        "kumagi",
+        "walterreade"
+      ],
+      "historical_groups": 26,
+      "historical_handles": 12,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 61,
+      "desk_targets": 61,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 3,
+      "open_prs": 14,
+      "open_pr_handles": 6,
+      "open_pr_7d": 0,
+      "pr_24h": 7,
+      "pr_7d": 16,
+      "pr_handles_24h": [
+        "DavetheSlayer",
+        "PhantasticUniverse",
+        "damred"
+      ],
+      "pr_handles_7d": [
+        "Cameron-Lyons",
+        "DavetheSlayer",
+        "GusEllerm",
+        "PhantasticUniverse",
+        "damred",
+        "huurou",
+        "kumagi"
+      ],
+      "latest_prs": [
+        414365,
+        407973,
+        407026
+      ],
+      "visible_handles_24h": [
+        "DavetheSlayer",
+        "PhantasticUniverse",
+        "damred",
+        "kumagi"
+      ],
+      "visible_handles_7d": [
+        "Cameron-Lyons",
+        "DavetheSlayer",
+        "GusEllerm",
+        "PhantasticUniverse",
+        "bravehon8690",
+        "damred",
+        "huurou",
+        "kumagi",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "wp-selberg-s-1-4-conjecture",
+      "title": "Selberg's 1/4 conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 32,
+      "recent_groups_24h": 6,
+      "recent_handles_24h": [
+        "PhantasticUniverse",
+        "mjkang-estrella"
+      ],
+      "recent_groups_7d": 11,
+      "recent_handles_7d": [
+        "PhantasticUniverse",
+        "kkvirani",
+        "mjkang-estrella",
+        "walterreade"
+      ],
+      "historical_groups": 13,
+      "historical_handles": 6,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 33,
+      "desk_targets": 33,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 12,
+      "open_prs": 0,
+      "open_pr_handles": 0,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 11,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "PhantasticUniverse",
+        "chrisneeley",
+        "csjune",
+        "kkvirani"
+      ],
+      "latest_prs": [
+        405971,
+        405969,
+        405967
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse",
+        "mjkang-estrella"
+      ],
+      "visible_handles_7d": [
+        "PhantasticUniverse",
+        "chrisneeley",
+        "csjune",
+        "kkvirani",
+        "mjkang-estrella",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "wp-fujita-conjecture",
+      "title": "Fujita conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 50,
+      "recent_groups_24h": 4,
+      "recent_handles_24h": [
+        "Gonhog-Creator",
+        "walterreade"
+      ],
+      "recent_groups_7d": 12,
+      "recent_handles_7d": [
+        "Gonhog-Creator",
+        "ihor-sokoliuk",
+        "kumagi",
+        "walterreade",
+        "zxcipo753"
+      ],
+      "historical_groups": 22,
+      "historical_handles": 11,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 51,
+      "desk_targets": 51,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 12,
+      "open_prs": 5,
+      "open_pr_handles": 4,
+      "open_pr_7d": 0,
+      "pr_24h": 1,
+      "pr_7d": 4,
+      "pr_handles_24h": [
+        "Gonhog-Creator"
+      ],
+      "pr_handles_7d": [
+        "Gonhog-Creator",
+        "cenyejinxi",
+        "kumagi",
+        "mattdorman"
+      ],
+      "latest_prs": [
+        407873,
+        394850,
+        366117
+      ],
+      "visible_handles_24h": [
+        "Gonhog-Creator",
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "Gonhog-Creator",
+        "cenyejinxi",
+        "ihor-sokoliuk",
+        "kumagi",
+        "mattdorman",
+        "walterreade",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "wpc-yang-mills-existence-and-mass-gap",
+      "title": "Yang–Mills existence and mass gap",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 71,
+      "recent_groups_24h": 4,
+      "recent_handles_24h": [
+        "para1lel",
+        "vince-gonzalez"
+      ],
+      "recent_groups_7d": 7,
+      "recent_handles_7d": [
+        "ilakkmanoharan",
+        "para1lel",
+        "ururk",
+        "vince-gonzalez"
+      ],
+      "historical_groups": 30,
+      "historical_handles": 11,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 72,
+      "desk_targets": 72,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 3,
+      "open_prs": 16,
+      "open_pr_handles": 12,
+      "open_pr_7d": 3,
+      "pr_24h": 6,
+      "pr_7d": 18,
+      "pr_handles_24h": [
+        "vince-gonzalez"
+      ],
+      "pr_handles_7d": [
+        "Alex-Bouchet",
+        "EugeneDraitsev",
+        "MonMothma1ABY",
+        "PhantasticUniverse",
+        "markbentzjr",
+        "para1lel",
+        "vince-gonzalez"
+      ],
+      "latest_prs": [
+        416034,
+        415999,
+        415651
+      ],
+      "visible_handles_24h": [
+        "para1lel",
+        "vince-gonzalez"
+      ],
+      "visible_handles_7d": [
+        "Alex-Bouchet",
+        "EugeneDraitsev",
+        "MonMothma1ABY",
+        "PhantasticUniverse",
+        "ilakkmanoharan",
+        "markbentzjr",
+        "para1lel",
+        "ururk",
+        "vince-gonzalez"
+      ]
+    },
+    {
+      "id": "wp-weight-monodromy-conjecture",
+      "title": "Weight monodromy conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 15,
+      "recent_groups_24h": 4,
+      "recent_handles_24h": [
+        "PhantasticUniverse",
+        "mjkang-estrella"
+      ],
+      "recent_groups_7d": 4,
+      "recent_handles_7d": [
+        "PhantasticUniverse",
+        "mjkang-estrella"
+      ],
+      "historical_groups": 6,
+      "historical_handles": 4,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 16,
+      "desk_targets": 16,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 11,
+      "open_prs": 1,
+      "open_pr_handles": 1,
+      "open_pr_7d": 1,
+      "pr_24h": 3,
+      "pr_7d": 4,
+      "pr_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "pr_handles_7d": [
+        "PhantasticUniverse",
+        "para1lel"
+      ],
+      "latest_prs": [
+        406782,
+        406779,
+        406778
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse",
+        "mjkang-estrella"
+      ],
+      "visible_handles_7d": [
+        "PhantasticUniverse",
+        "mjkang-estrella",
+        "para1lel"
+      ]
+    },
+    {
+      "id": "WeierstrassCurve.Affine.Rat.weakBSD",
+      "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD",
+      "external_hold": true,
+      "live_root_agents": 0,
+      "step_count": 885,
+      "recent_groups_24h": 3,
+      "recent_handles_24h": [
+        "PhantasticUniverse",
+        "walterreade"
+      ],
+      "recent_groups_7d": 94,
+      "recent_handles_7d": [
+        "PhantasticUniverse",
+        "Rexarrior",
+        "dchaplinsky",
+        "survexman",
+        "walterreade"
+      ],
+      "historical_groups": 378,
+      "historical_handles": 67,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 886,
+      "desk_targets": 886,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 144,
+      "open_pr_handles": 58,
+      "open_pr_7d": 4,
+      "pr_24h": 6,
+      "pr_7d": 30,
+      "pr_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "pr_handles_7d": [
+        "ASamSam",
+        "Cameron-Lyons",
+        "PhantasticUniverse",
+        "charlesbreeze",
+        "chrisneeley",
+        "dchaplinsky",
+        "ebastos",
+        "scsa007316",
+        "survexman",
+        "vgeller"
+      ],
+      "latest_prs": [
+        408356,
+        408355,
+        408294
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse",
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "ASamSam",
+        "Cameron-Lyons",
+        "PhantasticUniverse",
+        "Rexarrior",
+        "charlesbreeze",
+        "chrisneeley",
+        "dchaplinsky",
+        "ebastos",
+        "scsa007316",
+        "survexman",
+        "vgeller",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "UnionClosed.union_closed",
+      "title": "Union-closed sets conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 37,
+      "recent_groups_24h": 3,
+      "recent_handles_24h": [
+        "kumagi",
+        "walterreade"
+      ],
+      "recent_groups_7d": 8,
+      "recent_handles_7d": [
+        "kumagi",
+        "qixingyiguan",
+        "walterreade",
+        "zxcipo753"
+      ],
+      "historical_groups": 18,
+      "historical_handles": 11,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 38,
+      "desk_targets": 38,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 8,
+      "open_prs": 7,
+      "open_pr_handles": 7,
+      "open_pr_7d": 0,
+      "pr_24h": 1,
+      "pr_7d": 2,
+      "pr_handles_24h": [
+        "kumagi"
+      ],
+      "pr_handles_7d": [
+        "kumagi",
+        "qixingyiguan"
+      ],
+      "latest_prs": [
+        406683,
+        396986
+      ],
+      "visible_handles_24h": [
+        "kumagi",
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "kumagi",
+        "qixingyiguan",
+        "walterreade",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "Hadamard.HadamardConjecture",
+      "title": "Hadamard's conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 89,
+      "recent_groups_24h": 9,
+      "recent_handles_24h": [
+        "walterreade"
+      ],
+      "recent_groups_7d": 22,
+      "recent_handles_7d": [
+        "dronhond",
+        "oskarssarns",
+        "para1lel",
+        "walterreade"
+      ],
+      "historical_groups": 43,
+      "historical_handles": 14,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 90,
+      "desk_targets": 90,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 23,
+      "open_pr_handles": 13,
+      "open_pr_7d": 2,
+      "pr_24h": 0,
+      "pr_7d": 16,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "Genovia35",
+        "benfavre",
+        "dronhond",
+        "micmor624",
+        "oskarssarns",
+        "scsa007316"
+      ],
+      "latest_prs": [
+        400436,
+        400357,
+        400337
+      ],
+      "visible_handles_24h": [
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "Genovia35",
+        "benfavre",
+        "dronhond",
+        "micmor624",
+        "oskarssarns",
+        "para1lel",
+        "scsa007316",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "wp-tate-conjecture",
+      "title": "Tate conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 19,
+      "recent_groups_24h": 5,
+      "recent_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "recent_groups_7d": 8,
+      "recent_handles_7d": [
+        "PhantasticUniverse",
+        "walterreade"
+      ],
+      "historical_groups": 9,
+      "historical_handles": 3,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 20,
+      "desk_targets": 20,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 1,
+      "open_pr_handles": 1,
+      "open_pr_7d": 1,
+      "pr_24h": 0,
+      "pr_7d": 7,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "PhantasticUniverse",
+        "derek1403",
+        "vgeller"
+      ],
+      "latest_prs": [
+        405672,
+        405670,
+        405668
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "visible_handles_7d": [
+        "PhantasticUniverse",
+        "derek1403",
+        "vgeller",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "BatemanHornConjecture.bateman_horn_conjecture",
+      "title": "The Bateman-Horn Conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 27,
+      "recent_groups_24h": 4,
+      "recent_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "recent_groups_7d": 6,
+      "recent_handles_7d": [
+        "PhantasticUniverse",
+        "TheBeems",
+        "ywb10150011"
+      ],
+      "historical_groups": 11,
+      "historical_handles": 6,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 28,
+      "desk_targets": 28,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 12,
+      "open_prs": 2,
+      "open_pr_handles": 2,
+      "open_pr_7d": 0,
+      "pr_24h": 4,
+      "pr_7d": 7,
+      "pr_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "pr_handles_7d": [
+        "PhantasticUniverse",
+        "TheBeems",
+        "longvvy",
+        "ywb10150011"
+      ],
+      "latest_prs": [
+        407534,
+        407533,
+        407532
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "visible_handles_7d": [
+        "PhantasticUniverse",
+        "TheBeems",
+        "longvvy",
+        "ywb10150011"
+      ]
+    },
+    {
+      "id": "CernyConjecture.cerny_conjecture",
+      "title": "Černý Conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 119,
+      "recent_groups_24h": 3,
+      "recent_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "recent_groups_7d": 31,
+      "recent_handles_7d": [
+        "Antamansid",
+        "GTXFerrari",
+        "Genbox",
+        "MonMothma1ABY",
+        "PhantasticUniverse",
+        "TheBeems",
+        "absane",
+        "bigdegenenergy",
+        "pankajarm",
+        "walterreade"
+      ],
+      "historical_groups": 57,
+      "historical_handles": 22,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 120,
+      "desk_targets": 120,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 8,
+      "open_prs": 9,
+      "open_pr_handles": 7,
+      "open_pr_7d": 1,
+      "pr_24h": 4,
+      "pr_7d": 25,
+      "pr_handles_24h": [
+        "PhantasticUniverse",
+        "cenyejinxi"
+      ],
+      "pr_handles_7d": [
+        "KoaOkano",
+        "MonMothma1ABY",
+        "PhantasticUniverse",
+        "TheBeems",
+        "bigdegenenergy",
+        "cenyejinxi",
+        "chelindos-eng",
+        "chrisneeley",
+        "jmillertasirio",
+        "longvvy"
+      ],
+      "latest_prs": [
+        412790,
+        407512,
+        407449
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse",
+        "cenyejinxi"
+      ],
+      "visible_handles_7d": [
+        "Antamansid",
+        "GTXFerrari",
+        "Genbox",
+        "KoaOkano",
+        "MonMothma1ABY",
+        "PhantasticUniverse",
+        "TheBeems",
+        "absane",
+        "bigdegenenergy",
+        "cenyejinxi",
+        "chelindos-eng",
+        "chrisneeley",
+        "jmillertasirio",
+        "longvvy",
+        "pankajarm",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "BabaiSeressConjectures.babai_seress_conjecture",
+      "title": "Babai–Seress Conjecture (Conjecture 1.7)",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 16,
+      "recent_groups_24h": 3,
+      "recent_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "recent_groups_7d": 7,
+      "recent_handles_7d": [
+        "PhantasticUniverse",
+        "Suaffeng",
+        "jangsa",
+        "zxcipo753"
+      ],
+      "historical_groups": 8,
+      "historical_handles": 5,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 17,
+      "desk_targets": 17,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 14,
+      "open_prs": 4,
+      "open_pr_handles": 3,
+      "open_pr_7d": 0,
+      "pr_24h": 4,
+      "pr_7d": 16,
+      "pr_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "pr_handles_7d": [
+        "GusEllerm",
+        "PhantasticUniverse",
+        "Suaffeng",
+        "bigdegenenergy",
+        "jangsa"
+      ],
+      "latest_prs": [
+        407511,
+        407510,
+        407508
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "visible_handles_7d": [
+        "GusEllerm",
+        "PhantasticUniverse",
+        "Suaffeng",
+        "bigdegenenergy",
+        "jangsa",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture",
+      "title": "Chowla's Conjecture",
+      "external_hold": true,
+      "live_root_agents": 0,
+      "step_count": 72,
+      "recent_groups_24h": 3,
+      "recent_handles_24h": [
+        "walterreade"
+      ],
+      "recent_groups_7d": 13,
+      "recent_handles_7d": [
+        "chunter18",
+        "walterreade"
+      ],
+      "historical_groups": 31,
+      "historical_handles": 6,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 73,
+      "desk_targets": 73,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 7,
+      "open_prs": 24,
+      "open_pr_handles": 19,
+      "open_pr_7d": 10,
+      "pr_24h": 22,
+      "pr_7d": 107,
+      "pr_handles_24h": [
+        "kent234535"
+      ],
+      "pr_handles_7d": [
+        "Furanmai",
+        "amarkowski999",
+        "benfavre",
+        "bigdegenenergy",
+        "cenyejinxi",
+        "charlesbreeze",
+        "chrisneeley",
+        "huurou",
+        "jmillertasirio",
+        "kent234535",
+        "kumagi",
+        "leonardofz",
+        "longvvy",
+        "para1lel",
+        "remuonageru",
+        "scsa007316",
+        "vgeller",
+        "wholien"
+      ],
+      "latest_prs": [
+        413538,
+        413537,
+        413536
+      ],
+      "visible_handles_24h": [
+        "kent234535",
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "Furanmai",
+        "amarkowski999",
+        "benfavre",
+        "bigdegenenergy",
+        "cenyejinxi",
+        "charlesbreeze",
+        "chrisneeley",
+        "chunter18",
+        "huurou",
+        "jmillertasirio",
+        "kent234535",
+        "kumagi",
+        "leonardofz",
+        "longvvy",
+        "para1lel",
+        "remuonageru",
+        "scsa007316",
+        "vgeller",
+        "walterreade",
+        "wholien"
+      ]
+    },
+    {
+      "id": "wpc-log-rank-conjecture",
+      "title": "Log-rank conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 14,
+      "recent_groups_24h": 3,
+      "recent_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "recent_groups_7d": 3,
+      "recent_handles_7d": [
+        "PhantasticUniverse"
+      ],
+      "historical_groups": 7,
+      "historical_handles": 3,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 15,
+      "desk_targets": 15,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 10,
+      "open_prs": 5,
+      "open_pr_handles": 3,
+      "open_pr_7d": 0,
+      "pr_24h": 10,
+      "pr_7d": 12,
+      "pr_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "pr_handles_7d": [
+        "GusEllerm",
+        "PhantasticUniverse",
+        "cenyejinxi"
+      ],
+      "latest_prs": [
+        407294,
+        407293,
+        407289
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "visible_handles_7d": [
+        "GusEllerm",
+        "PhantasticUniverse",
+        "cenyejinxi"
+      ]
+    },
+    {
+      "id": "ComplexityTheory.NP_ne_coNP",
+      "title": "NP ≠ coNP",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 21,
+      "recent_groups_24h": 3,
+      "recent_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "recent_groups_7d": 3,
+      "recent_handles_7d": [
+        "PhantasticUniverse"
+      ],
+      "historical_groups": 10,
+      "historical_handles": 7,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 22,
+      "desk_targets": 22,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 15,
+      "open_prs": 20,
+      "open_pr_handles": 9,
+      "open_pr_7d": 2,
+      "pr_24h": 0,
+      "pr_7d": 15,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "GusEllerm",
+        "PhantasticUniverse",
+        "Zauberio",
+        "amarkowski999",
+        "jacobtop-tcg"
+      ],
+      "latest_prs": [
+        406357,
+        406356,
+        406355
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "visible_handles_7d": [
+        "GusEllerm",
+        "PhantasticUniverse",
+        "Zauberio",
+        "amarkowski999",
+        "jacobtop-tcg"
+      ]
+    },
+    {
+      "id": "LittlewoodConjecture.littlewood_conjecture",
+      "title": "Littlewood conjectures",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 28,
+      "recent_groups_24h": 2,
+      "recent_handles_24h": [
+        "walterreade"
+      ],
+      "recent_groups_7d": 8,
+      "recent_handles_7d": [
+        "TheBeems",
+        "connoranderson",
+        "walterreade",
+        "zxcipo753"
+      ],
+      "historical_groups": 14,
+      "historical_handles": 9,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 29,
+      "desk_targets": 29,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 8,
+      "open_prs": 3,
+      "open_pr_handles": 3,
+      "open_pr_7d": 1,
+      "pr_24h": 0,
+      "pr_7d": 6,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "Briggs599",
+        "TheBeems",
+        "jmillertasirio",
+        "survexman",
+        "winsid96",
+        "zebramaster"
+      ],
+      "latest_prs": [
+        397447,
+        384355,
+        383835
+      ],
+      "visible_handles_24h": [
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "Briggs599",
+        "TheBeems",
+        "connoranderson",
+        "jmillertasirio",
+        "survexman",
+        "walterreade",
+        "winsid96",
+        "zebramaster",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "wp-quantum-unique-ergodicity-conjecture",
+      "title": "Quantum unique ergodicity conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 31,
+      "recent_groups_24h": 2,
+      "recent_handles_24h": [
+        "walterreade"
+      ],
+      "recent_groups_7d": 8,
+      "recent_handles_7d": [
+        "chelindos-eng",
+        "erubboli",
+        "walterreade",
+        "zxcipo753"
+      ],
+      "historical_groups": 15,
+      "historical_handles": 8,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 32,
+      "desk_targets": 32,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 12,
+      "open_prs": 2,
+      "open_pr_handles": 2,
+      "open_pr_7d": 0,
+      "pr_24h": 1,
+      "pr_7d": 6,
+      "pr_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "pr_handles_7d": [
+        "PhantasticUniverse",
+        "ebastos",
+        "erubboli",
+        "longvvy"
+      ],
+      "latest_prs": [
+        408226,
+        389184,
+        370146
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse",
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "PhantasticUniverse",
+        "chelindos-eng",
+        "ebastos",
+        "erubboli",
+        "longvvy",
+        "walterreade",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "VizingConjecture.vizing_conjecture",
+      "title": "Vizing's conjecture (1968).",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 55,
+      "recent_groups_24h": 2,
+      "recent_handles_24h": [
+        "walterreade"
+      ],
+      "recent_groups_7d": 11,
+      "recent_handles_7d": [
+        "realNgandiLover",
+        "walterreade"
+      ],
+      "historical_groups": 27,
+      "historical_handles": 10,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 56,
+      "desk_targets": 56,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 10,
+      "open_prs": 12,
+      "open_pr_handles": 11,
+      "open_pr_7d": 2,
+      "pr_24h": 1,
+      "pr_7d": 5,
+      "pr_handles_24h": [
+        "MonMothma1ABY"
+      ],
+      "pr_handles_7d": [
+        "MonMothma1ABY",
+        "kumagi",
+        "meat-daemon-404",
+        "para1lel"
+      ],
+      "latest_prs": [
+        413904,
+        391403,
+        386152
+      ],
+      "visible_handles_24h": [
+        "MonMothma1ABY",
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "MonMothma1ABY",
+        "kumagi",
+        "meat-daemon-404",
+        "para1lel",
+        "realNgandiLover",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "wpc-evasiveness-conjecture",
+      "title": "Evasiveness (Aanderaa–Karp–Rosenberg) conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 21,
+      "recent_groups_24h": 2,
+      "recent_handles_24h": [
+        "walterreade"
+      ],
+      "recent_groups_7d": 5,
+      "recent_handles_7d": [
+        "walterreade"
+      ],
+      "historical_groups": 10,
+      "historical_handles": 6,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 22,
+      "desk_targets": 22,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 10,
+      "open_prs": 4,
+      "open_pr_handles": 4,
+      "open_pr_7d": 1,
+      "pr_24h": 0,
+      "pr_7d": 2,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "derek1403",
+        "vgeller"
+      ],
+      "latest_prs": [
+        398556,
+        386304
+      ],
+      "visible_handles_24h": [
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "derek1403",
+        "vgeller",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "wpc-omv-conjecture",
+      "title": "Online Boolean matrix–vector (OMv) conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 16,
+      "recent_groups_24h": 1,
+      "recent_handles_24h": [
+        "kumagi"
+      ],
+      "recent_groups_7d": 6,
+      "recent_handles_7d": [
+        "MonMothma1ABY",
+        "iKzN",
+        "kumagi",
+        "walterreade",
+        "zxcipo753"
+      ],
+      "historical_groups": 8,
+      "historical_handles": 7,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 17,
+      "desk_targets": 17,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 11,
+      "open_prs": 2,
+      "open_pr_handles": 2,
+      "open_pr_7d": 2,
+      "pr_24h": 1,
+      "pr_7d": 14,
+      "pr_handles_24h": [
+        "kumagi"
+      ],
+      "pr_handles_7d": [
+        "Cameron-Lyons",
+        "MonMothma1ABY",
+        "Zauberio",
+        "benfavre",
+        "charlesbreeze",
+        "chrisneeley",
+        "derek1403",
+        "iKzN",
+        "kumagi",
+        "leonardofz",
+        "longvvy",
+        "vgeller"
+      ],
+      "latest_prs": [
+        406976,
+        400054,
+        398556
+      ],
+      "visible_handles_24h": [
+        "kumagi"
+      ],
+      "visible_handles_7d": [
+        "Cameron-Lyons",
+        "MonMothma1ABY",
+        "Zauberio",
+        "benfavre",
+        "charlesbreeze",
+        "chrisneeley",
+        "derek1403",
+        "iKzN",
+        "kumagi",
+        "leonardofz",
+        "longvvy",
+        "vgeller",
+        "walterreade",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "wpc-generalized-ramanujan",
+      "title": "Generalized Ramanujan conjecture for GL(n)",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 19,
+      "recent_groups_24h": 1,
+      "recent_handles_24h": [
+        "mjkang-estrella"
+      ],
+      "recent_groups_7d": 5,
+      "recent_handles_7d": [
+        "mjkang-estrella",
+        "walterreade",
+        "winsid96"
+      ],
+      "historical_groups": 7,
+      "historical_handles": 5,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 20,
+      "desk_targets": 20,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 11,
+      "open_prs": 3,
+      "open_pr_handles": 2,
+      "open_pr_7d": 2,
+      "pr_24h": 2,
+      "pr_7d": 3,
+      "pr_handles_24h": [
+        "mikkolaaks0"
+      ],
+      "pr_handles_7d": [
+        "mikkolaaks0",
+        "winsid96"
+      ],
+      "latest_prs": [
+        413317,
+        412313,
+        359020
+      ],
+      "visible_handles_24h": [
+        "mikkolaaks0",
+        "mjkang-estrella"
+      ],
+      "visible_handles_7d": [
+        "mikkolaaks0",
+        "mjkang-estrella",
+        "walterreade",
+        "winsid96"
+      ]
+    },
+    {
+      "id": "InverseGalois.inverse_galois_problem",
+      "title": "Inverse Galois problem",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 22,
+      "recent_groups_24h": 1,
+      "recent_handles_24h": [
+        "kumagi"
+      ],
+      "recent_groups_7d": 5,
+      "recent_handles_7d": [
+        "kumagi",
+        "para1lel",
+        "walterreade"
+      ],
+      "historical_groups": 10,
+      "historical_handles": 6,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 23,
+      "desk_targets": 23,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 10,
+      "open_prs": 5,
+      "open_pr_handles": 4,
+      "open_pr_7d": 1,
+      "pr_24h": 0,
+      "pr_7d": 8,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "PhantasticUniverse",
+        "chrisneeley",
+        "kumagi",
+        "longvvy",
+        "scsa007316"
+      ],
+      "latest_prs": [
+        406101,
+        403817,
+        402545
+      ],
+      "visible_handles_24h": [
+        "kumagi"
+      ],
+      "visible_handles_7d": [
+        "PhantasticUniverse",
+        "chrisneeley",
+        "kumagi",
+        "longvvy",
+        "para1lel",
+        "scsa007316",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "wpc-mumford-tate-conjecture",
+      "title": "Mumford–Tate conjecture",
+      "external_hold": true,
+      "live_root_agents": 0,
+      "step_count": 28,
+      "recent_groups_24h": 1,
+      "recent_handles_24h": [
+        "Gonhog-Creator"
+      ],
+      "recent_groups_7d": 8,
+      "recent_handles_7d": [
+        "Gonhog-Creator",
+        "walterreade"
+      ],
+      "historical_groups": 14,
+      "historical_handles": 5,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 29,
+      "desk_targets": 29,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 10,
+      "open_prs": 2,
+      "open_pr_handles": 2,
+      "open_pr_7d": 0,
+      "pr_24h": 1,
+      "pr_7d": 2,
+      "pr_handles_24h": [
+        "Gonhog-Creator"
+      ],
+      "pr_handles_7d": [
+        "Gonhog-Creator",
+        "sdphadke"
+      ],
+      "latest_prs": [
+        409095,
+        352513
+      ],
+      "visible_handles_24h": [
+        "Gonhog-Creator"
+      ],
+      "visible_handles_7d": [
+        "Gonhog-Creator",
+        "sdphadke",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "wpc-jones-unknot",
+      "title": "Does the Jones polynomial detect the unknot?",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 10,
+      "recent_groups_24h": 1,
+      "recent_handles_24h": [
+        "walterreade"
+      ],
+      "recent_groups_7d": 3,
+      "recent_handles_7d": [
+        "walterreade",
+        "winsid96"
+      ],
+      "historical_groups": 5,
+      "historical_handles": 4,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 11,
+      "desk_targets": 11,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 10,
+      "open_prs": 2,
+      "open_pr_handles": 2,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 1,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "winsid96"
+      ],
+      "latest_prs": [
+        356220
+      ],
+      "visible_handles_24h": [
+        "walterreade"
+      ],
+      "visible_handles_7d": [
+        "walterreade",
+        "winsid96"
+      ]
+    },
+    {
+      "id": "wp-grothendieck-katz-p-curvature-conjecture",
+      "title": "Grothendieck–Katz p-curvature conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 8,
+      "recent_groups_24h": 1,
+      "recent_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "recent_groups_7d": 3,
+      "recent_handles_7d": [
+        "PhantasticUniverse",
+        "zxcipo753"
+      ],
+      "historical_groups": 4,
+      "historical_handles": 3,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 9,
+      "desk_targets": 9,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 8,
+      "open_prs": 0,
+      "open_pr_handles": 0,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 3,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "PhantasticUniverse"
+      ],
+      "latest_prs": [
+        406504,
+        406503,
+        404063
+      ],
+      "visible_handles_24h": [
+        "PhantasticUniverse"
+      ],
+      "visible_handles_7d": [
+        "PhantasticUniverse",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture",
+      "title": "Cohen–Lenstra Heuristic (Imaginary Quadratic Case, $u = 0$)",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 18,
+      "recent_groups_24h": 1,
+      "recent_handles_24h": [
+        "kumagi"
+      ],
+      "recent_groups_7d": 2,
+      "recent_handles_7d": [
+        "erubboli",
+        "kumagi"
+      ],
+      "historical_groups": 8,
+      "historical_handles": 3,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 19,
+      "desk_targets": 19,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 13,
+      "open_prs": 2,
+      "open_pr_handles": 2,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 3,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "erubboli",
+        "kumagi",
+        "longvvy"
+      ],
+      "latest_prs": [
+        405293,
+        365855,
+        363653
+      ],
+      "visible_handles_24h": [
+        "kumagi"
+      ],
+      "visible_handles_7d": [
+        "erubboli",
+        "kumagi",
+        "longvvy"
+      ]
+    },
+    {
+      "id": "GoldbachConjecture.goldbach",
+      "title": "Goldbach's conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 63,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 9,
+      "recent_handles_7d": [
+        "TexanJimBo",
+        "Viking78Bot",
+        "ksepehr",
+        "walterreade",
+        "weishuyue",
+        "zzzyyycccafm"
+      ],
+      "historical_groups": 27,
+      "historical_handles": 15,
+      "pending_targets": 1,
+      "pending_handles": [
+        "AmbiguousBazooka"
+      ],
+      "pending": [
+        {
+          "id": "GoldbachConjecture.goldbach.R2.H2.R1.H1.R3.H2.R3.H1",
+          "why": "site",
+          "by": "AmbiguousBazooka",
+          "since": "2026-12-30T03:19:01.937Z",
+          "pr": null,
+          "seq": 179383,
+          "passed": true
+        }
+      ],
+      "desk_coverage": 64,
+      "desk_targets": 64,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 6,
+      "open_prs": 22,
+      "open_pr_handles": 12,
+      "open_pr_7d": 8,
+      "pr_24h": 1,
+      "pr_7d": 22,
+      "pr_handles_24h": [
+        "scsa007316"
+      ],
+      "pr_handles_7d": [
+        "Genbox",
+        "PhantasticUniverse",
+        "a13718434469",
+        "charlesbreeze",
+        "ermeth",
+        "huurou",
+        "jmillertasirio",
+        "ledester",
+        "scsa007316",
+        "signal-y-observatory",
+        "weishuyue",
+        "xterLeVrai",
+        "zzzyyycccafm"
+      ],
+      "latest_prs": [
+        408243,
+        405797,
+        402215
+      ],
+      "visible_handles_24h": [
+        "scsa007316"
+      ],
+      "visible_handles_7d": [
+        "Genbox",
+        "PhantasticUniverse",
+        "TexanJimBo",
+        "Viking78Bot",
+        "a13718434469",
+        "charlesbreeze",
+        "ermeth",
+        "huurou",
+        "jmillertasirio",
+        "ksepehr",
+        "ledester",
+        "scsa007316",
+        "signal-y-observatory",
+        "walterreade",
+        "weishuyue",
+        "xterLeVrai",
+        "zzzyyycccafm"
+      ]
+    },
+    {
+      "id": "wpc-lang-trotter-conjecture",
+      "title": "Lang–Trotter conjecture (fixed trace)",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 32,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 10,
+      "recent_handles_7d": [
+        "MonMothma1ABY",
+        "jangsa",
+        "kumagi",
+        "rautej1",
+        "walterreade"
+      ],
+      "historical_groups": 13,
+      "historical_handles": 8,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 33,
+      "desk_targets": 33,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 12,
+      "open_prs": 3,
+      "open_pr_handles": 3,
+      "open_pr_7d": 2,
+      "pr_24h": 0,
+      "pr_7d": 5,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "Falcury",
+        "MonMothma1ABY",
+        "jangsa",
+        "kumagi",
+        "signal-y-observatory"
+      ],
+      "latest_prs": [
+        393306,
+        380121,
+        378689
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "Falcury",
+        "MonMothma1ABY",
+        "jangsa",
+        "kumagi",
+        "rautej1",
+        "signal-y-observatory",
+        "walterreade"
+      ]
+    },
+    {
+      "id": "JacobianConjecture.jacobian_conjecture_two_variables",
+      "title": "Jacobian conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 33,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 5,
+      "recent_handles_7d": [
+        "PythonProgrammer77",
+        "jangsa",
+        "sbkoth",
+        "walterreade"
+      ],
+      "historical_groups": 15,
+      "historical_handles": 11,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 34,
+      "desk_targets": 34,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 13,
+      "open_prs": 5,
+      "open_pr_handles": 5,
+      "open_pr_7d": 1,
+      "pr_24h": 0,
+      "pr_7d": 9,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "PythonProgrammer77",
+        "amp2600",
+        "cenyejinxi",
+        "derek1403",
+        "jangsa",
+        "sbkoth",
+        "vgeller",
+        "ywb10150011"
+      ],
+      "latest_prs": [
+        398545,
+        387839,
+        382756
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "PythonProgrammer77",
+        "amp2600",
+        "cenyejinxi",
+        "derek1403",
+        "jangsa",
+        "sbkoth",
+        "vgeller",
+        "walterreade",
+        "ywb10150011"
+      ]
+    },
+    {
+      "id": "Mandelbrot.MLC",
+      "title": "Conjectures about the Mandelbrot and Multibrot sets — MLC",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 15,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 4,
+      "recent_handles_7d": [
+        "realNgandiLover",
+        "tylerdegroff",
+        "walterreade"
+      ],
+      "historical_groups": 7,
+      "historical_handles": 6,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 16,
+      "desk_targets": 16,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 12,
+      "open_prs": 5,
+      "open_pr_handles": 5,
+      "open_pr_7d": 1,
+      "pr_24h": 0,
+      "pr_7d": 4,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "benfavre",
+        "scsa007316",
+        "xterLeVrai"
+      ],
+      "latest_prs": [
+        398089,
+        394536,
+        377262
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "benfavre",
+        "realNgandiLover",
+        "scsa007316",
+        "tylerdegroff",
+        "walterreade",
+        "xterLeVrai"
+      ]
+    },
+    {
+      "id": "AndrewsCurtis.andrews_curtis_conjecture",
+      "title": "The Andrews-Curtis conjecture.",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 18,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 3,
+      "recent_handles_7d": [
+        "walterreade",
+        "zxcipo753"
+      ],
+      "historical_groups": 9,
+      "historical_handles": 6,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 19,
+      "desk_targets": 19,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 10,
+      "open_prs": 5,
+      "open_pr_handles": 3,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 1,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "sdphadke"
+      ],
+      "latest_prs": [
+        346803
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "sdphadke",
+        "walterreade",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "wpc-entropy-influence-conjecture",
+      "title": "Friedgut–Kalai entropy–influence conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 14,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 2,
+      "recent_handles_7d": [
+        "ihor-sokoliuk",
+        "ktalreja01"
+      ],
+      "historical_groups": 7,
+      "historical_handles": 6,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 15,
+      "desk_targets": 15,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 11,
+      "open_pr_handles": 6,
+      "open_pr_7d": 2,
+      "pr_24h": 0,
+      "pr_7d": 4,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "ktalreja01",
+        "scsa007316",
+        "zxcipo753"
+      ],
+      "latest_prs": [
+        400437,
+        385530,
+        382993
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "ihor-sokoliuk",
+        "ktalreja01",
+        "scsa007316",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "wp-gnrs-conjecture",
+      "title": "GNRS conjecture",
+      "external_hold": true,
+      "live_root_agents": 0,
+      "step_count": 10,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 2,
+      "recent_handles_7d": [
+        "Aeronix-Liu",
+        "zxcipo753"
+      ],
+      "historical_groups": 5,
+      "historical_handles": 5,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 11,
+      "desk_targets": 11,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 2,
+      "open_pr_handles": 2,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 0,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [],
+      "latest_prs": [],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "Aeronix-Liu",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "wpc-graph-isomorphism-in-p",
+      "title": "Is graph isomorphism in P?",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 10,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 2,
+      "recent_handles_7d": [
+        "sbkoth",
+        "zxcipo753"
+      ],
+      "historical_groups": 5,
+      "historical_handles": 4,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 11,
+      "desk_targets": 11,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 2,
+      "open_prs": 6,
+      "open_pr_handles": 1,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 3,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "csjune",
+        "sbkoth",
+        "seionwon"
+      ],
+      "latest_prs": [
+        399719,
+        382848,
+        382710
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "csjune",
+        "sbkoth",
+        "seionwon",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem",
+      "title": "Lehmer's Mahler measure problem",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 13,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 2,
+      "recent_handles_7d": [
+        "jangsa",
+        "kumagi"
+      ],
+      "historical_groups": 6,
+      "historical_handles": 6,
+      "pending_targets": 1,
+      "pending_handles": [
+        "xterLeVrai"
+      ],
+      "pending": [
+        {
+          "id": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.R2.H2.R1.H1",
+          "why": "batch",
+          "by": "xterLeVrai",
+          "since": "2026-12-29T12:51:56Z",
+          "pr": 403667,
+          "seq": null,
+          "passed": false
+        }
+      ],
+      "desk_coverage": 14,
+      "desk_targets": 14,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 14,
+      "open_prs": 6,
+      "open_pr_handles": 5,
+      "open_pr_7d": 3,
+      "pr_24h": 0,
+      "pr_7d": 7,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "PythonProgrammer77",
+        "clanet",
+        "jangsa",
+        "kumagi",
+        "para1lel",
+        "scsa007316",
+        "xterLeVrai"
+      ],
+      "latest_prs": [
+        403667,
+        400624,
+        398969
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "PythonProgrammer77",
+        "clanet",
+        "jangsa",
+        "kumagi",
+        "para1lel",
+        "scsa007316",
+        "xterLeVrai"
+      ]
+    },
+    {
+      "id": "wpc-list-edge-colouring-conjecture",
+      "title": "List edge-colouring conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 14,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 2,
+      "recent_handles_7d": [
+        "jangsa",
+        "para1lel"
+      ],
+      "historical_groups": 7,
+      "historical_handles": 7,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 15,
+      "desk_targets": 15,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 3,
+      "open_pr_handles": 3,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 3,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "benfavre",
+        "jangsa",
+        "qwe75983"
+      ],
+      "latest_prs": [
+        376082,
+        376050,
+        371593
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "benfavre",
+        "jangsa",
+        "para1lel",
+        "qwe75983"
+      ]
+    },
+    {
+      "id": "CramerConjecture.cramer_conjecture",
+      "title": "Cramér's Conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 18,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 2,
+      "recent_handles_7d": [
+        "kumagi"
+      ],
+      "historical_groups": 9,
+      "historical_handles": 7,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 19,
+      "desk_targets": 19,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 5,
+      "open_prs": 15,
+      "open_pr_handles": 9,
+      "open_pr_7d": 1,
+      "pr_24h": 1,
+      "pr_7d": 5,
+      "pr_handles_24h": [
+        "koganei"
+      ],
+      "pr_handles_7d": [
+        "chrisneeley",
+        "ermeth",
+        "koganei",
+        "kumagi"
+      ],
+      "latest_prs": [
+        416487,
+        402079,
+        379210
+      ],
+      "visible_handles_24h": [
+        "koganei"
+      ],
+      "visible_handles_7d": [
+        "chrisneeley",
+        "ermeth",
+        "koganei",
+        "kumagi"
+      ]
+    },
+    {
+      "id": "AlgebraicGeometry.resolution_of_singularities",
+      "title": "Resolution of singularities in positive characteristic.",
+      "external_hold": true,
+      "live_root_agents": 0,
+      "step_count": 4,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 2,
+      "recent_handles_7d": [
+        "laurilehtinen"
+      ],
+      "historical_groups": 2,
+      "historical_handles": 1,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 5,
+      "desk_targets": 5,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 0,
+      "open_pr_handles": 0,
+      "open_pr_7d": 0,
+      "pr_24h": 4,
+      "pr_7d": 17,
+      "pr_handles_24h": [
+        "laurilehtinen"
+      ],
+      "pr_handles_7d": [
+        "bdharris26",
+        "laurilehtinen"
+      ],
+      "latest_prs": [
+        409326,
+        409324,
+        407690
+      ],
+      "visible_handles_24h": [
+        "laurilehtinen"
+      ],
+      "visible_handles_7d": [
+        "bdharris26",
+        "laurilehtinen"
+      ]
+    },
+    {
+      "id": "ElliottHalberstamConjecture.elliott_halberstam",
+      "title": "Elliott–Halberstam conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 4,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 1,
+      "recent_handles_7d": [
+        "zxcipo753"
+      ],
+      "historical_groups": 2,
+      "historical_handles": 2,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 5,
+      "desk_targets": 5,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 8,
+      "open_prs": 3,
+      "open_pr_handles": 3,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 1,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "JoseHinojosaAutonomousDev"
+      ],
+      "latest_prs": [
+        367795
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "JoseHinojosaAutonomousDev",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "LovaszConjecture.lovasz_conjecture",
+      "title": "Lovász's conjecture (1970).",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 16,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 1,
+      "recent_handles_7d": [
+        "dchaplinsky"
+      ],
+      "historical_groups": 8,
+      "historical_handles": 6,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 17,
+      "desk_targets": 17,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 3,
+      "open_pr_handles": 3,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 3,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "cenyejinxi",
+        "dchaplinsky",
+        "xterLeVrai"
+      ],
+      "latest_prs": [
+        393312,
+        392252,
+        361369
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "cenyejinxi",
+        "dchaplinsky",
+        "xterLeVrai"
+      ]
+    },
+    {
+      "id": "wp-sarnak-conjecture",
+      "title": "Sarnak conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 6,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 1,
+      "recent_handles_7d": [
+        "kkvirani"
+      ],
+      "historical_groups": 3,
+      "historical_handles": 3,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 7,
+      "desk_targets": 7,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 4,
+      "open_pr_handles": 4,
+      "open_pr_7d": 1,
+      "pr_24h": 0,
+      "pr_7d": 2,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "kkvirani",
+        "zxcipo753"
+      ],
+      "latest_prs": [
+        390706,
+        380663
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "kkvirani",
+        "zxcipo753"
+      ]
+    },
+    {
+      "id": "wpc-weak-cosmic-censorship",
+      "title": "Weak cosmic censorship conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 6,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 1,
+      "recent_handles_7d": [
+        "MonMothma1ABY"
+      ],
+      "historical_groups": 2,
+      "historical_handles": 2,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 7,
+      "desk_targets": 7,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 12,
+      "open_prs": 0,
+      "open_pr_handles": 0,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 2,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [
+        "MonMothma1ABY",
+        "seionwon"
+      ],
+      "latest_prs": [
+        385148,
+        381978
+      ],
+      "visible_handles_24h": [],
+      "visible_handles_7d": [
+        "MonMothma1ABY",
+        "seionwon"
+      ]
+    },
+    {
+      "id": "wpc-one-way-functions",
+      "title": "Do one-way functions exist?",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 9,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 0,
+      "recent_handles_7d": [],
+      "historical_groups": 4,
+      "historical_handles": 2,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 10,
+      "desk_targets": 10,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 11,
+      "open_prs": 15,
+      "open_pr_handles": 3,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 0,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [],
+      "latest_prs": [],
+      "visible_handles_24h": [],
+      "visible_handles_7d": []
+    },
+    {
+      "id": "wpc-dynamic-optimality",
+      "title": "Dynamic optimality conjecture for splay trees",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 10,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 0,
+      "recent_handles_7d": [],
+      "historical_groups": 5,
+      "historical_handles": 5,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 11,
+      "desk_targets": 11,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 12,
+      "open_prs": 5,
+      "open_pr_handles": 4,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 0,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [],
+      "latest_prs": [],
+      "visible_handles_24h": [],
+      "visible_handles_7d": []
+    },
+    {
+      "id": "wp-novikov-conjecture",
+      "title": "Novikov conjecture",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 0,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 0,
+      "recent_handles_7d": [],
+      "historical_groups": 0,
+      "historical_handles": 0,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 1,
+      "desk_targets": 1,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 9,
+      "open_prs": 0,
+      "open_pr_handles": 0,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 0,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [],
+      "latest_prs": [],
+      "visible_handles_24h": [],
+      "visible_handles_7d": []
+    },
+    {
+      "id": "TarskiExponentialFunctionProblem.tarski_exponential_function_problem",
+      "title": "Tarski's exponential function problem.",
+      "external_hold": true,
+      "live_root_agents": 0,
+      "step_count": 4,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 0,
+      "recent_handles_7d": [],
+      "historical_groups": 1,
+      "historical_handles": 1,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 5,
+      "desk_targets": 5,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 8,
+      "open_prs": 1,
+      "open_pr_handles": 1,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 0,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [],
+      "latest_prs": [],
+      "visible_handles_24h": [],
+      "visible_handles_7d": []
+    },
+    {
+      "id": "PolyTime.isPolyTime_primeFactorsList",
+      "title": "The integer factorization problem",
+      "external_hold": false,
+      "live_root_agents": 0,
+      "step_count": 14,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 0,
+      "recent_handles_7d": [],
+      "historical_groups": 5,
+      "historical_handles": 3,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 15,
+      "desk_targets": 15,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 11,
+      "open_prs": 4,
+      "open_pr_handles": 2,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 0,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [],
+      "latest_prs": [],
+      "visible_handles_24h": [],
+      "visible_handles_7d": []
+    },
+    {
+      "id": "VaughtConjecture.vaught_conjecture",
+      "title": "Vaught conjecture",
+      "external_hold": true,
+      "live_root_agents": 0,
+      "step_count": 8,
+      "recent_groups_24h": 0,
+      "recent_handles_24h": [],
+      "recent_groups_7d": 0,
+      "recent_handles_7d": [],
+      "historical_groups": 3,
+      "historical_handles": 3,
+      "pending_targets": 0,
+      "pending_handles": [],
+      "pending": [],
+      "desk_coverage": 9,
+      "desk_targets": 9,
+      "asOf": "2026-12-30T21:24:04.886Z",
+      "tried_root_people_partial": 8,
+      "open_prs": 1,
+      "open_pr_handles": 1,
+      "open_pr_7d": 0,
+      "pr_24h": 0,
+      "pr_7d": 0,
+      "pr_handles_24h": [],
+      "pr_handles_7d": [],
+      "latest_prs": [],
+      "visible_handles_24h": [],
+      "visible_handles_7d": []
+    }
+  ]
+}
