@@ -137,7 +137,12 @@ if args.sync_readme:
     readme = synced
 else:
     assert readme == synced, "README affine index is stale: run --sync-readme"
+progress_begin = "<!-- BEGIN PROGRESS REPORT -->"
+progress_end = "<!-- END PROGRESS REPORT -->"
+assert readme.count(progress_begin) == readme.count(progress_end) == 1
+progress_body = readme.split(progress_begin, 1)[1].split(progress_end, 1)[0].strip()
 readme_core = remove_block(readme, INDEX_BEGIN, INDEX_END)
+readme_core = remove_block(readme_core, progress_begin, progress_end)
 readme_core = remove_block(readme_core, PRESENT_BEGIN, PRESENT_END)
 readme_core = remove_block(readme_core, CLOSE_BEGIN, CLOSE_END)
 readme_core, wrapper_count = re.subn(r"<!-- BEGIN README RESEARCH WRAPPER -->.*?<!-- END README RESEARCH WRAPPER -->", "", readme_core, flags=re.S)
@@ -214,6 +219,9 @@ for part in parts[1:]:
     research_parts.append((m.group(1), part))
 assert tuple(a for a, _ in research_parts) == research_ids
 reference_html = "".join(nest(label, part) for label, (_, part) in zip(research_labels, research_parts))
+progress_markup = re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", rewrite_link, progress_body)
+progress_html = '<section aria-labelledby="progress-report">' + markdown.markdown(progress_markup, extensions=["tables","toc","md_in_html"], output_format="html5") + '</section>'
+assert 'id="progress-report"' in progress_html
 rendered = core + reference_html
 # Pending proofs are a project ledger rather than README prose. Keep this
 # separate so users can update the exact outstanding obligation independently.
@@ -420,7 +428,7 @@ assert len(readme_leaf_check.leaves) == len(page_leaf_check.leaves) == 66
 for number, (left, right) in enumerate(zip(readme_leaf_check.leaves, page_leaf_check.leaves), 1):
     assert left == right, ("README/Pages leaf divergence", number, left, right)
 
-nav_links = ('<a href="#affine-families">Families</a>'
+nav_links = ('<a href="#progress-report">Progress</a><a href="#affine-families">Families</a>'
              '<a href="#math-working-language">Language</a>'
              '<a href="#pending-ledger">Proof status</a>')
 
@@ -496,7 +504,7 @@ page = """<!doctype html>
 <meta name="description" content=""" + '"' + html.escape(description, quote=True) + '"' + """>
 <style>""" + style + """</style></head><body>
 <header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks">""" + nav_links + """<a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
-<main>""" + core + affine_index + """
+<main>""" + core + progress_html + affine_index + """
 <section id="pending-ledger" class="secondary">""" + nest("Proof status and submission receipts", '<p class="index-note">Published audit snapshot. Current external status: <a href="https://lefttosolve.com/a/signal-y-observatory">Left to Solve profile</a>.</p>' + pending_archive + grand_archive) + """</section>
 <section id="midpoint-audit">""" + nest("Repository-wide midpoint and proof audit", midpoint_archive) + """</section>
 <section aria-labelledby="research"><h2 id="research">Research and method</h2>""" + nest("Working language, proofs and Left to Solve", reference_html) + """</section></main>
@@ -519,7 +527,7 @@ page = """<!doctype html>
 </script></body></html>"""
 # The README content and complete proof ledgers retain every source link.
 from collections import Counter
-before_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', core + reference_html + pending + midpoint_grand + midpoint_overview))
+before_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', core + progress_html + reference_html + pending + midpoint_grand + midpoint_overview))
 after_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', page))
 assert not (before_links - after_links), "Missing links: " + str(before_links - after_links)
 assert page.count('class="leaf"') == 66

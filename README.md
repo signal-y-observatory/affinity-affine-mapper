@@ -12,6 +12,24 @@ An affine map has the form `f(x) = Mx + t`.
 
 The offset cancels; affine combinations are preserved. Prove a shared relationship once, keeping its conditions and witnesses.
 
+<!-- BEGIN PROGRESS REPORT -->
+## Progress report
+
+**30 December 2026 · Grand Challenges**
+
+**Catalog:** 50 roots audited: 49 open, one catalog-labeled known (Chowla), zero root solution records. All 2,649 reduction statements retrieved; 756 of 1,804 terminal statements are marked checked. These are catalog-wide results, not our submission count. [Current data](reports/left-to-solve/grand-challenges/GRAND-LIVE-STATUS.json).
+
+**Our work since 25 December**
+
+- **Goldbach:** Four proof-leaf PRs merged: [finite prime mass](https://github.com/lefttosolve2/open-math-agents/pull/369054), [weighted sieve](https://github.com/lefttosolve2/open-math-agents/pull/381261), [Möbius H1](https://github.com/lefttosolve2/open-math-agents/pull/384410) and [complementary H2](https://github.com/lefttosolve2/open-math-agents/pull/384411). [Complementary prime mass](https://github.com/lefttosolve2/open-math-agents/pull/371334) has a local check but no external verdict. Root open.
+- **Lang–Trotter and union-closed:** Recovered exact residue and frequency carriers. [Lang–Trotter R2.H2](https://github.com/lefttosolve2/open-math-agents/pull/373366) passed the local checker; remote infrastructure fault remains. Union-closed local supporting work exposes the remaining high-rank frequency inequality. Both roots open.
+- **Universal leaf closure:** Mapped 50 distinct roots into six families; 48 cite Affinity kernels, with Tarski and Vaught carriers recovered from external work. [Universal leaf closure](reports/affine/leaf-closure/README.md) and the [48 finite Černý witnesses](reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean) are checked constructions, not universal root closures.
+- **Černý, current priority:** Local checkpoints progressed from exact forward/backward depth and matching repair to physical reset recovery, rank-two pinning, and a high-rank matching reduction. CP153 verified a full 28-letter reset repair that recovered five blocked anchors. CP154 shared a 25-movement suffix across four systems. CP155 removed 43% of sampled matching slots with exact equivalence. CP156 reduced 1,130 sampled anchor deficits to ten checked five-state templates (10 positions, 9 slots). The remaining universal inference is to produce at least one good anchor on an optimal physical route and return the full quadratic bound. These local checkpoints have not been submitted as a solution.
+
+**Eventuality:** Close original roots, not just reduce their proof trees. [All 50 mapped roots](#affine-families) · [Proof and review status](reports/left-to-solve/PENDING.md) · [Left to Solve profile](https://lefttosolve.com/a/signal-y-observatory).
+
+<!-- END PROGRESS REPORT -->
+
 <!-- BEGIN GENERATED AFFINE INDEX -->
 <a name="grand-challenge-breakdown"></a>
 <a name="affine-families"></a>
@@ -43,6 +61,8 @@ Change the origin or coordinates; keep the directed relationship.
 
 **Remaining gate:** Affine coordinate recovery is local linear algebra, not resolution by birational modifications.
 
+**Catalog depth (30 Dec):** 4 reduction statements; 3/3 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/AlgebraicGeometry.resolution_of_singularities) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ResolutionOfSingularities.lean#L105)
 
 </details>
@@ -57,6 +77,8 @@ Change the origin or coordinates; keep the directed relationship.
 **Shared midpoint:** [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.; [ConvexActionUniformity](reports/left-to-solve/problems/entries/a/9/affine-endomaps-and-isometries-of-convex-bodies--96b6496f337e/ConvexActionUniformity.lean) (uniformity_necessary, separated_pairs_obstruction): Continuous injective isometric realization of compact actions forces equicontinuity.
 
 **Remaining gate:** Representing a group or preserving its multiplication does not produce a field extension.
+
+**Catalog depth (30 Dec):** 22 reduction statements; 5/16 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/InverseGalois.inverse_galois_problem) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/InverseGalois.lean#L53)
 
@@ -73,6 +95,8 @@ Change the origin or coordinates; keep the directed relationship.
 
 **Remaining gate:** Metric or affine-action equivalence is a different relation from homotopy and does not supply characteristic-class invariance.
 
+**Catalog depth (30 Dec):** 0 reduction statements; 0/0 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wp-novikov-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-novikov-conjecture.lean)
 
 </details>
@@ -87,6 +111,8 @@ Change the origin or coordinates; keep the directed relationship.
 **Shared midpoint:** [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) (left_inverse_exact, nullspace_obstruction, composed_inverse): Left inverse implies injectivity; kernel obstruction and composition for represented maps.
 
 **Remaining gate:** Linear left-inverse recovery covers the genuinely affine subcase only; polynomial local Jacobian is not a global inverse.
+
+**Catalog depth (30 Dec):** 33 reduction statements; 14/23 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/JacobianConjecture.jacobian_conjecture_two_variables) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/JacobianConjecture.lean#L118)
 
@@ -103,6 +129,8 @@ Change the origin or coordinates; keep the directed relationship.
 
 **Remaining gate:** Affine/metric action controls only coordinate examples; no Einstein evolution, causal or genericity theorem.
 
+**Catalog depth (30 Dec):** 6 reduction statements; 1/5 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wpc-weak-cosmic-censorship) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-weak-cosmic-censorship.lean)
 
 </details>
@@ -118,6 +146,8 @@ Change the origin or coordinates; keep the directed relationship.
 
 **Remaining gate:** Finite matrix group and rank facts do not identify the arithmetic Galois/period groups.
 
+**Catalog depth (30 Dec):** 28 reduction statements; 2/17 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wpc-mumford-tate-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-mumford-tate-conjecture.lean)
 
 </details>
@@ -132,6 +162,8 @@ Change the origin or coordinates; keep the directed relationship.
 **Shared midpoint:** [ExactGroupCommutator](SignalY/ExactGroupCommutator.lean) (diff_common_add, group_displacement_level): Common-shift displacement and group commutator filtration in the modeled carrier.; [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
 
 **Remaining gate:** Displacement is affine but shifting need not preserve primality or consecutiveness; no prime-gap upper bound.
+
+**Catalog depth (30 Dec):** 18 reduction statements; 5/13 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/CramerConjecture.cramer_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CramerConjecture.lean#L92)
 
@@ -198,6 +230,8 @@ Construct from existing points; keep the parent relation.
 
 **Remaining gate:** Linear span recovery does not construct algebraic cycles; compare the Lean chain formulation with the classical cohomological statement.
 
+**Catalog depth (30 Dec):** 331 reduction statements; 149/233 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wp-hodge-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-hodge-conjecture.lean)
 
 </details>
@@ -213,6 +247,8 @@ Construct from existing points; keep the parent relation.
 
 **Remaining gate:** Exact vector span is only the linear layer; algebraicity and étale comparison remain.
 
+**Catalog depth (30 Dec):** 19 reduction statements; 1/11 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wp-tate-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-tate-conjecture.lean)
 
 </details>
@@ -227,6 +263,8 @@ Construct from existing points; keep the parent relation.
 **Shared midpoint:** [AffineGlueRecovery](SignalY/AffineGlueRecovery.lean) (coordinate_recovery, affine_glue): Coordinate and coefficient recovery for modeled tagged affine state.; [AffineRankCertificate](SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.
 
 **Remaining gate:** A checked affine interpolation span does not produce global holomorphic sections or separate points and tangents.
+
+**Catalog depth (30 Dec):** 50 reduction statements; 10/33 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/wp-fujita-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-fujita-conjecture.lean)
 
@@ -272,6 +310,8 @@ Change the reading; keep the witness that recovers its source.
 
 **Remaining gate:** An information-loss fiber is not a computational hardness certificate. Injective functions may also be hard to invert.
 
+**Catalog depth (30 Dec):** 9 reduction statements; 4/8 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wpc-one-way-functions) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-one-way-functions.lean)
 
 </details>
@@ -286,6 +326,8 @@ Change the reading; keep the witness that recovers its source.
 **Shared midpoint:** [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.; [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
 
 **Remaining gate:** Congruence lifting does not imply uniform analytic prime distribution.
+
+**Catalog depth (30 Dec):** 4 reduction statements; 1/3 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/ElliottHalberstamConjecture.elliott_halberstam) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean#L51)
 
@@ -302,6 +344,8 @@ Change the reading; keep the witness that recovers its source.
 
 **Remaining gate:** Finite modular lifts do not give algebraicity of differential solutions; audit exact formulation before reuse.
 
+**Catalog depth (30 Dec):** 8 reduction statements; 2/6 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wp-grothendieck-katz-p-curvature-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-grothendieck-katz-p-curvature-conjecture.lean)
 
 </details>
@@ -316,6 +360,8 @@ Change the reading; keep the witness that recovers its source.
 **Shared midpoint:** [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.; [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
 
 **Remaining gate:** Exact local roots are ingredients, not prime-value asymptotics or convergence of the predicted density.
+
+**Catalog depth (30 Dec):** 27 reduction statements; 5/18 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/BatemanHornConjecture.bateman_horn_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BatemanHornConjecture.lean#L82)
 
@@ -332,6 +378,8 @@ Change the reading; keep the witness that recovers its source.
 
 **Remaining gate:** Finite residue and group structure do not count number fields or determine the distribution.
 
+**Catalog depth (30 Dec):** 18 reduction statements; 5/15 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L83)
 
 </details>
@@ -346,6 +394,8 @@ Change the reading; keep the witness that recovers its source.
 **Shared midpoint:** [AffineApproximationChart](reports/left-to-solve/problems/entries/a/f/a-khintchine-type-theorem-for-affine-subspaces--fce2358122ae/AffineApproximationChart.lean) (exact_row_residual, integer_translate_hit_iff): Graph residual and invariance of approximation hits under integer translation.; [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.
 
 **Remaining gate:** Existing integer-translation invariance and approximation charts are genuine shared operations; the multiplicative uniform-in-α,β limit remains. The staged canonical residue/wedge and clipped strip calculations are checked; universal covering remains at the [exact residue-cover step](https://lefttosolve.com/p/LittlewoodConjecture.littlewood_conjecture.R1.H2.R1.H2.R2.H2).
+
+**Catalog depth (30 Dec):** 28 reduction statements; 9/19 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/LittlewoodConjecture.littlewood_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LittlewoodConjecture.lean#L46)
 
@@ -362,6 +412,8 @@ Change the reading; keep the witness that recovers its source.
 
 **Remaining gate:** Residue and quotient rank accounting do not prove the arithmetic weight statement.
 
+**Catalog depth (30 Dec):** 15 reduction statements; 0/11 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wp-weight-monodromy-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-weight-monodromy-conjecture.lean)
 
 </details>
@@ -377,6 +429,8 @@ Change the reading; keep the witness that recovers its source.
 
 **Remaining gate:** Residue and coordinate reconstruction are local; global Frobenius equidistribution at fixed trace and the asymptotic are missing. The direct Hasse-coefficient attempt recovered the exact centered trace for p>16 and agreed with 89 independent point counts, but does not establish its frequency. H1 actual bounded index is a classical theorem still needing formalization; H2 submitted; H3 parked. [Hasse invariant source](https://math.mit.edu/~drew/BristolLecture3.pdf).
 
+**Catalog depth (30 Dec):** 32 reduction statements; 2/24 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wpc-lang-trotter-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-lang-trotter-conjecture.lean)
 
 </details>
@@ -391,6 +445,8 @@ Change the reading; keep the witness that recovers its source.
 **Shared midpoint:** [SetspacePrime](SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.; [ExactResidueLift](SignalY/ExactResidueLift.lean) (lift_exists_iff_gcd, canonical_parameter_unique): Existence of modular lift iff gcd divides the residual; canonical parameter uniqueness.
 
 **Remaining gate:** Least-missing irreducibility and modular witnesses guarantee neither efficient factor recovery nor the complexity bound.
+
+**Catalog depth (30 Dec):** 14 reduction statements; 8/11 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/PolyTime.isPolyTime_primeFactorsList) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/IntegerFactorization.lean#L52)
 
@@ -436,6 +492,8 @@ Compose admitted steps; keep the intermediate witness.
 
 **Remaining gate:** Composition of a certified path is not a polynomial-time algorithm or a class separation.
 
+**Catalog depth (30 Dec):** 214 reduction statements; 90/147 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/ComplexityTheory.P_ne_NP) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/PvsNP.lean#L45)
 
 </details>
@@ -450,6 +508,8 @@ Compose admitted steps; keep the intermediate witness.
 **Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.
 
 **Remaining gate:** Composition or replay of one execution does not eliminate randomness within polynomial cost.
+
+**Catalog depth (30 Dec):** 60 reduction statements; 20/40 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/ComplexityTheory.P_eq_BPP) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/PvsNP.lean#L61)
 
@@ -466,6 +526,8 @@ Compose admitted steps; keep the intermediate witness.
 
 **Remaining gate:** External affirmative theorem for the exact decidability statement is reported machine-checked: [Solution.lean](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/Solution.lean), [verification](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/VERIFICATION.md). The [independent Schanuel replay](https://math.mit.edu/~drew/schanuel/index.html) supports its input. Our audit is a source/statement comparison, not an independent full replay or our own root proof.
 
+**Catalog depth (30 Dec):** 4 reduction statements; 2/4 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.tarski_exponential_function_problem) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean#L75)
 
 </details>
@@ -480,6 +542,8 @@ Compose admitted steps; keep the intermediate witness.
 **Shared midpoint:** [CollatzAffineReceipt](reports/affine/iterated-transport/collatz/CollatzAffineReceipt.lean) (every_finite_orbit, branch_recovery): Exact affine formula conditional on finite Collatz itinerary; branch recovery.
 
 **Remaining gate:** Branchwise affine orbit receipts for integers do not control nonlinear complex parameter topology.
+
+**Catalog depth (30 Dec):** 15 reduction statements; 3/10 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/Mandelbrot.MLC) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L111)
 
@@ -496,6 +560,8 @@ Compose admitted steps; keep the intermediate witness.
 
 **Remaining gate:** Reachability and legal composition do not compare the accumulated online and offline costs.
 
+**Catalog depth (30 Dec):** 10 reduction statements; 2/8 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wpc-dynamic-optimality) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-dynamic-optimality.lean)
 
 </details>
@@ -510,6 +576,8 @@ Compose admitted steps; keep the intermediate witness.
 **Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.
 
 **Remaining gate:** A legal certificate transfer does not separate the complexity classes.
+
+**Catalog depth (30 Dec):** 21 reduction statements; 8/14 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/ComplexityTheory.NP_ne_coNP) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/PvsNP.lean#L53)
 
@@ -526,6 +594,8 @@ Compose admitted steps; keep the intermediate witness.
 
 **Remaining gate:** Finite orbit recovery and algebraic cancellation identities do not imply Möbius disjointness.
 
+**Catalog depth (30 Dec):** 6 reduction statements; 2/5 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wp-sarnak-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-sarnak-conjecture.lean)
 
 </details>
@@ -540,6 +610,8 @@ Compose admitted steps; keep the intermediate witness.
 **Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.; [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [AffineLinearReconstruction](SignalY/AffineLinearReconstruction.lean) (left_inverse_exact, nullspace_obstruction, composed_inverse): Left inverse implies injectivity; kernel obstruction and composition for represented maps.
 
 **Remaining gate:** The 48 finite reset witnesses are bundled in [Lean](reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean). Local checkpoint 69 checks rooted forward/backward depth and pair-gap recovery. The universal full-carrier injection or total-depth bound K ≤ (n−1)² remains open: proper-cut matching and finite witnesses do not establish the full cut. Terminal rank-two and first-drop bounds are available; the higher-rank global budget is not closed.
+
+**Catalog depth (30 Dec):** 119 reduction statements; 21/72 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/CernyConjecture.cerny_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CernyConjecture.lean#L60)
 
@@ -556,6 +628,8 @@ Compose admitted steps; keep the intermediate witness.
 
 **Remaining gate:** An additive translation ball and a commutator residue identity do not bound all noncommutative Cayley diameters. The checked conditional escape witness requires an actual ball with enough distinct elements; general polylogarithmic radius missing at the [escape step](https://lefttosolve.com/p/BabaiSeressConjectures.babai_seress_conjecture.R3.H1).
 
+**Catalog depth (30 Dec):** 16 reduction statements; 1/11 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/BabaiSeressConjectures.babai_seress_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L168)
 
 </details>
@@ -571,6 +645,8 @@ Compose admitted steps; keep the intermediate witness.
 
 **Remaining gate:** Composition and group residues do not establish orbit completeness in a free group.
 
+**Catalog depth (30 Dec):** 18 reduction statements; 3/13 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/AndrewsCurtis.andrews_curtis_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AndrewsCurtis.lean#L77)
 
 </details>
@@ -585,6 +661,8 @@ Compose admitted steps; keep the intermediate witness.
 **Shared midpoint:** [AffinePathComposition](SignalY/AffinePathComposition.lean) (move_append, locked_append): Concatenated movement is composition; locked path transport.
 
 **Remaining gate:** A preserved invariant need not distinguish equivalence classes; no completeness theorem.
+
+**Catalog depth (30 Dec):** 10 reduction statements; 1/7 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/wpc-jones-unknot) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-jones-unknot.lean)
 
@@ -630,6 +708,8 @@ Change the configuration; keep its actual connections.
 
 **Remaining gate:** Graph reachability is not an isomorphism test or a polynomial-time complexity guarantee.
 
+**Catalog depth (30 Dec):** 10 reduction statements; 5/8 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wpc-graph-isomorphism-in-p) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-graph-isomorphism-in-p.lean)
 
 </details>
@@ -644,6 +724,8 @@ Change the configuration; keep its actual connections.
 **Shared midpoint:** [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) (flat_iff_card_and_displacements, four_point_flat_gate): Binary flats characterized by cardinality and displacement closure; four-point gate.
 
 **Remaining gate:** Union is OR, not affine XOR. Binary flat closure is not a union-closed frequency theorem.
+
+**Catalog depth (30 Dec):** 37 reduction statements; 10/25 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/UnionClosed.union_closed) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/UnionClosed.lean#L59)
 
@@ -660,6 +742,8 @@ Change the configuration; keep its actual connections.
 
 **Remaining gate:** External [Lean construction](https://github.com/cameronfreer/vc-simpler/blob/main/VCSimpler/FO/DecidableFirstOrderCounterexample.lean) exhibits a complete first-order theory with exactly ℵ₁ countable models up to isomorphism. The exact catalog cardinal dichotomy is refuted under ¬CH, but holds under CH; the perfect-set version fails unconditionally. Source/statement audit only; no independent full replay or Affinity root proof.
 
+**Catalog depth (30 Dec):** 8 reduction statements; 4/6 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/VaughtConjecture.vaught_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/VaughtConjecture.lean#L44)
 
 </details>
@@ -674,6 +758,8 @@ Change the configuration; keep its actual connections.
 **Shared midpoint:** [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) (flat_iff_card_and_displacements, four_point_flat_gate): Binary flats characterized by cardinality and displacement closure; four-point gate.
 
 **Remaining gate:** Exact edge/incidence bookkeeping does not imply the adversarial decision-tree lower bound.
+
+**Catalog depth (30 Dec):** 21 reduction statements; 2/14 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/wpc-evasiveness-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-evasiveness-conjecture.lean)
 
@@ -690,6 +776,8 @@ Change the configuration; keep its actual connections.
 
 **Remaining gate:** Exact translation-ball geometry or compact-action isometry does not guarantee a uniformly bounded ℓ¹ distortion embedding.
 
+**Catalog depth (30 Dec):** 10 reduction statements; 4/8 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wp-gnrs-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-gnrs-conjecture.lean)
 
 </details>
@@ -704,6 +792,8 @@ Change the configuration; keep its actual connections.
 **Shared midpoint:** [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) (flat_iff_card_and_displacements, four_point_flat_gate): Binary flats characterized by cardinality and displacement closure; four-point gate.; [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.
 
 **Remaining gate:** Incidence and exact membership accounting do not construct a globally compatible coloring.
+
+**Catalog depth (30 Dec):** 14 reduction statements; 3/11 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/wpc-list-edge-colouring-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-list-edge-colouring-conjecture.lean)
 
@@ -720,6 +810,8 @@ Change the configuration; keep its actual connections.
 
 **Remaining gate:** Connectivity and exact balls give reach, not a spanning path without repetition.
 
+**Catalog depth (30 Dec):** 16 reduction statements; 3/12 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/LovaszConjecture.lovasz_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LovaszConjecture.lean#L60)
 
 </details>
@@ -734,6 +826,8 @@ Change the configuration; keep its actual connections.
 **Shared midpoint:** [SignalYGraphBall](verification/mathlib/SignalYGraphBall.lean) (budget_monotone, translate_ball_iff): Budget monotonicity and translation equivalence for additive balls.; [AffineCoverRankTwo](reports/left-to-solve/problems/entries/c/5/covering-all-but-k-points-with-affine-subspaces--5b0fb4f55882/AffineCoverRankTwo.lean) (flat_iff_card_and_displacements, four_point_flat_gate): Binary flats characterized by cardinality and displacement closure; four-point gate.
 
 **Remaining gate:** Cover witnesses and coordinate projection do not prove the multiplicative domination bound. The staged product-slab counterexample falsifies projection-only domination, not the conjecture; see the [critical-product step](https://lefttosolve.com/p/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H2).
+
+**Catalog depth (30 Dec):** 55 reduction statements; 16/36 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/VizingConjecture.vizing_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/VizingConjecture.lean#L49)
 
@@ -814,6 +908,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 
 **Remaining gate:** Finite rank and group displacement do not link rational points to analytic vanishing.
 
+**Catalog depth (30 Dec):** 885 reduction statements; 229/586 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/BSD.lean#L113)
 
 </details>
@@ -828,6 +924,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 **Shared midpoint:** [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.; [AtomicConservation](SignalY/AtomicConservation.lean) (charge_conserved, nuclei_preserved): Modeled finite charge and nuclei conservation.
 
 **Remaining gate:** Finite positive semidefinite matrices and conservation laws do not construct a continuum quantum field or establish the gap.
+
+**Catalog depth (30 Dec):** 71 reduction statements; 22/48 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/wpc-yang-mills-existence-and-mass-gap) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-yang-mills-existence-and-mass-gap.lean)
 
@@ -844,6 +942,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 
 **Remaining gate:** Ternary character quotients preserve labels and rank, not the binary entropy–influence inequality. The live [within-level entropy step](https://lefttosolve.com/p/wpc-entropy-influence-conjecture.R1.H2) remains open; entropy of levels is already proved upstream.
 
+**Catalog depth (30 Dec):** 14 reduction statements; 4/12 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wpc-entropy-influence-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-entropy-influence-conjecture.lean)
 
 </details>
@@ -858,6 +958,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 **Shared midpoint:** [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.
 
 **Remaining gate:** Gram positivity and symmetry are available; existence of an orthogonal sign matrix for every order is not. The earlier [signed correlation branch](https://lefttosolve.com/p/Hadamard.HadamardConjecture.R2.H2.R1.H2) and the [balanced-block completion branch](https://lefttosolve.com/p/Hadamard.HadamardConjecture.R1.H3.R1.H3.R2.H2) are distinct. A row-support size of 2k and pair intersection k give sign orthogonality; constructing 4k−10 or 4k−9 actual rows with the required parity is not yet established.
+
+**Catalog depth (30 Dec):** 89 reduction statements; 16/52 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/Hadamard.HadamardConjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Hadamard.lean#L91)
 
@@ -874,6 +976,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 
 **Remaining gate:** Rank recovery is linear; protocol partition and communication-cost upper bound must be proved separately. The existing overlap-rank gate is exact; it does not imply the needed large monochromatic rectangles. The catalog's transfer step is already proved.
 
+**Catalog depth (30 Dec):** 14 reduction statements; 4/10 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wpc-log-rank-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-log-rank-conjecture.lean)
 
 </details>
@@ -888,6 +992,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 **Shared midpoint:** [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.
 
 **Remaining gate:** Finite Gram and adjoint certificates do not establish high-energy equidistribution.
+
+**Catalog depth (30 Dec):** 31 reduction statements; 7/21 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/wp-quantum-unique-ergodicity-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-quantum-unique-ergodicity-conjecture.lean)
 
@@ -904,6 +1010,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 
 **Remaining gate:** Classical Ramanujan identities share a name, not the conjecture. No automorphic temperedness bridge.
 
+**Catalog depth (30 Dec):** 19 reduction statements; 1/15 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/wpc-generalized-ramanujan) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-generalized-ramanujan.lean)
 
 </details>
@@ -918,6 +1026,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 **Shared midpoint:** [AffineRankCertificate](SignalY/AffineRankCertificate.lean) (scaled_exact, scaled_trivial_kernel): Exact scaled inverse and trivial kernel under its hypotheses.; [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.
 
 **Remaining gate:** Boolean OR/AND is not field matrix multiplication; no word-RAM lower bound follows.
+
+**Catalog depth (30 Dec):** 16 reduction statements; 7/12 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/wpc-omv-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-omv-conjecture.lean)
 
@@ -934,6 +1044,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 
 **Remaining gate:** Shared translation is genuine; no Liouville cancellation proof. Live catalog labels this known without a solution record; verify status and scope separately.
 
+**Catalog depth (30 Dec):** 72 reduction statements; 13/51 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L57)
 
 </details>
@@ -948,6 +1060,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 **Shared midpoint:** [SetspaceGramMatrix](verification/mathlib/SetspaceGramMatrix.lean) (matrix_symm, matrix_quadratic): Symmetry and nonnegative quadratic form of the constructed Gram matrix.; [SetspaceGramSpectral](verification/mathlib/SetspaceGramSpectral.lean) (hermitian, diagonal_recover): Hermitian property and diagonal recovery for the constructed matrix.; [SetspaceSpectral](SignalY/SetspaceSpectral.lean) (telescope, root_power, norm_transfer): Finite algebraic series and conditional root/norm identities.
 
 **Remaining gate:** Finite matrix positivity and root identities are not a hyperbolic spectral lower bound.
+
+**Catalog depth (30 Dec):** 32 reduction statements; 6/23 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/wp-selberg-s-1-4-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-selberg-s-1-4-conjecture.lean)
 
@@ -964,6 +1078,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 
 **Remaining gate:** Exact difference and least-missing irreducible lemma exist; neither guarantees a prime pair at every even displacement. H1 covers the finite range and H2 the complementary tail. H1 merged, H2 accepted locally and awaiting external review; frequency cancellation and other Goldbach obligations remain.
 
+**Catalog depth (30 Dec):** 63 reduction statements; 15/45 terminal statements marked checked.
+
 [catalog](https://lefttosolve.com/p/GoldbachConjecture.goldbach) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/GoldbachConjecture.lean#L36)
 
 </details>
@@ -978,6 +1094,8 @@ Group sums or spectra; keep the multiplicity and constraints.
 **Shared midpoint:** [SetspaceSpectral](SignalY/SetspaceSpectral.lean) (telescope, root_power, norm_transfer): Finite algebraic series and conditional root/norm identities.
 
 **Remaining gate:** Root-power and norm-transfer identities do not establish a universal lower bound over all polynomials.
+
+**Catalog depth (30 Dec):** 13 reduction statements; 6/9 terminal statements marked checked.
 
 [catalog](https://lefttosolve.com/p/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean#L58)
 
