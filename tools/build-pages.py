@@ -213,19 +213,6 @@ if args.with_audio and audio_config.is_file():
 hero_html = ('<section class="hero" aria-labelledby="' + heading_id + '">' + heading + "\n"
         + lead.replace("<p>", '<p class="lead">', 1) + audio_markup + "</section>\n")
 core = hero_html + introduction
-# Pages has a concise reading entry. Keep the full README and its exact
-# research content intact; only the front-page intro is condensed.
-intro_navigation = re.search(r'<p><a href="#working-language">.*?</p>', introduction, re.S)
-assert intro_navigation, "Missing introduction navigation"
-page_intro = (
-    '<p>This is a model of AI reasoning to extract the relational structure of what is immediately present.</p>\n'
-    '<p><strong>The website is the mathematics in motion.</strong></p>\n'
-    '<p>The past referent <code>A</code> stays fixed. The present referent <code>B</code> moves relative to it. '
-    'Lock <code>B − A = r</code> before applying <code>f(x) = Mx + t</code>.</p>\n'
-    '<p><strong><code>B − A = r ⇒ f(B) − f(A) = Mr</code></strong></p>\n'
-    '<p>Carry relationships with their conditions and witnesses. Lean checks what has been proved; a shared representation alone does not close a problem.</p>\n'
-    + intro_navigation.group(0) + '\n'
-)
 research_ids = ("math-working-language", "proofs-and-examples-by-affine-shape", "left-to-solve")
 research_labels = ("Math working language", "Proofs and examples by affine shape", "Left to Solve")
 research_parts = []
@@ -551,7 +538,7 @@ page = """<!doctype html>
 <meta name="description" content=""" + '"' + html.escape(description, quote=True) + '"' + """>
 <style>""" + style + """</style></head><body>
 <header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks">""" + nav_links + """<a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
-<main>""" + hero_html + page_intro + learning_intro + learning_index + """
+<main>""" + hero_html + introduction + learning_intro + learning_index + """
 <section id="research-record" aria-labelledby="research-record-title"><h2 id="research-record-title">Research archive</h2><p>These dated records distinguish formal checks, reviews and remaining obligations. The learning material above does not turn an open conjecture into an established theorem.</p><details><summary>Progress report and historical status snapshot</summary>""" + progress_html + """</details>
 <section id="pending-ledger" class="secondary">""" + nest("Proof status and submission receipts", '<p class="index-note">Published audit snapshot. Current external status: <a href="https://lefttosolve.com/a/signal-y-observatory">Left to Solve profile</a>.</p>' + pending_archive + grand_archive) + """</section>
 <section id="midpoint-audit">""" + nest("Repository-wide midpoint and proof audit", midpoint_archive) + """</section>
@@ -598,4 +585,4 @@ else:
     (out / "index.html").write_text(page, encoding="utf-8", newline="\n")
     (out / ".nojekyll").touch()
 print("PAGE VERIFIED:", out / "index.html")
-print("README research parity verified: 66 exact track bodies and links, six affine families, three research sections; concise Pages intro, audio configuration and local anchors verified")
+print("README/Pages parity verified: 66 exact track bodies and links, six affine families, three research sections; audio configuration verified; all local anchors resolve")

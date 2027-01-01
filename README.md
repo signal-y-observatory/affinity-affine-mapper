@@ -2,17 +2,15 @@
 
 **Map the entire space first.**
 
-This is a model of AI reasoning to extract the relational structure of what is immediately present. Right now that means the Grand Challenges. Attention moves, the subject changes; the relational mathematics remains the foundation.
+This is a model of AI reasoning to extract the relational structure of what is immediately present.
 
 **The website is the mathematics in motion.**
 
-Hold the past referent `A` fixed. The present referent `B` moves relative to it. Lock the directed displacement `r = B − A` before transporting the pair.
-
-An affine map has the form `f(x) = Mx + t`.
+The past referent `A` stays fixed. The present referent `B` moves relative to it. Lock `B − A = r` before applying `f(x) = Mx + t`.
 
 **`B − A = r ⇒ f(B) − f(A) = Mr`**
 
-The offset cancels; affine combinations are preserved. Prove a shared relationship once, retaining its conditions and witnesses. A common representation is not by itself a proof of the original question. Lean verifies the mathematical statements that have actually been established.
+Carry relationships with their conditions and witnesses. Lean checks what has been proved; a shared representation alone does not close a problem.
 
 [Enter.](https://signal-y-observatory.github.io/affinity-affine-mapper/)
 
