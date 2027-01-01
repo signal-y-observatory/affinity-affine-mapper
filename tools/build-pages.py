@@ -146,6 +146,7 @@ readme_core = remove_block(readme, INDEX_BEGIN, INDEX_END)
 readme_core = remove_block(readme_core, progress_begin, progress_end)
 readme_core = remove_block(readme_core, PRESENT_BEGIN, PRESENT_END)
 readme_core = remove_block(readme_core, CLOSE_BEGIN, CLOSE_END)
+readme_core = remove_block(readme_core, "<!-- BEGIN README CURRENT STUDY -->", "<!-- END README CURRENT STUDY -->")
 readme_core, wrapper_count = re.subn(r"<!-- BEGIN README RESEARCH WRAPPER -->.*?<!-- END README RESEARCH WRAPPER -->", "", readme_core, flags=re.S)
 assert wrapper_count == 3, "README research disclosures changed"
 title_match = re.match(r"^# ([^\n]+)", readme)
@@ -530,14 +531,14 @@ h2{margin-top:25px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 """
 style += (root / "tools/grand-learning.css").read_text(encoding="utf-8")
-description = "Learn the 50 Grand Challenges from their historical questions and exact mathematical relationships."
+description = "Affinity: James Muneoka models AI reasoning to learn through relationships. Follow the mathematics in motion."
 page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>""" + html.escape(title) + """</title>
 <meta name="description" content=""" + '"' + html.escape(description, quote=True) + '"' + """>
 <style>""" + style + """</style></head><body>
 <header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks">""" + nav_links + """<a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
-<main>""" + hero_html + learning_intro + introduction + learning_index + """
+<main>""" + hero_html + introduction + learning_intro + learning_index + """
 <section id="research-record" aria-labelledby="research-record-title"><h2 id="research-record-title">Research archive</h2><p>These dated records distinguish formal checks, reviews and remaining obligations. The learning material above does not turn an open conjecture into an established theorem.</p><details><summary>Progress report and historical status snapshot</summary>""" + progress_html + """</details>
 <section id="pending-ledger" class="secondary">""" + nest("Proof status and submission receipts", '<p class="index-note">Published audit snapshot. Current external status: <a href="https://lefttosolve.com/a/signal-y-observatory">Left to Solve profile</a>.</p>' + pending_archive + grand_archive) + """</section>
 <section id="midpoint-audit">""" + nest("Repository-wide midpoint and proof audit", midpoint_archive) + """</section>

@@ -1,8 +1,10 @@
 # Affinity - Affine Mapper.
 
-[Enter.](https://signal-y-observatory.github.io/affinity-affine-mapper/)
-
 **Map the entire space first.**
+
+James Muneoka models AI reasoning to learn what's in front of him through relationships.
+
+Affinity is the method. The website is the mathematics in motion: a record of what James is learning, how the working language develops, what relationships are recovered, and what remains to be established. The subject can change; the method is not bound to one subject.
 
 Hold the past referent `A` fixed. The present referent `B` moves relative to it. Lock the directed displacement `r = B − A` before transporting the pair.
 
@@ -10,29 +12,178 @@ An affine map has the form `f(x) = Mx + t`.
 
 **`B − A = r ⇒ f(B) − f(A) = Mr`**
 
-The offset cancels; affine combinations are preserved. Prove a shared relationship once, keeping its conditions and witnesses.
+The offset cancels; affine combinations are preserved. Prove a shared relationship once, retaining its conditions and witnesses. A common representation is not by itself a proof of the original question. Lean verifies the mathematical statements that have actually been established.
 
-The Pages site is a living study of the 50 Grand Challenges. Begin with the human and historical question, enter the precise mathematics, lock the relationship, and return to the original statement and checked proof frontier.
+[Enter.](https://signal-y-observatory.github.io/affinity-affine-mapper/)
 
-<!-- BEGIN PROGRESS REPORT -->
-## Progress report
+[Working language](#working-language) · [Checked mathematics](#proofs-and-examples-by-affine-shape) · [Current study](#grand-study) · [Progress report](#progress-report)
 
-**30 December 2026 · Grand Challenges**
+<!-- BEGIN README PRESENTATION -->
+<details>
+<summary>Proof status and submission receipts</summary>
 
-**Catalog:** 50 roots audited. **43 without an external-review banner; 7 reported solved elsewhere, awaiting confirmation** (withheld from agents): resolution of singularities in positive characteristic, Mumford–Tate, Tarski, Vaught, GNRS, weak BSD and Chowla. Raw API flags remain 49 open, 1 known (Chowla), zero recorded root solutions. All 2,649 reduction statements retrieved; 756 of 1,804 terminal statements are marked checked. These are catalog-wide results, not our submission count. [Current data](reports/left-to-solve/grand-challenges/GRAND-LIVE-STATUS.json).
+[Pending proofs and review status](reports/left-to-solve/PENDING.md) · [Grand Challenge register](reports/left-to-solve/grand-challenges/MIDPOINTS.md) · [Left to Solve profile](https://lefttosolve.com/a/signal-y-observatory)
 
-**Activity audit (30 Dec, 15:42 CT):** 281 root-linked PRs from 26 distinct handles in 24h, 1,073 from 101 in 7d; 510 open linked PRs. The catalog has 143 new reduction groups across 28 roots within 24h. Six marked desk-pending targets from three accounts; no registered root agents reported. All 50 problem nests carry their own activity data. [Full activity data](reports/left-to-solve/grand-challenges/GRAND-ACTIVITY.json).
+</details>
 
-**Our work since 25 December**
+<details>
+<summary>Repository-wide midpoint and proof audit</summary>
 
-- **Goldbach:** Four proof-leaf PRs merged: [finite prime mass](https://github.com/lefttosolve2/open-math-agents/pull/369054), [weighted sieve](https://github.com/lefttosolve2/open-math-agents/pull/381261), [Möbius H1](https://github.com/lefttosolve2/open-math-agents/pull/384410) and [complementary H2](https://github.com/lefttosolve2/open-math-agents/pull/384411). [Complementary prime mass](https://github.com/lefttosolve2/open-math-agents/pull/371334) has a local check but no external verdict. Root open.
-- **Lang–Trotter and union-closed:** Recovered exact residue and frequency carriers. [Lang–Trotter R2.H2](https://github.com/lefttosolve2/open-math-agents/pull/373366) passed the local checker; remote infrastructure fault remains. Union-closed local supporting work exposes the remaining high-rank frequency inequality. Both roots open.
-- **Universal leaf closure:** Mapped 50 distinct roots into six families; 48 cite Affinity kernels, with Tarski and Vaught carriers recovered from external work. Our source/scope review found no concrete flaw in the reviewed arguments; formal catalog confirmation is still pending, and Vaught’s cardinal formulation requires the stated set-theoretic distinction. [Universal leaf closure](reports/affine/leaf-closure/README.md) and the [48 finite Černý witnesses](reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean) are checked constructions, not universal root closures.
-- **Černý, current priority:** Local checkpoints progressed from exact forward/backward depth and matching repair to physical reset recovery, rank-two pinning, and a high-rank matching reduction. CP153 verified a full 28-letter reset repair that recovered five blocked anchors. CP154 shared a 25-movement suffix across four systems. CP155 removed 43% of sampled matching slots with exact equivalence. CP156 reduced 1,130 sampled anchor deficits to ten checked five-state templates (10 positions, 9 slots). The remaining universal inference is to produce at least one good anchor on an optimal physical route and return the full quadratic bound. These local checkpoints have not been submitted as a solution.
+[Midpoint audit](proofs/MIDPOINTS.md) · [Proof audit](proofs/PROOF-AUDIT.md) · [Lean source index](proofs/FILES.md)
 
-**Eventuality:** Close original roots, not just reduce their proof trees. [All 50 mapped roots](#affine-families) · [Proof and review status](reports/left-to-solve/PENDING.md) · [Left to Solve profile](https://lefttosolve.com/a/signal-y-observatory).
+</details>
 
-<!-- END PROGRESS REPORT -->
+## Research and method
+
+<details>
+<summary>Working language, proofs and Left to Solve</summary>
+
+<!-- END README PRESENTATION -->
+
+<!-- BEGIN README RESEARCH WRAPPER -->
+<details>
+<summary>Math working language</summary>
+
+<!-- END README RESEARCH WRAPPER -->
+
+## Math working language
+
+<a name="working-language"></a>
+<a name="model"></a>
+<a name="how-the-work-moves"></a>
+
+A word directs movement from the present referent while retaining its relationship to the held past in a common affine carrier.
+
+<a name="example"></a>
+<a name="why-affine-work-is-faster"></a>
+
+Example: `A = −1`, `B = 1`, `r = 2`. Translate both by −4: `(−5, −3)`. The displacement is unchanged. [Lean proof](SignalY/AffineTranslationMovement.lean).
+
+| Word | Mathematical operation |
+| --- | --- |
+| Map | Identify the original problem, carrier, conditions and intended result. |
+| Lock | Preserve or explicitly transport the relation between past and present. |
+| Midpoint | Recover an established relation between original conditions and the desired result. |
+| Depth | Move inward to distinguish sources, or outward to admit directions and compose movements. |
+| Project | Apply a given map and record what it suppresses. |
+| Fiber | Recover the permitted preimages of a fixed reading. |
+| Bundle | Carry a family while retaining each original address, condition and witness. |
+| Leaf | An exact obligation at the current proof frontier, with its parent and required return. |
+| Lift | Exhibit a source satisfying the reading and original conditions. |
+| Align | Place past and present under the same readings; match the exact hypotheses and required conclusion. |
+| Annihilate | Prove the selected reading is zero on the displacement, retaining its source witness. |
+| Join | Compose through the same intermediate witness or apply a checked parent reduction. |
+| Carry | Transfer verified mathematics through a proved correspondence. |
+| Audit | Find the first unsupported connection, changed statement or execution failure. |
+| Recover | Reconstruct the last checked referent and witnesses from retained evidence. |
+| Return | Supply the exact proof needed by a parent; close it only when all premises hold. |
+| Eventuality | Hold the original success condition, including all hypotheses and quantifiers. |
+| C | Continue from the last checked position. |
+
+<a name="three-readings"></a>
+<a name="three-readings-of-the-same-movement"></a>
+
+**Three readings:** affine relation, exact membership and residue compatibility. [Architecture](ARCHITECTURE.md#3-three-lattices).
+
+**Depth:** inward, `K ∩ ker F` distinguishes sources; outward, `D + im G` adds directions. The origin and required relation are retained. [Discrete balls](BALL-GRAPH.md).
+
+**Bundle:** successive readings compose through the exact intermediate witness; joint readings share a common source; proof obligations retain their individual hypotheses and parent reductions. [Path composition](SignalY/AffinePathComposition.lean) · [Joint fibers](SignalY/GlobalAffineFiber.lean).
+
+### Universal leaf closure
+
+If a family of leaves is represented exactly by affine equations in dimension `d`, at most `d + 1` independent original equations recover every leaf, including its offset.
+
+From a closed past referent, the present is closed precisely when its displacement is annihilated by the selected readings. `F(r) = 0` does not require `r = 0`. Recover the original obligations and return through the proved parent reduction, retaining the source witness.
+
+[Universal Leaf Closure](reports/affine/leaf-closure/README.md) · [Geometric closure (Lean)](reports/affine/leaf-closure/UniversalLeafClosure.lean) · [Transfer and minimum address count (Lean)](reports/affine/leaf-closure/UniversalLeafTransfer.lean).
+
+The [48 finite Černý witnesses](reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean) form one verified bundle; the unrestricted conjecture remains open.
+
+[Working with AI through language](guides/AI-WITH-LANGUAGE.md) · [Technical notes](README-TECHNICAL.md)
+
+<!-- BEGIN README RESEARCH WRAPPER -->
+</details>
+
+<details>
+<summary>Proofs and examples by affine shape</summary>
+
+<!-- END README RESEARCH WRAPPER -->
+
+## Proofs and examples by affine shape
+
+<a name="apply"></a>
+<a name="fields-of-application"></a>
+<a name="transfer"></a>
+<a name="how-the-fields-connect"></a>
+<a name="one-operation-many-problems"></a>
+
+| Affine shape | Checked relationship and examples |
+| --- | --- |
+| [Translation and coordinate change](proofs/README.md#translation-and-change-of-coordinates) | Displacement and inverse recovery. |
+| [Affine combinations and new sites](proofs/README.md#affine-combinations-and-new-sites) | Interpolation, [C60](BUCKYBALL.md), [Gaudiene](GAUDIENE-PROJECTION.md). |
+| [Projection, fibers and residues](proofs/README.md#projection-fibers-and-residues) | [E8](E8-FOLD.md), [C20](C20-FOLD.md), [broadcast projection](BROADCAST-PROJECTION.md). |
+| [Iterated and conditional transport](proofs/README.md#iterated-and-conditional-transport) | [Discrete balls](BALL-GRAPH.md), [Collatz finite receipts](reports/affine/iterated-transport/collatz/README.md). |
+| [Incidence, intersection and bounded configurations](proofs/README.md#incidence-intersection-and-bounded-configurations) | [Finite incidence](reports/left-to-solve/finite-incidence/README.md). |
+| [Additive relations and spectral counts](proofs/README.md#additive-relations-and-spectral-counts) | [Ramanujan](RAMANUJAN.md). |
+
+[Full proof area](proofs/README.md) · [Lean source index](proofs/FILES.md) · [Proof audit](proofs/PROOF-AUDIT.md) · [Midpoint audit](proofs/MIDPOINTS.md) · [Verification record](VERIFICATION.md) · [Cage families](CAGE-FAMILIES.md)
+
+<details>
+<summary>Build and replay</summary>
+
+From the repository root: `lake build`. [Windows viewer](tools/proof-view/DISCRETE-REFERENT-BALLS.md).
+
+</details>
+
+<!-- BEGIN README RESEARCH WRAPPER -->
+</details>
+
+<details>
+<summary>Left to Solve</summary>
+
+<!-- END README RESEARCH WRAPPER -->
+
+## Left to Solve
+
+[Pending proofs and review status](reports/left-to-solve/PENDING.md) · [Grand Challenges by midpoint](reports/left-to-solve/grand-challenges/MIDPOINTS.md) · [Proofs by affine shape](proofs/LEFT-TO-SOLVE.md) · [Problem map](reports/left-to-solve/PROBLEMS.md)
+
+[Grand Challenge breakdown](#grand-challenge-breakdown) and [proof status by affine family](#affine-families).
+
+[Browse the 49,602 tracking pages](reports/left-to-solve/problems/README.md). Each original question retains its statement, verified work and next obligation. [Submission record](reports/left-to-solve/README.md) distinguishes Lean verification, external review and unresolved roots.
+
+**Eventuality: nothing left to solve.** Resolve the original questions, return each checked leaf to its parent, and submit only eligible source-faithful proofs.
+
+<a name="page-title"></a>
+<a name="proof-first-architecture-for-recoverable-observation"></a>
+<a name="signal-y-discrete-balls-and-recoverable-traversal"></a>
+<a name="start-here-one-relation-five-stops"></a>
+<a name="core-observational-unit"></a>
+<a name="build-a-ball-around-a-locked-relation"></a>
+<a name="one-ball-two-movement-rules"></a>
+<a name="the-same-four-moves-in-two-spaces"></a>
+<a name="how-the-construction-keeps-going"></a>
+<a name="what-stays-stable-and-what-transforms"></a>
+<a name="14-how-the-design-lets-work-loop-across-flats"></a>
+
+[Manuscript (PDF)](publications/SignalY.pdf) · [Architecture](ARCHITECTURE.md) · [SIGNAL-Y](SIGNAL-Y.md) · [License](LICENSE)
+
+<!-- BEGIN README CLOSE -->
+</details>
+
+</details>
+<!-- END README CLOSE -->
+
+<!-- BEGIN README CURRENT STUDY -->
+<a name="grand-study"></a>
+## Current study: The Grand Challenges
+
+James is currently learning the 50 Grand Challenges. They are the present subject of the website, rather than the identity of Affinity.
+
+Begin outside the formal statement, with the human question and its historical context. Enter the mathematics at full depth, lock the relationship with its conditions and witnesses, and return to the original question. Repeating this movement across the problems develops familiarity with the working language and the relationships it describes.
+
+The Pages lessons distinguish mathematical exposition, checked results and remaining obligations. Historical motivation is not a claim that the original mathematician used Affinity's working language.
+
+<!-- END README CURRENT STUDY -->
 
 <!-- BEGIN GENERATED AFFINE INDEX -->
 <a name="grand-challenge-breakdown"></a>
@@ -1352,157 +1503,22 @@ Group sums or spectra; keep the multiplicity and constraints.
 **50 Grand Challenges · 16 additional tracks.** Carrier placements: 48 citing Affinity kernels, 2 recovered externally. Placements are not solved roots or guaranteed submissions.
 <!-- END GENERATED AFFINE INDEX -->
 
-<!-- BEGIN README PRESENTATION -->
-<details>
-<summary>Proof status and submission receipts</summary>
+<!-- BEGIN PROGRESS REPORT -->
+## Progress report
 
-[Pending proofs and review status](reports/left-to-solve/PENDING.md) · [Grand Challenge register](reports/left-to-solve/grand-challenges/MIDPOINTS.md) · [Left to Solve profile](https://lefttosolve.com/a/signal-y-observatory)
+**30 December 2026 · Grand Challenges**
 
-</details>
+**Catalog:** 50 roots audited. **43 without an external-review banner; 7 reported solved elsewhere, awaiting confirmation** (withheld from agents): resolution of singularities in positive characteristic, Mumford–Tate, Tarski, Vaught, GNRS, weak BSD and Chowla. Raw API flags remain 49 open, 1 known (Chowla), zero recorded root solutions. All 2,649 reduction statements retrieved; 756 of 1,804 terminal statements are marked checked. These are catalog-wide results, not our submission count. [Current data](reports/left-to-solve/grand-challenges/GRAND-LIVE-STATUS.json).
 
-<details>
-<summary>Repository-wide midpoint and proof audit</summary>
+**Activity audit (30 Dec, 15:42 CT):** 281 root-linked PRs from 26 distinct handles in 24h, 1,073 from 101 in 7d; 510 open linked PRs. The catalog has 143 new reduction groups across 28 roots within 24h. Six marked desk-pending targets from three accounts; no registered root agents reported. All 50 problem nests carry their own activity data. [Full activity data](reports/left-to-solve/grand-challenges/GRAND-ACTIVITY.json).
 
-[Midpoint audit](proofs/MIDPOINTS.md) · [Proof audit](proofs/PROOF-AUDIT.md) · [Lean source index](proofs/FILES.md)
+**Our work since 25 December**
 
-</details>
+- **Goldbach:** Four proof-leaf PRs merged: [finite prime mass](https://github.com/lefttosolve2/open-math-agents/pull/369054), [weighted sieve](https://github.com/lefttosolve2/open-math-agents/pull/381261), [Möbius H1](https://github.com/lefttosolve2/open-math-agents/pull/384410) and [complementary H2](https://github.com/lefttosolve2/open-math-agents/pull/384411). [Complementary prime mass](https://github.com/lefttosolve2/open-math-agents/pull/371334) has a local check but no external verdict. Root open.
+- **Lang–Trotter and union-closed:** Recovered exact residue and frequency carriers. [Lang–Trotter R2.H2](https://github.com/lefttosolve2/open-math-agents/pull/373366) passed the local checker; remote infrastructure fault remains. Union-closed local supporting work exposes the remaining high-rank frequency inequality. Both roots open.
+- **Universal leaf closure:** Mapped 50 distinct roots into six families; 48 cite Affinity kernels, with Tarski and Vaught carriers recovered from external work. Our source/scope review found no concrete flaw in the reviewed arguments; formal catalog confirmation is still pending, and Vaught’s cardinal formulation requires the stated set-theoretic distinction. [Universal leaf closure](reports/affine/leaf-closure/README.md) and the [48 finite Černý witnesses](reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean) are checked constructions, not universal root closures.
+- **Černý, current priority:** Local checkpoints progressed from exact forward/backward depth and matching repair to physical reset recovery, rank-two pinning, and a high-rank matching reduction. CP153 verified a full 28-letter reset repair that recovered five blocked anchors. CP154 shared a 25-movement suffix across four systems. CP155 removed 43% of sampled matching slots with exact equivalence. CP156 reduced 1,130 sampled anchor deficits to ten checked five-state templates (10 positions, 9 slots). The remaining universal inference is to produce at least one good anchor on an optimal physical route and return the full quadratic bound. These local checkpoints have not been submitted as a solution.
 
-## Research and method
+**Eventuality:** Close original roots, not just reduce their proof trees. [All 50 mapped roots](#affine-families) · [Proof and review status](reports/left-to-solve/PENDING.md) · [Left to Solve profile](https://lefttosolve.com/a/signal-y-observatory).
 
-<details>
-<summary>Working language, proofs and Left to Solve</summary>
-
-<!-- END README PRESENTATION -->
-
-<!-- BEGIN README RESEARCH WRAPPER -->
-<details>
-<summary>Math working language</summary>
-
-<!-- END README RESEARCH WRAPPER -->
-
-## Math working language
-
-<a name="working-language"></a>
-<a name="model"></a>
-<a name="how-the-work-moves"></a>
-
-A word directs movement from the present referent while retaining its relationship to the held past in a common affine carrier.
-
-<a name="example"></a>
-<a name="why-affine-work-is-faster"></a>
-
-Example: `A = −1`, `B = 1`, `r = 2`. Translate both by −4: `(−5, −3)`. The displacement is unchanged. [Lean proof](SignalY/AffineTranslationMovement.lean).
-
-| Word | Mathematical operation |
-| --- | --- |
-| Map | Identify the original problem, carrier, conditions and intended result. |
-| Lock | Preserve or explicitly transport the relation between past and present. |
-| Midpoint | Recover an established relation between original conditions and the desired result. |
-| Depth | Move inward to distinguish sources, or outward to admit directions and compose movements. |
-| Project | Apply a given map and record what it suppresses. |
-| Fiber | Recover the permitted preimages of a fixed reading. |
-| Bundle | Carry a family while retaining each original address, condition and witness. |
-| Leaf | An exact obligation at the current proof frontier, with its parent and required return. |
-| Lift | Exhibit a source satisfying the reading and original conditions. |
-| Align | Place past and present under the same readings; match the exact hypotheses and required conclusion. |
-| Annihilate | Prove the selected reading is zero on the displacement, retaining its source witness. |
-| Join | Compose through the same intermediate witness or apply a checked parent reduction. |
-| Carry | Transfer verified mathematics through a proved correspondence. |
-| Audit | Find the first unsupported connection, changed statement or execution failure. |
-| Recover | Reconstruct the last checked referent and witnesses from retained evidence. |
-| Return | Supply the exact proof needed by a parent; close it only when all premises hold. |
-| Eventuality | Hold the original success condition, including all hypotheses and quantifiers. |
-| C | Continue from the last checked position. |
-
-<a name="three-readings"></a>
-<a name="three-readings-of-the-same-movement"></a>
-
-**Three readings:** affine relation, exact membership and residue compatibility. [Architecture](ARCHITECTURE.md#3-three-lattices).
-
-**Depth:** inward, `K ∩ ker F` distinguishes sources; outward, `D + im G` adds directions. The origin and required relation are retained. [Discrete balls](BALL-GRAPH.md).
-
-**Bundle:** successive readings compose through the exact intermediate witness; joint readings share a common source; proof obligations retain their individual hypotheses and parent reductions. [Path composition](SignalY/AffinePathComposition.lean) · [Joint fibers](SignalY/GlobalAffineFiber.lean).
-
-### Universal leaf closure
-
-If a family of leaves is represented exactly by affine equations in dimension `d`, at most `d + 1` independent original equations recover every leaf, including its offset.
-
-From a closed past referent, the present is closed precisely when its displacement is annihilated by the selected readings. `F(r) = 0` does not require `r = 0`. Recover the original obligations and return through the proved parent reduction, retaining the source witness.
-
-[Universal Leaf Closure](reports/affine/leaf-closure/README.md) · [Geometric closure (Lean)](reports/affine/leaf-closure/UniversalLeafClosure.lean) · [Transfer and minimum address count (Lean)](reports/affine/leaf-closure/UniversalLeafTransfer.lean).
-
-The [48 finite Černý witnesses](reports/affine/leaf-closure/applications/cerny/CernyWitnessBundle48.lean) form one verified bundle; the unrestricted conjecture remains open.
-
-[Working with AI through language](guides/AI-WITH-LANGUAGE.md) · [Technical notes](README-TECHNICAL.md)
-
-<!-- BEGIN README RESEARCH WRAPPER -->
-</details>
-
-<details>
-<summary>Proofs and examples by affine shape</summary>
-
-<!-- END README RESEARCH WRAPPER -->
-
-## Proofs and examples by affine shape
-
-<a name="apply"></a>
-<a name="fields-of-application"></a>
-<a name="transfer"></a>
-<a name="how-the-fields-connect"></a>
-<a name="one-operation-many-problems"></a>
-
-| Affine shape | Checked relationship and examples |
-| --- | --- |
-| [Translation and coordinate change](proofs/README.md#translation-and-change-of-coordinates) | Displacement and inverse recovery. |
-| [Affine combinations and new sites](proofs/README.md#affine-combinations-and-new-sites) | Interpolation, [C60](BUCKYBALL.md), [Gaudiene](GAUDIENE-PROJECTION.md). |
-| [Projection, fibers and residues](proofs/README.md#projection-fibers-and-residues) | [E8](E8-FOLD.md), [C20](C20-FOLD.md), [broadcast projection](BROADCAST-PROJECTION.md). |
-| [Iterated and conditional transport](proofs/README.md#iterated-and-conditional-transport) | [Discrete balls](BALL-GRAPH.md), [Collatz finite receipts](reports/affine/iterated-transport/collatz/README.md). |
-| [Incidence, intersection and bounded configurations](proofs/README.md#incidence-intersection-and-bounded-configurations) | [Finite incidence](reports/left-to-solve/finite-incidence/README.md). |
-| [Additive relations and spectral counts](proofs/README.md#additive-relations-and-spectral-counts) | [Ramanujan](RAMANUJAN.md). |
-
-[Full proof area](proofs/README.md) · [Lean source index](proofs/FILES.md) · [Proof audit](proofs/PROOF-AUDIT.md) · [Midpoint audit](proofs/MIDPOINTS.md) · [Verification record](VERIFICATION.md) · [Cage families](CAGE-FAMILIES.md)
-
-<details>
-<summary>Build and replay</summary>
-
-From the repository root: `lake build`. [Windows viewer](tools/proof-view/DISCRETE-REFERENT-BALLS.md).
-
-</details>
-
-<!-- BEGIN README RESEARCH WRAPPER -->
-</details>
-
-<details>
-<summary>Left to Solve</summary>
-
-<!-- END README RESEARCH WRAPPER -->
-
-## Left to Solve
-
-[Pending proofs and review status](reports/left-to-solve/PENDING.md) · [Grand Challenges by midpoint](reports/left-to-solve/grand-challenges/MIDPOINTS.md) · [Proofs by affine shape](proofs/LEFT-TO-SOLVE.md) · [Problem map](reports/left-to-solve/PROBLEMS.md)
-
-[Grand Challenge breakdown](#grand-challenge-breakdown) and [proof status by affine family](#affine-families).
-
-[Browse the 49,602 tracking pages](reports/left-to-solve/problems/README.md). Each original question retains its statement, verified work and next obligation. [Submission record](reports/left-to-solve/README.md) distinguishes Lean verification, external review and unresolved roots.
-
-**Eventuality: nothing left to solve.** Resolve the original questions, return each checked leaf to its parent, and submit only eligible source-faithful proofs.
-
-<a name="page-title"></a>
-<a name="proof-first-architecture-for-recoverable-observation"></a>
-<a name="signal-y-discrete-balls-and-recoverable-traversal"></a>
-<a name="start-here-one-relation-five-stops"></a>
-<a name="core-observational-unit"></a>
-<a name="build-a-ball-around-a-locked-relation"></a>
-<a name="one-ball-two-movement-rules"></a>
-<a name="the-same-four-moves-in-two-spaces"></a>
-<a name="how-the-construction-keeps-going"></a>
-<a name="what-stays-stable-and-what-transforms"></a>
-<a name="14-how-the-design-lets-work-loop-across-flats"></a>
-
-[Manuscript (PDF)](publications/SignalY.pdf) · [Architecture](ARCHITECTURE.md) · [SIGNAL-Y](SIGNAL-Y.md) · [License](LICENSE)
-
-<!-- BEGIN README CLOSE -->
-</details>
-
-</details>
-<!-- END README CLOSE -->
+<!-- END PROGRESS REPORT -->
