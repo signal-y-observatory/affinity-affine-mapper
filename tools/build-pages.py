@@ -213,6 +213,11 @@ if args.with_audio and audio_config.is_file():
 hero_html = ('<section class="hero" aria-labelledby="' + heading_id + '">' + heading + "\n"
         + lead.replace("<p>", '<p class="lead">', 1) + audio_markup + "</section>\n")
 core = hero_html + introduction
+# The repository retains the longer opening; Pages uses the concise first paragraph.
+page_intro = introduction.replace(
+    '<p>'+html.escape('This is a model of AI reasoning to extract the relational structure of what is immediately present. Right now that means the Grand Challenges. Attention moves, the subject changes; the relational mathematics remains the foundation.')+'</p>',
+    '<p>'+html.escape('This is a model of AI reasoning to extract the relational structure of what is immediately present.')+'</p>', 1)
+assert page_intro != introduction, "Expected repository opening to adapt for Pages"
 research_ids = ("math-working-language", "proofs-and-examples-by-affine-shape", "left-to-solve")
 research_labels = ("Math working language", "Proofs and examples by affine shape", "Left to Solve")
 research_parts = []
@@ -538,7 +543,7 @@ page = """<!doctype html>
 <meta name="description" content=""" + '"' + html.escape(description, quote=True) + '"' + """>
 <style>""" + style + """</style></head><body>
 <header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks">""" + nav_links + """<a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
-<main>""" + hero_html + introduction + learning_intro + learning_index + """
+<main>""" + hero_html + page_intro + learning_intro + learning_index + """
 <section id="research-record" aria-labelledby="research-record-title"><h2 id="research-record-title">Research archive</h2><p>These dated records distinguish formal checks, reviews and remaining obligations. The learning material above does not turn an open conjecture into an established theorem.</p><details><summary>Progress report and historical status snapshot</summary>""" + progress_html + """</details>
 <section id="pending-ledger" class="secondary">""" + nest("Proof status and submission receipts", '<p class="index-note">Published audit snapshot. Current external status: <a href="https://lefttosolve.com/a/signal-y-observatory">Left to Solve profile</a>.</p>' + pending_archive + grand_archive) + """</section>
 <section id="midpoint-audit">""" + nest("Repository-wide midpoint and proof audit", midpoint_archive) + """</section>

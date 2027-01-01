@@ -2,7 +2,7 @@
 
 **Map the entire space first.**
 
-This is a model of AI reasoning to extract the relational structure of what is immediately present.
+This is a model of AI reasoning to extract the relational structure of what is immediately present. Right now that means the Grand Challenges. Attention moves, the subject changes; the relational mathematics remains the foundation.
 
 **The website is the mathematics in motion.**
 
