@@ -1,0 +1,17 @@
+
+.eyebrow{font:600 .79rem/1.5 var(--mono);letter-spacing:.04em;color:#e7c384;margin:0 0 8px}
+.study{margin:20px 0 22px}.study h2{font-size:clamp(1.6rem,4vw,2.05rem);line-height:1.2;margin:10px 0 14px;letter-spacing:-.035em}
+.study-cycle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:18px 0}
+.study-cycle span{border:1px solid #534c3e;padding:9px 8px;color:#e7c384;font:600 .78rem/1.45 var(--mono);border-radius:4px}
+.study-note{color:var(--muted);font-size:.9rem;border-left:2px solid #8c795b;padding-left:12px}
+.grand-lesson{padding:10px 0 12px;border-bottom:1px solid #49443a;margin-bottom:12px;font-size:.94rem;overflow-wrap:anywhere}
+.grand-lesson p{margin:0 0 10px;line-height:1.62}
+.grand-lesson .step{display:block;font:600 .75rem/1.5 var(--mono);color:#e7c384;text-transform:uppercase;letter-spacing:.035em;margin:0 0 4px}
+.grand-lesson .entry-math{border-left:2px solid #5d7180;padding-left:12px;background:#1b1c1c;padding-top:9px;padding-bottom:9px}
+.grand-lesson .lock{border-left:2px solid #a68856;padding-left:12px}
+.grand-lesson .source{font-size:.82rem;color:var(--muted)}
+.return-label{font:600 .75rem/1.5 var(--mono);color:#e7c384;text-transform:uppercase;margin:0 0 8px}
+#research-record{border-top:1px solid var(--line);margin-top:35px;padding-top:24px}
+#research-record>details{border:1px solid var(--line);border-radius:5px;padding:14px;margin:12px 0}
+#research-record>details>summary{color:#e7c384}
+@media(max-width:620px){.study-cycle{grid-template-columns:repeat(2,minmax(0,1fr))}.grand-lesson{font-size:.93rem}.study h2{font-size:1.55rem}}

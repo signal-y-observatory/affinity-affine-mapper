@@ -9,6 +9,7 @@ import markdown
 REPO = "https://github.com/signal-y-observatory/affinity-affine-mapper"
 parser = argparse.ArgumentParser()
 parser.add_argument("--preview", type=Path)
+parser.add_argument("--with-audio", action="store_true", help="Explicitly include configured recording; off by default")
 parser.add_argument("--sync-readme", action="store_true", help="Refresh the generated README family index from the proof ledgers")
 parser.add_argument("--check", action="store_true", help="Fail if the generated page differs from the committed HTML")
 args = parser.parse_args()
@@ -200,7 +201,7 @@ assert introduction.strip(), "Missing core introduction"
 audio_config = root / "docs" / "audio.json"
 audio_src = None
 audio_markup = ""
-if audio_config.is_file():
+if args.with_audio and audio_config.is_file():
     track = json.loads(audio_config.read_text(encoding="utf-8"))
     audio_src = track["src"]
     assert re.fullmatch(r"assets/[a-z0-9-]+[.]mp3", audio_src), "Invalid audio asset"
@@ -208,8 +209,9 @@ if audio_config.is_file():
     audio_markup = ('<div class="hero-audio"><audio controls preload="metadata" src="'
                     + html.escape(audio_src, quote=True) + '" aria-label="'
                     + html.escape(track["title"], quote=True) + '"></audio></div>')
-core = ('<section class="hero" aria-labelledby="' + heading_id + '">' + heading + "\n"
-        + lead.replace("<p>", '<p class="lead">', 1) + audio_markup + "</section>\n" + introduction)
+hero_html = ('<section class="hero" aria-labelledby="' + heading_id + '">' + heading + "\n"
+        + lead.replace("<p>", '<p class="lead">', 1) + audio_markup + "</section>\n")
+core = hero_html + introduction
 research_ids = ("math-working-language", "proofs-and-examples-by-affine-shape", "left-to-solve")
 research_labels = ("Math working language", "Proofs and examples by affine shape", "Left to Solve")
 research_parts = []
@@ -428,9 +430,38 @@ assert len(readme_leaf_check.leaves) == len(page_leaf_check.leaves) == 66
 for number, (left, right) in enumerate(zip(readme_leaf_check.leaves, page_leaf_check.leaves), 1):
     assert left == right, ("README/Pages leaf divergence", number, left, right)
 
-nav_links = ('<a href="#progress-report">Progress</a><a href="#affine-families">Families</a>'
-             '<a href="#math-working-language">Language</a>'
-             '<a href="#pending-ledger">Proof status</a>')
+
+# Enrich the 50 grand roots only; preserve original exact leaf bodies and
+# all 16 supplementary tracks verbatim.
+lesson_rows = json.loads((root / "tools/grand-learning.json").read_text(encoding="utf-8"))
+lessons = {row[0]: row[1:] for row in lesson_rows}
+assert len(lessons) == len(lesson_rows) == 50
+seen_lessons = set()
+def enrich_lesson(match):
+    label = html.unescape(match.group(1))
+    if label not in lessons:
+        return match.group(0)
+    assert label not in seen_lessons, label
+    seen_lessons.add(label)
+    outside, mathematics, lock, *sources = lessons[label]
+    block = ('<article class="grand-lesson" aria-label="Grand Challenge lesson">'
+             '<p><span class="step">01 · Outside view / historical motivation</span>' + html.escape(outside) + '</p>'
+             '<p class="entry-math"><span class="step">02 · Enter the mathematics</span>' + html.escape(mathematics) + '</p>'
+             '<p class="lock"><span class="step">03 · Lock the relation</span>' + html.escape(lock) + '</p>')
+    if sources:
+        block += '<p class="source"><a href="' + html.escape(sources[0], quote=True) + '">Historical or mathematical source ↗</a></p>'
+    block += '</article><p class="return-label">04 · Return: original statement, checked work and remaining gate</p>'
+    return match.group(0)[:-len('<div class="leaf-body">')] + block + '<div class="leaf-body">'
+learning_index = re.sub(r'<details class="leaf"><summary>(.*?)</summary><div class="leaf-body">', enrich_lesson, affine_index, flags=re.S)
+assert seen_lessons == set(lessons), ("Missing lessons", set(lessons)-seen_lessons)
+assert learning_index.count('class="grand-lesson"') == 50
+assert re.sub(r'<article class="grand-lesson"[^>]*>.*?</article><p class="return-label">.*?</p>', "", learning_index, flags=re.S) == affine_index, "Original research leaf body changed"
+learning_intro = (root / "tools/grand-learning-intro.html").read_text(encoding="utf-8")
+learning_index = learning_index.replace('The affine families.</h2>', 'The Grand Challenges by shared relation.</h2>', 1)
+learning_index = learning_index.replace('One shared relationship, many original questions. Open a family to recover the midpoint, the remaining gate and the exact proof targets.', 'Open a family, then a problem. Each lesson moves from the human and historical question into dense mathematics, locks the exact condition and returns to the original statement and proof frontier.', 1)
+
+nav_links = ('<a href="#grand-study">Learn</a><a href="#affine-families">Grand Challenges</a>'
+             '<a href="#math-working-language">Language</a><a href="#research-record">Research archive</a>')
 
 # Preserve the canonical README markup and audit every source link through the
 # new disclosure layout. The visible hero stays short; references stay nested.
@@ -498,16 +529,19 @@ h2{margin-top:25px}
 @media(max-width:620px){main{padding-top:24px}.hero{margin-bottom:22px}.hero .lead{font-size:1.04rem;margin-bottom:12px}.hero p:not(.lead){font-size:.94rem;line-height:1.52}.navlinks{gap:6px 12px}.family>summary{grid-template-columns:1fr;gap:3px}.family-count{grid-row:auto;grid-column:1}.family-hint{grid-row:auto}.family-body{padding-left:10px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 """
+style += (root / "tools/grand-learning.css").read_text(encoding="utf-8")
+description = "Learn the 50 Grand Challenges from their historical questions and exact mathematical relationships."
 page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>""" + html.escape(title) + """</title>
 <meta name="description" content=""" + '"' + html.escape(description, quote=True) + '"' + """>
 <style>""" + style + """</style></head><body>
 <header><nav class="nav" aria-label="Page navigation"><a class="brand" href="./">signal y / observatory</a><div class="navlinks">""" + nav_links + """<a href="https://github.com/signal-y-observatory/affinity-affine-mapper">Repository ↗</a></div></nav></header>
-<main>""" + core + progress_html + affine_index + """
+<main>""" + hero_html + learning_intro + introduction + learning_index + """
+<section id="research-record" aria-labelledby="research-record-title"><h2 id="research-record-title">Research archive</h2><p>These dated records distinguish formal checks, reviews and remaining obligations. The learning material above does not turn an open conjecture into an established theorem.</p><details><summary>Progress report and historical status snapshot</summary>""" + progress_html + """</details>
 <section id="pending-ledger" class="secondary">""" + nest("Proof status and submission receipts", '<p class="index-note">Published audit snapshot. Current external status: <a href="https://lefttosolve.com/a/signal-y-observatory">Left to Solve profile</a>.</p>' + pending_archive + grand_archive) + """</section>
 <section id="midpoint-audit">""" + nest("Repository-wide midpoint and proof audit", midpoint_archive) + """</section>
-<section aria-labelledby="research"><h2 id="research">Research and method</h2>""" + nest("Working language, proofs and Left to Solve", reference_html) + """</section></main>
+<section aria-labelledby="research"><h2 id="research">Research and method</h2>""" + nest("Working language, proofs and Left to Solve", reference_html) + """</section></section></main>
 <footer><a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/README.md">Repository README</a> · <a href="https://github.com/signal-y-observatory/affinity-affine-mapper/blob/main/reports/left-to-solve/PENDING.md">Pending ledger</a><!-- README content: """ + readme_blob[:12] + """ --></footer>
 <script>
 (function(){
@@ -532,6 +566,8 @@ after_links = Counter(re.findall(r'<a\b[^>]*href="([^"]+)"', page))
 assert not (before_links - after_links), "Missing links: " + str(before_links - after_links)
 assert page.count('class="leaf"') == 66
 assert page.count('class="family"') == 6
+assert page.count('class="grand-lesson"') == 50
+assert page.index('id="grand-study"') < page.index('id="research-record"')
 check = Check()
 check.feed(page)
 assert all(f in check.ids for f in check.fragments), set(check.fragments) - check.ids

@@ -12,6 +12,8 @@ An affine map has the form `f(x) = Mx + t`.
 
 The offset cancels; affine combinations are preserved. Prove a shared relationship once, keeping its conditions and witnesses.
 
+The Pages site is a living study of the 50 Grand Challenges. Begin with the human and historical question, enter the precise mathematics, lock the relationship, and return to the original statement and checked proof frontier.
+
 <!-- BEGIN PROGRESS REPORT -->
 ## Progress report
 
