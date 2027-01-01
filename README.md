@@ -2,7 +2,7 @@
 
 **Map the entire space first.**
 
-James models AI reasoning to extract the relational structure of what is immediately present. Right now that means the Grand Challenges. Attention moves, the subject changes; the relational mathematics remains the foundation.
+This is a model of AI reasoning to extract the relational structure of what is immediately present. Right now that means the Grand Challenges. Attention moves, the subject changes; the relational mathematics remains the foundation.
 
 **The website is the mathematics in motion.**
 
@@ -177,7 +177,7 @@ From the repository root: `lake build`. [Windows viewer](tools/proof-view/DISCRE
 <a name="grand-study"></a>
 ## Current study: The Grand Challenges
 
-James is currently learning the 50 Grand Challenges. They are the present subject of the website, rather than the identity of Affinity.
+The model is currently applied to the 50 Grand Challenges. They are the present subject of the website, rather than the identity of Affinity.
 
 Begin outside the formal statement, with the human question and its historical context. Enter the mathematics at full depth, lock the relationship with its conditions and witnesses, and return to the original question. Repeating this movement across the problems develops familiarity with the working language and the relationships it describes.
 

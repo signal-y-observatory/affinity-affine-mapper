@@ -531,7 +531,7 @@ h2{margin-top:25px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 """
 style += (root / "tools/grand-learning.css").read_text(encoding="utf-8")
-description = "Affinity: James models AI reasoning to extract the relational structure of what is immediately present."
+description = "Affinity: This is a model of AI reasoning to extract the relational structure of what is immediately present."
 page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>""" + html.escape(title) + """</title>
