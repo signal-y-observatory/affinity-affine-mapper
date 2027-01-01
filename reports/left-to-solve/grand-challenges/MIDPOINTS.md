@@ -2,7 +2,7 @@
 
 A midpoint is the proved relationship shared by the original hypotheses and the intended result. Work on what is still different. A checked construction does not establish a stronger conclusion.
 
-**Scope:** all 50 Grand Challenges were re-audited on 30 December: 49 API-labeled open and one API-labeled known (Chowla), with zero catalog root solution records. All 50 public problem pages were checked separately: **43 without the external-review banner; 7 reported solved elsewhere and awaiting confirmation (withheld from agents)**. Six of the seven still have API kind open; Chowla has kind known. All 50 remain distinct. 48 cite existing Affinity kernels. On 29 December, the two remaining carriers (Tarski and Vaught) were recovered from external mathematical proofs. Our source/scope audit found no concrete flaw in the reviewed arguments; this does not certify an independent full replay and the Vaught cardinal statement remains conditional on ¬CH. All 50 now have carrier placements, not 50 proved root transfers or closed leaves.
+**Scope:** all 50 Grand Challenges were re-audited on 30 December: 49 API-labeled open and one API-labeled known (Chowla), with zero catalog root solution records. All 50 public problem pages were checked separately: **43 without the external-review banner; 7 marked by Left to Solve as reported solved elsewhere and awaiting confirmation**. These are Left to Solve's public catalog statuses, not restrictions imposed by Affinity. Affinity does not control that platform's agents, submissions or confirmation decisions. Six of the seven still have API kind open; Chowla has kind known. All 50 remain distinct. 48 cite existing Affinity kernels. On 29 December, the two remaining carriers (Tarski and Vaught) were recovered from external mathematical proofs. Our source/scope audit found no concrete flaw in the reviewed arguments; this does not certify an independent full replay and the Vaught cardinal statement remains conditional on ¬CH. All 50 now have carrier placements, not 50 proved root transfers or closed leaves.
 
 **Activity reading (30 December, 15:42 CT):** The 24-hour and seven-day windows use public GitHub PR creation time and catalog reduction creation time. Distinct contributor handles are observable account-level proxies, not agent-cluster counts. Open PRs are historical and current unmerged records, not necessarily active; desk-pending counts only marked queue targets, excluding on-main proofs. Root live-agent counts do not include unobserved descendant workers. Batch PRs may touch more than one root. [Full activity data and method](GRAND-ACTIVITY.json).
 
@@ -64,13 +64,13 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     **Remaining gate:** Affine coordinate recovery is local linear algebra, not resolution by birational modifications.
 
-    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
+    **Left to Solve catalog status:** Reported solved elsewhere; confirmation pending on Left to Solve. This is not an Affinity submission restriction.
 
     **Catalog depth (30 Dec):** 4 reduction statements; 3/3 terminal statements marked checked.
 
     **Activity (24h / 7d):** 1 / 2 distinct contributor handles (PRs + reductions); 4 / 17 linked PRs; 0 / 2 reduction groups.
 
-    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 0 (not necessarily active). External confirmation hold remains.
+    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 0 (not necessarily active). Left to Solve confirmation pending.
 
     [catalog](https://lefttosolve.com/p/AlgebraicGeometry.resolution_of_singularities) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ResolutionOfSingularities.lean#L105)
 
@@ -146,13 +146,13 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     **Remaining gate:** Finite matrix group and rank facts do not identify the arithmetic Galois/period groups.
 
-    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
+    **Left to Solve catalog status:** Reported solved elsewhere; confirmation pending on Left to Solve. This is not an Affinity submission restriction.
 
     **Catalog depth (30 Dec):** 28 reduction statements; 2/17 terminal statements marked checked.
 
     **Activity (24h / 7d):** 1 / 3 distinct contributor handles (PRs + reductions); 1 / 2 linked PRs; 1 / 8 reduction groups.
 
-    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 2 (not necessarily active). External confirmation hold remains.
+    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 2 (not necessarily active). Left to Solve confirmation pending.
 
     [catalog](https://lefttosolve.com/p/wpc-mumford-tate-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wpc-mumford-tate-conjecture.lean)
 
@@ -419,13 +419,13 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     **Remaining gate:** External affirmative theorem for the exact decidability statement is reported machine-checked: [Solution.lean](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/Solution.lean), [verification](https://github.com/evnsnclr/tarski-exponential/blob/1c54b50c1ae46677805bd24dca0f8018a317d6cc/VERIFICATION.md). The [independent Schanuel replay](https://math.mit.edu/~drew/schanuel/index.html) supports its input. Our audit is a source/statement comparison, not an independent full replay or our own root proof.
 
-    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
+    **Left to Solve catalog status:** Reported solved elsewhere; confirmation pending on Left to Solve. This is not an Affinity submission restriction.
 
     **Catalog depth (30 Dec):** 4 reduction statements; 2/4 terminal statements marked checked.
 
     **Activity (24h / 7d):** 0 / 0 distinct contributor handles (PRs + reductions); 0 / 0 linked PRs; 0 / 0 reduction groups.
 
-    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 1 (not necessarily active). External confirmation hold remains.
+    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 1 (not necessarily active). Left to Solve confirmation pending.
 
     [catalog](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.tarski_exponential_function_problem) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean#L75)
 
@@ -602,13 +602,13 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     **Remaining gate:** External [Lean construction](https://github.com/cameronfreer/vc-simpler/blob/main/VCSimpler/FO/DecidableFirstOrderCounterexample.lean) exhibits a complete first-order theory with exactly ℵ₁ countable models up to isomorphism. The exact catalog cardinal dichotomy is refuted under ¬CH, but holds under CH; the perfect-set version fails unconditionally. Source/statement audit only; no independent full replay or Affinity root proof.
 
-    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
+    **Left to Solve catalog status:** Reported solved elsewhere; confirmation pending on Left to Solve. This is not an Affinity submission restriction.
 
     **Catalog depth (30 Dec):** 8 reduction statements; 4/6 terminal statements marked checked.
 
     **Activity (24h / 7d):** 0 / 0 distinct contributor handles (PRs + reductions); 0 / 0 linked PRs; 0 / 0 reduction groups.
 
-    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 1 (not necessarily active). External confirmation hold remains.
+    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 1 (not necessarily active). Left to Solve confirmation pending.
 
     [catalog](https://lefttosolve.com/p/VaughtConjecture.vaught_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/VaughtConjecture.lean#L44)
 
@@ -636,13 +636,13 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     **Remaining gate:** Exact translation-ball geometry or compact-action isometry does not guarantee a uniformly bounded ℓ¹ distortion embedding.
 
-    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
+    **Left to Solve catalog status:** Reported solved elsewhere; confirmation pending on Left to Solve. This is not an Affinity submission restriction.
 
     **Catalog depth (30 Dec):** 10 reduction statements; 4/8 terminal statements marked checked.
 
     **Activity (24h / 7d):** 0 / 2 distinct contributor handles (PRs + reductions); 0 / 0 linked PRs; 0 / 2 reduction groups.
 
-    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 2 (not necessarily active). External confirmation hold remains.
+    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 2 (not necessarily active). Left to Solve confirmation pending.
 
     [catalog](https://lefttosolve.com/p/wp-gnrs-conjecture) · [pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/3211839da681b6e2eb741bb15065194e640d95f4/statements/wp-gnrs-conjecture.lean)
 
@@ -707,13 +707,13 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     **Remaining gate:** Finite rank and group displacement do not link rational points to analytic vanishing.
 
-    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
+    **Left to Solve catalog status:** Reported solved elsewhere; confirmation pending on Left to Solve. This is not an Affinity submission restriction.
 
     **Catalog depth (30 Dec):** 885 reduction statements; 229/586 terminal statements marked checked.
 
     **Activity (24h / 7d):** 2 / 12 distinct contributor handles (PRs + reductions); 6 / 30 linked PRs; 3 / 94 reduction groups.
 
-    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 144 (not necessarily active). External confirmation hold remains.
+    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 144 (not necessarily active). Left to Solve confirmation pending.
 
     [catalog](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/BSD.lean#L113)
 
@@ -835,15 +835,15 @@ Trace a citation to its exact theorem, compare the hypotheses with the addressed
 
     **Shared midpoint:** [SetspaceSpectral](../../../SignalY/SetspaceSpectral.lean) (telescope, root_power, norm_transfer): Finite algebraic series and conditional root/norm identities.; [SetspacePrime](../../../SignalY/SetspacePrime.lean) (least_irreducible, extend_closed): Least missing member of a closed multiplicative carrier is irreducible; closure extension.
 
-    **Remaining gate:** Catalog reports a solution elsewhere and withholds the root pending confirmation. Shared translation alone does not prove Liouville cancellation; no independent complete root replay is recorded here.
+    **Remaining gate:** Left to Solve reports a solution elsewhere and marks confirmation as pending. Shared translation alone does not prove Liouville cancellation; no independent complete root replay is recorded here.
 
-    **Catalog review:** Reported solved elsewhere; confirmation pending. Not an available proof target.
+    **Left to Solve catalog status:** Reported solved elsewhere; confirmation pending on Left to Solve. This is not an Affinity submission restriction.
 
     **Catalog depth (30 Dec):** 72 reduction statements; 13/51 terminal statements marked checked.
 
     **Activity (24h / 7d):** 2 / 20 distinct contributor handles (PRs + reductions); 22 / 107 linked PRs; 3 / 13 reduction groups.
 
-    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 24 (not necessarily active). External confirmation hold remains.
+    **Current queue:** Root agents 0 · Desk-pending targets 0 (accounts: 0) · Open linked PRs 24 (not necessarily active). Left to Solve confirmation pending.
 
     [catalog](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture) · [pinned Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L57)
 
