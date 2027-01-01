@@ -108,7 +108,7 @@ def make_readme_index():
     shared_rows = [line.strip("|").split(" | ") for line in shared.splitlines() if line.startswith("| ")][2:]
     assert len(shared_rows) == 6
     result = ['<a name="grand-challenge-breakdown"></a>', '<a name="affine-families"></a>', '## The affine families.', '',
-        'One shared relationship, many original questions. Open a family to recover the midpoint, the remaining gate and the exact proof targets.', '']
+        'Research families organize related operations and comparisons. Open a family to see the evidence class, remaining gate and exact proof targets.', '']
     total = 0
     for i, ((slug, name, hint, count), row, group) in enumerate(zip(families, shared_rows, groups)):
         label, rel, gate = (x.strip() for x in row)
@@ -118,7 +118,7 @@ def make_readme_index():
         total += count
         result += [f'<a name="{slug}"></a>', '<details>',
             f'<summary>{name} · {count} grand · {len(routed[i])} additional</summary>', '',
-            hint, '', '**Shared midpoint:** ' + rebase_md(rel, "proofs"), '',
+            hint, '', '**Reusable operations (within their stated scope):** ' + rebase_md(rel, "proofs"), '',
             '**Remaining gate:** ' + rebase_md(gate, "proofs"), '',
             '<details>', f'<summary>Grand Challenges · {count}</summary>', '']
         result += [readme_leaf(entry, grand_dir) for entry in rows]
@@ -126,7 +126,7 @@ def make_readme_index():
         result += [readme_leaf(entry, pending_dir) for entry in routed[i]]
         result += ['</details>', '', '</details>', '']
     assert total == 50 and sum(map(len, routed)) == 16
-    result += ['**50 Grand Challenges · 16 additional tracks.** Carrier placements: 48 citing Affinity kernels, 2 recovered externally. Placements are not solved roots or guaranteed submissions.', '']
+    result += ['**50 Grand Challenges · 16 additional tracks.** Dated evidence audit: 39 comparison-only citations, 9 root-specific tracks with open gates, 2 external references. These are research placements, not proved transfers, solved roots or guaranteed submissions.', '']
     return "\n".join(result)
 
 readme = source.read_text(encoding="utf-8")
@@ -363,7 +363,7 @@ for i, ((slug, name, hint, count), row, group) in enumerate(zip(families, shared
         '<span class="family-hint">' + html.escape(hint) + '</span>'
         '<span class="family-count">' + str(count) + ' grand · ' + str(len(routed[i])) + ' additional</span></summary>'
         '<div class="family-body"><dl class="relation">'
-        '<dt>Shared midpoint</dt><dd>' + row[1] + '</dd>'
+        '<dt>Reusable operations (within their stated scope)</dt><dd>' + row[1] + '</dd>'
         '<dt>Remaining gate</dt><dd>' + row[2] + '</dd></dl>'
         '<details class="family-group"><summary>Grand Challenges · ' + str(count) + '</summary>'
         + grand_leaves + '</details>'
@@ -384,9 +384,9 @@ grand_archive = without_groups(midpoint_grand, grand_groups)
 affine_index = ('<section id="affine-families" aria-labelledby="affine-index-title">'
     '<a name="grand-challenge-breakdown"></a><h2 id="affine-index-title">The affine families.</h2>'
     '<p class="index-note">One shared relationship, many original questions. '
-    'Open a family to recover the midpoint, the remaining gate and the exact proof targets.</p>'
+    'Open a family to see the evidence class, remaining gate and exact proof targets.</p>'
     + "".join(family_cards) +
-    '<p class="index-foot">50 Grand Challenges · 16 additional tracks. Carrier placements: 48 citing Affinity kernels, 2 recovered externally. Placements are not solved roots or guaranteed submissions.</p></section>')
+    '<p class="index-foot">50 Grand Challenges · 16 additional tracks. Dated evidence audit: 39 comparison-only citations, 9 root-specific tracks with open gates, 2 external references. These are research placements, not proved transfers, solved roots or guaranteed submissions.</p></section>')
 
 # Check the full family index visually represented in README, not only
 # the shared source ledgers. Links are normalized to the same URLs.
@@ -458,8 +458,8 @@ assert seen_lessons == set(lessons), ("Missing lessons", set(lessons)-seen_lesso
 assert learning_index.count('class="grand-lesson"') == 50
 assert re.sub(r'<article class="grand-lesson"[^>]*>.*?</article><p class="return-label">.*?</p>', "", learning_index, flags=re.S) == affine_index, "Original research leaf body changed"
 learning_intro = (root / "tools/grand-learning-intro.html").read_text(encoding="utf-8")
-learning_index = learning_index.replace('The affine families.</h2>', 'The Grand Challenges by shared relation.</h2>', 1)
-learning_index = learning_index.replace('One shared relationship, many original questions. Open a family to recover the midpoint, the remaining gate and the exact proof targets.', 'Open a family, then a problem. Each lesson moves from the human and historical question into dense mathematics, locks the exact condition and returns to the original statement and proof frontier.', 1)
+learning_index = learning_index.replace('The affine families.</h2>', 'The Grand Challenges by research relation.</h2>', 1)
+learning_index = learning_index.replace('Research families organize related operations and comparisons. Open a family to see the evidence class, remaining gate and exact proof targets.', 'Open a family, then a problem. Each lesson moves from the human and historical question into dense mathematics, locks the exact condition and returns to the original statement, evidence class and proof frontier.', 1)
 
 nav_links = ('<a href="#grand-study">Learn</a><a href="#affine-families">Grand Challenges</a>'
              '<a href="#math-working-language">Language</a><a href="#research-record">Research archive</a>')
