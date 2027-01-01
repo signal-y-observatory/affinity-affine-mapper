@@ -2,9 +2,9 @@
 
 **Map the entire space first.**
 
-James Muneoka models AI reasoning to learn what's in front of him through relationships.
+James models AI reasoning to extract the relational structure of what is immediately present. Right now that means the Grand Challenges. Attention moves, the subject changes; the relational mathematics remains the foundation.
 
-Affinity is the method. The website is the mathematics in motion: a record of what James is learning, how the working language develops, what relationships are recovered, and what remains to be established. The subject can change; the method is not bound to one subject.
+**The website is the mathematics in motion.**
 
 Hold the past referent `A` fixed. The present referent `B` moves relative to it. Lock the directed displacement `r = B − A` before transporting the pair.
 
